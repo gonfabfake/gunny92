@@ -1,0 +1,9 @@
+﻿Backup criado em 2026-11-23 23:25:17
+Arquivos copiados:
+- src/hall/HallStateView.as
+- src/hallIcon/view/HallRightIconView.as
+Hashes SHA-256 dos backups pré-edição:
+HallStateView.as: FE2B0649BE386DE9C61E8E7D6A8237BAB0B1FC07A9B4A1771B594B8AA76E53B8
+HallRightIconView.as: 0A9E7CB497B1B6631E98C80AD97248AF803FBFAB02762D5ADE04C99C29168B1C
+Motivo: correção estrutural do posicionamento externo dos ícones do Hall.
+Descrição: remover âncora XML/responsividade baseada no próprio painel; ancorar no bounds real de _hallMainView no parent externo, com conversão e atribuição absoluta.

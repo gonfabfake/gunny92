@@ -1,0 +1,223 @@
+# ============================================================================
+# DICIONARIO DE MAPAS (Game_Map) - Vietinês -> PT-BR
+# ============================================================================
+
+Cầu vồng	Arco-Íris	200
+Đường bay ma quái	Rua do Voo Mágico	200
+Công trường	Praça	200
+Lớp học ma thuật	Sala de Aula Mágica	200
+Rừng nhiệt đới	Floresta Tropical	200
+Phố nấm lùn	Vila dos Anões	200
+Ba Tư huyền bí	Terra Mística	200
+Dạ đàm	Beco Sombrio	200
+Đèn lồng vàng	Lanternas Douradas	200
+Cố hương	Cemitério	200
+Bờ biển ngà	Costa Dourada	200
+Đu quay	Montanha Russa	200
+Lễ đường	Salão de Festas	200
+Dây điện	Cabos Elétricos	200
+Đáy biển	Fundo do Mar	200
+Xe lửa	Trem	200
+Thần miếu	Templo do Deus	200
+Miếu thần	Templo do Deus	200
+Động Huyền Vũ	Caverna Misteriosa	200
+Hang Huyền Vũ	Caverna Misteriosa	200
+U tịch trấn	Vila Silenciosa	200
+Thành hải tặc	Cidade dos Piratas	200
+Thành Cổ	Cidade Antiga	200
+Xương rồng viễn tây	Osso do Dragão Ocidental	200
+Mộc Diệp trấn	Aldeia das Folhas	200
+Cầu không gian	Ponte Espacial	200
+Cầu vận hà	Ponte Suspensa	200
+Ưu linh quỷ thành	Cidade dos Espíritos Nobres	200
+Côn Luân tiên cảnh	Paisagem Celeste	200
+Cối xay gió	Moinho de Vento	200
+Vườn yêu	Jardim do Amor	200
+Vườn hoa	Jardim de Flores	200
+Vườn linh thú	Jardim dos Animais Mágicos	200
+Vũ trụ	Universo	200
+Hồ Hoàn Kiếm	Lago da Espada	200
+Chợ Bến Thành	Mercado	200
+Ngưu lang chức nữ	Vaca Preta	200
+Hang động ngàn năm	Caverna Milenar	200
+Đại hiệp cốc	Vale do Grande Herói	200
+Chân trời góc biển	Horizonte do Mar	200
+Thành phố mất tích	Cidade Perdida	200
+Bốn mặt vây thành	Fortaleza das Quatro Faces	200
+Maya hoang tàn	Ruínas Maias	200
+Mừng tuổi	Aniversário	200
+Sà huyệt	Saara	200
+Bộ lạc nguyên thủy	Tribo Primitiva	200
+Bộ lạc nguyên thủy Ⅰ	Tribo Primitiva I	200
+Bộ lạc nguyên thủy Ⅱ	Tribo Primitiva II	200
+Bộ lạc nguyên thủy Ⅲ	Tribo Primitiva III	200
+Bộ lạc nguyên thủy Ⅳ	Tribo Primitiva IV	200
+Bộ lạc nguyên thủy Ⅴ	Tribo Primitiva V	200
+Bộ lạc nguyên thủy (Ải rương)	Tribo Primitiva (Fase do Cofre)	200
+WorldCup Rực lửa	Copa do Mundo em Chamas	200
+Cao thấp	Ponto Alto	200
+Pháo đài hắc ám	Fortaleza das Trevas	200
+Lăng Vân Đại Phật	Mausoléu do Grande Buda	200
+Thành phố tương lai	Cidade do Futuro	200
+Thế kỉ băng hà	Era Glacial	200
+Kỷ Băng Hà	Era Glacial	200
+Thế kỉ	Época	200
+Thiên môn tiên giới	Portal Celeste	200
+Trăng rằm Trung Thu	Lua Cheia do Festival	200
+Chiến xa Goblin	Carro de Guerra Goblin	200
+Xe Chiến Goblin	Veículo de Guerra Goblin	200
+Tầng tháp	Andar da Torre	200
+Bánh sinh nhật 2 tuổi	Bolo de Aniversário de 2 Anos	200
+Rừng hoàng hôn	Floresta do Pôr do Sol	200
+Eo biển	Istmo	200
+Vườn nghệ thuật	Jardim da Arte	200
+Sa mạc chết	Deserto Morto	200
+Đấu trường gà ải 1	Arena do Galo Fase 1	200
+Đấu trường gà ải 2	Arena do Galo Fase 2	200
+Đấu trường gà ải 3	Arena do Galo Fase 3	200
+Đấu trường gà ải 4	Arena do Galo Fase 4	200
+Cối xay gió cổ xưa	Moinho de Vento Antigo	200
+Cánh rừng thần bí	Bosque Misterioso	200
+Boss Rồng	Chefe Dragão	200
+Thị Trấn Ven Suối	Vila à Beira do Rio	200
+Thôn Trang Rừng Sâu	Aldeia da Floresta Profunda	200
+Trạm Gác Ngàn Năm	Posto de Mil Anos	200
+Cơ Giới Thành	Cidade Mecânica	200
+Chợ Thị Trấn	Mercado da Vila	200
+Hoang Mạc Chiến	Deserto em Guerra	200
+Đảo Hải Tặc	Ilha dos Piratas	200
+Đảo Băng	Ilha de Gelo	200
+Thế Giới Huyền Ảo	Mundo Virtual	200
+Con Đường Màu Xanh	Caminho Azul	200
+Trấn Bắc Cực	Vila do Ártico	200
+Noel Vui Vẻ	Christmas Alegre	200
+Hộ Tống Sinh Nhật	Escolta de Aniversário	200
+Xưởng Dĩa Bay	Fábrica de Pratos Voadores	200
+Chiến Sao Hỏa	Guerra de Marte	200
+Thuyền Rồng	Barco do Dragão	200
+Mê cung ma thuật	Labirinto Mágico	200
+Nam Cực	Antártida	200
+Rừng Mưa	Floresta Chuvosa	200
+Cố Đô Sa Mạc	Capital do Deserto	200
+Tìm Mặt Trăng	Encontrando a Lua	200
+Thành Tuyết	Cidade de Neve	200
+Lâu Đài Phép Thuật	Castelo Mágico	200
+Không Gian Thần Bí	Espaço Misterioso	200
+Kẽ Hở Không Gian	Fenda do Espaço	200
+Dũng Sĩ Luyện Tập	Treinamento dos Valentes	200
+Vịnh Mặt Trời	Baía do Sol	200
+Khu Âm Hồn	Zona de Almas	200
+Cảnh Quảng Trường Đỏ	Cenário da Praça Vermelha	200
+Quảng trường Đỏ	Praça Vermelha	200
+Lò Địa Ngục	Forno do Inferno	200
+Địa ngục	Inferno	200
+Ảo Ảnh Đồi Cát	Miragem das Dunas	200
+Bóng Rổ Gunny	Basquete Gunny	200
+Tulip Thơm Lừng	Tulipas Perfumadas	200
+Chiến Xưởng Bánh	Guerra na Fábrica de Biscoitos	200
+Tổ Kiến	Ninho de Formigas	200
+Thuyền Gà	Barco do Galo	200
+Rừng Bộ Lạc	Floresta da Tribo	200
+Xưởng Hơi Nước	Fábrica a Vapor	200
+Kho Báu Người Cá	Tesouro do Homem-Peixe	200
+Thành Trời	Torre Celeste	200
+Chiến Đoạt Cờ	Guerra de Xadrez	200
+Khối Sặc Sỡ	Blocos Brilhantes	200
+Rừng Hắc Ám	Floresta das Trevas	200
+Không Lối Thoát	Sem Saída	200
+Hướng dẫn tân thủ	Tutorial de Novato	200
+Tình Duyên Thất Tịch	Amor do Destino Qixi	200
+Tàu Hải Tặc	Navio Pirata	200
+Rừng Ma Pháp	Floresta Mágica	200
+Trang Viên Đỏ	Jardim Vermelho	200
+Trang Viên Bí Đỏ	Jardim do Mistério Vermelho	200
+Đảo Thất Tịch	Ilha Qixi	200
+BOSS Cây Thần	Chefe Árvore Divina	200
+Bắt Côn Trùng	Capturar Insetos	200
+Phòng Thẩm Vấn	Sala de Interrogatório	200
+Xưởng Goblin	Fábrica Goblin	200
+Bản Đồ Người Tuyết Nhỏ Noel	Mapa do Boneco de Neve de Natal	200
+Bản Đồ BOSS Thế Giới Noel	Mapa do Chefe Mundial do Natal	200
+Vua gà III boss ải 3	Rei do Galo III Chefe Fase 3	200
+Ma thạch 4	Cristal Mágico 4	200
+start tấn công	Iniciar Ataque	200
+Huyệt ma kiến 2	Toca do Mal Formiga 2	200
+Rừng V boss ải 3	Floresta V Chefe Fase 3	200
+CloseUp Lửa Băng	CloseUp Gelo e Fogo	200
+Di tích miếu thần	Ruínas do Templo	200
+Dị tinh cầu	Ponte Estelar	200
+Trạm tu dưỡng không gian	Estação de Descanso Espacial	200
+Hồ nước tiên	Lago Mágico	200
+Thử thách đường phố	Desafio das Ruas	200
+Thử Thách Đường Phố	Desafio das Ruas	200
+Trạm trung chuyển	Estação de Trânsito	200
+Thành phố Osaka	Cidade de Osaka	200
+Thị trấn giáng sinh	Vila Natalina	200
+Mỹ thực thánh yến	Banquete dos Deuses	200
+Sa mạc rộng lớn	Grande Deserto	200
+Đấu Trường Dũng Sĩ 1	Arena dos Valentes 1	200
+Đấu Trường Dũng Sĩ 2	Arena dos Valentes 2	200
+Đấu Trường Dũng Sĩ 3	Arena dos Valentes 3	200
+Đấu Trường Dũng Sĩ 4	Arena dos Valentes 4	200
+Giải cứu gà con ải 1	Resgate dos Pintinhos Fase 1	200
+Giải cứu gà con ải 2	Resgate dos Pintinhos Fase 2	200
+Giải cứu gà con ải 3	Resgate dos Pintinhos Fase 3	200
+Giải cứu gà con ải 4	Resgate dos Pintinhos Fase 4	200
+Tiếp tục ải 1	Continuar Fase 1	200
+Tiếp tục ải 2	Continuar Fase 2	200
+Tiếp tục ải 3	Continuar Fase 3	200
+Tiếp tục ải 4	Continuar Fase 4	200
+20 độ (sơ)	20 graus (Básico)	200
+20 độ (trung, cao)	20 graus (Médio, Alto)	200
+Kỷ niệm 7 năm	Comemoração de 7 Anos	200
+Bản đồ sinh nhật 6 năm	Mapa de Aniversário 6 Anos	200
+Sinh nhật 4 tuổi	Aniversário de 4 Anos	200
+Cứu viện 1	Resgate 1	200
+Cứu viện 2	Resgate 2	200
+Cứu viện 3	Resgate 3	200
+Cứu Viện 4	Resgate 4	200
+Cứu Viện 5	Resgate 5	200
+Cứu Viện 6	Resgate 6	200
+Cứu Viện 7	Resgate 7	200
+Cứu Viện 8	Resgate 8	200
+Huyệt Ma-Thường 1	Toca do Mal-Comum 1	200
+Huyệt Ma-Thường 2	Toca do Mal-Comum 2	200
+Huyệt Ma-Thường 4	Toca do Mal-Comum 4	200
+Huyệt Ma-Thường 5	Toca do Mal-Comum 5	200
+Huyệt Ma-Tinh 1	Toca do Mal-Essência 1	200
+Huyệt Ma-Tinh 2	Toca do Mal-Essência 2	200
+Huyệt Ma-Tinh 3	Toca do Mal-Essência 3	200
+Quái nhỏ đợt 1 Doanh Chiến	Monstro Pequeno Rodada 1 Guerra	200
+Quái nhỏ đợt 2 Doanh Chiến	Monstro Pequeno Rodada 2 Guerra	200
+Quái nhỏ đợt 3 Doanh Chiến	Monstro Pequeno Rodada 3 Guerra	200
+Quái nhỏ đợt 4 Doanh Chiến	Monstro Pequeno Rodada 4 Guerra	200
+Quái nhỏ đợt 5 Doanh Chiến	Monstro Pequeno Rodada 5 Guerra	200
+Quái nhỏ đợt 6 Doanh Chiến	Monstro Pequeno Rodada 6 Guerra	200
+Quái nhỏ đợt 7 Doanh Chiến	Monstro Pequeno Rodada 7 Guerra	200
+Quái nhỏ đợt 8 Doanh Chiến	Monstro Pequeno Rodada 8 Guerra	200
+Quái nhỏ đợt 9 Doanh Chiến	Monstro Pequeno Rodada 9 Guerra	200
+Quái nhỏ đợt 10 Doanh Chiến	Monstro Pequeno Rodada 10 Guerra	200
+Quái lớn đợt 1 Doanh Chiến	Monstro Grande Rodada 1 Guerra	200
+Quái lớn đợt 2 Doanh Chiến	Monstro Grande Rodada 2 Guerra	200
+Quái lớn đợt 3 Doanh Chiến	Monstro Grande Rodada 3 Guerra	200
+Quái lớn đợt 4 Doanh Chiến	Monstro Grande Rodada 4 Guerra	200
+Quái lớn đợt 5 Doanh Chiến	Monstro Grande Rodada 5 Guerra	200
+Quái lớn đợt 6 Doanh Chiến	Monstro Grande Rodada 6 Guerra	200
+Quái lớn đợt 7 Doanh Chiến	Monstro Grande Rodada 7 Guerra	200
+Quái lớn đợt 8 Doanh Chiến	Monstro Grande Rodada 8 Guerra	200
+Quái lớn đợt 9 Doanh Chiến	Monstro Grande Rodada 9 Guerra	200
+Quái lớn đợt 10 Doanh Chiến	Monstro Grande Rodada 10 Guerra	200
+Giải Cứu	Resgate	200
+Dũng Sĩ Luyện Tập 1	Treinamento dos Valentes 1	200
+Dũng Sĩ Luyện Tập 2	Treinamento dos Valentes 2	200
+Dũng Sĩ Luyện Tập 3	Treinamento dos Valentes 3	200
+Dũng Sĩ Luyện Tập 4	Treinamento dos Valentes 4	200
+Dũng Sĩ Luyện Tập 5	Treinamento dos Valentes 5	200
+
+# ---------- SUFIXOS / PREFIXOS ----------
+(nhỏ )	(Pequeno )	200
+(nhỏ)	(Pequeno)	200
+Tân thủ_	Novato_	200
+Sư đồ-BOSS-	Mapa-CHEFE-	200
+Sư đồ-	Mapa-	200
+(nhỏ)	(Pequeno)	200

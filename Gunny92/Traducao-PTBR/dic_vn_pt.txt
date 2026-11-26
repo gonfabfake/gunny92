@@ -1,0 +1,217 @@
+# ============================================================================
+# Dicionario Vietinês -> Português (padrão DDTank BR)
+# Formato: termo_vietnamita <TAB> traducao_ptbr <TAB> prioridade
+#   prioridade 200 = nome exato do item (sempre gana)
+#   prioridade 100 = frase composta
+#   prioridade 1   = palavra solta
+# ============================================================================
+
+# ---------- ITENS DE SISTEMA (IDs negativos - moedas/pontos) ----------
+Điểm Chiến Thần	Ponto de Batalha Divino	200
+Điểm Chiến Đấu	Ponto de Competição	200
+Điểm Cứu Viện	Ponto de Resgate	200
+Đậu Vàng	Moinho de Ouro	200
+Điểm Xe Hoa	Ponto de Carro Florido	200
+
+# ---------- TURCO ----------
+Sevgi Duası	Oração de Amor	200
+İnci Aydınlığı	Brilho da Pérola	200
+❥Şωεεէ	Açúcar Estilizado	200
+Aslan Dansı	Dança do Leão	200
+Şanslı Gelecek	Futuro Sortudo	200
+
+# ---------- PADRÕES DE RANK / PRÊMIOS ----------
+Thưởng Cấp Bậc-Bất Khuất	Prêmio de Rank - Errante	200
+Thưởng Cấp Bậc-Dũng Cảm	Prêmio de Rank - Coragem	200
+Thưởng Cấp Bậc-Vĩnh Hằng	Prêmio de Rank - Eterno	200
+Thưởng Cấp Bậc-Siêu Phàm	Prêmio de Rank - Sobre-Humano	200
+
+# ---------- PRESENTES (Quà) ----------
+Quà Tuần Tra	Presente da Semana	200
+Quà Bạn Cũ Trở Về 2022	Presente Velhos Amigos 2022	200
+Quà Hợp Sức	Presente de Ação Conjunta	200
+Quà Lễ Hội Thần Tài Hạng 1	Presente Festival do Deus da Fortuna - Rank 1	200
+Quà Lễ Hội Thần Tài Hạng 2	Presente Festival do Deus da Fortuna - Rank 2	200
+Quà Lễ Hội Thần Tài Hạng 3	Presente Festival do Deus da Fortuna - Rank 3	200
+Quà Lễ Hội Thần Tài Hạng 4	Presente Festival do Deus da Fortuna - Rank 4	200
+Quà Lễ Hội Thần Tài Hạng 5	Presente Festival do Deus da Fortuna - Rank 5	200
+Quà Lễ Hội Thần Tài Hạng 6	Presente Festival do Deus da Fortuna - Rank 6	200
+Quà Lễ Hội Thần Tài Hạng 7	Presente Festival do Deus da Fortuna - Rank 7	200
+Quà Lễ Hội Thần Tài Hạng 8	Presente Festival do Deus da Fortuna - Rank 8	200
+Quà Lễ Hội Thần Tài Hạng 9	Presente Festival do Deus da Fortuna - Rank 9	200
+Quà Lễ Hội Thần Tài Hạng 10	Presente Festival do Deus da Fortuna - Rank 10	200
+Quà Thần Thú	Presente da Fera Divina	200
+Quà Tròn Trịa	Presente Completo	200
+Quà Cặp Đôi	Presente de Casal	200
+Quà Giải Cứu	Presente de Resgate	200
+Quà Tài Giỏi	Presente de Talento	200
+Quà Kẻ Trộm	Presente do Ladrão	200
+Quà Bay Lượn	Presente Planar	200
+Quà Khống Chế	Presente de Domínio	200
+Quà Nạp Lần Đầu-Tháng	Presente de Primeira Recarga - Mensal	200
+Quà Nạp Lần Đầu-Tuần	Presente de Primeira Recarga - Semanal	200
+Quà Bóng Tối	Presente das Trevas	200
+Quà Cỏ Vàng	Presente de Grama Dourada	200
+Quà Đền Bù Nạp	Presente de Compensação de Recarga	200
+Quà Đỡ Đạn	Presente Antibalas	200
+Quà Đổi Aniversário	Presente de Troca de Aniversário	200
+Quà Đột Biến 200 Xu	Presente Mutação 200 Moedas	200
+Quà Tôn Ngộ Không	Presente Epifania do Vazio	200
+Quà Boss Gà Tầng 1	Presente Chefe Galo - Andar 1	200
+Quà Boss Gà Tầng 2	Presente Chefe Galo - Andar 2	200
+Quà Boss Gà Tầng 3	Presente Chefe Galo - Andar 3	200
+Quà Boss Gà Tầng 4	Presente Chefe Galo - Andar 4	200
+Quà Boss Gà Tầng 5	Presente Chefe Galo - Andar 5	200
+Quà Boss Gà Tầng 6	Presente Chefe Galo - Andar 6	200
+Quà Boss Gà Tầng 7	Presente Chefe Galo - Andar 7	200
+Quà Chiến Thắng Lôi Đài Gà LSV	Presente Vitória Arena Galo LSV	200
+Quà Thưởng Nguyệt Hạng 1	Prêmio do Rank da Lua 1	200
+Quà Thưởng Nguyệt Hạng 2	Prêmio do Rank da Lua 2	200
+Quà Thưởng Nguyệt Hạng 3	Prêmio do Rank da Lua 3	200
+Quà Tự Kiêu	Presente da Arrogância	200
+Quà Đấu Trường	Presente Arena	100
+Quà Võ Đài	Presente Arena	100
+Quà	Presente	1
+
+# ---------- BAÚS (Baú) ----------
+Baú Xui Xẻo	Baú da Sorte	200
+Baú Aniversário Hạng 1	Baú de Aniversário Rank 1	200
+Baú Aniversário Hạng 2	Baú de Aniversário Rank 2	200
+Baú Aniversário Hạng 3	Baú de Aniversário Rank 3	200
+Baú Aniversário Hạng 4	Baú de Aniversário Rank 4	200
+Baú Aniversário Hạng 5-10	Baú de Aniversário Rank 5-10	200
+Baú Aniversário Hạng 1001-2000	Baú de Aniversário Rank 1001-2000	200
+Baú Về Đích Thất Tịch	Baú do Destino Qixi	200
+Baú Hắc Ám – Bạc	Baú das Trevas - Prata	200
+Baú Hắc Ám – Đồng	Baú das Trevas - Bronze	200
+Baú Hắc Ám – Vàng 	Baú das Trevas - Ouro	200
+Baú Hắc Ám - Bạc	Baú das Trevas - Prata	200
+Baú Hắc Ám - Đồng	Baú das Trevas - Bronze	200
+Baú Hắc Ám - Vàng	Baú das Trevas - Ouro	200
+Baú	Baú	1
+
+# ---------- MA THẠCH (Cristal Mágico) ----------
+Ma Thạch Ma Kháng	Cristal Mágico de Resistência	200
+Ma Thạch Ma Công	Cristal Mágico de Ofensiva	200
+Ma Thạch Nhanh Nhẹn	Cristal Mágico de Agilidade	200
+Ma Thạch Phòng Thủ	Cristal Mágico de Defesa	200
+Ma Thạch Sorte	Cristal Mágico de Sorte	200
+Ma Thạch Tấn Công	Cristal Mágico de Ataque	200
+Ma Thạch Nhị Thánh	Cristal Mágico dos Dois Santos	200
+Ma Thạch Tam Quán	Cristal Mágico das Três Marcas	200
+Ma Thạch Tứ Tượng	Cristal Mágico das Quatro Bestas	200
+Ma Thạch	Cristal Mágico	100
+
+# ---------- ITENS LEGENDÁRIOS ----------
+Legend-Hồ Lô Bát Quái	Lenda-Cabaça Bagua	200
+Super-Hồ Lô Bát Quái	Super-Cabaça Bagua	200
+LEGEND-Phượng Âm Cửu Thiên	Lenda-Fênix do Portal dos Nove Céus	200
+Super-Phượng Âm Cửu Thiên	Super-Fênix do Portal dos Nove Céus	200
+Super-Chổi Ma Pháp	Super-Caixa do Poder Mágico	200
+Super-Thiết Phiến	Super-Bilhete de Ferro	200
+Thiết Phiến	Bilhete de Ferro	200
+Wow-Côn Nhị Khúc	WoW-Segundo Firmamento	200
+LEGEND-	SUPER-	1
+Legend-	Lenda-	1
+Super-	Super-	1
+Wow-	WoW-	1
+
+# ---------- COMIDAS / BEBIDAS ----------
+Bột Gạo	Farinha de Arroz	200
+Chè Trôi Nước	Bolinho Flutuante	200
+Cơm Ngũ Sắc	Arroz de Cinco Cores	200
+Chè Sống	Canh Doce	200
+Bánh	Bolo	1
+Bánh Chưng	Bolo Chung	1
+Bánh Đậu Xanh	Bolo de Feijão Verde	1
+Bánh Kẹp Bí Ngô	Bolo de Milho	1
+Bánh Trứng	Bolo de Ovo	1
+Cá Chép - Đội Hạng 3	Carpa - Rank 3	200
+Rượu Nghĩa Khí	Vinho da Amizade	200
+
+# ---------- ESCOLAS (Đội tuyển) ----------
+Đội tuyển Brazil chiến thắng	Seleção Brasil - Vitória	200
+Đội tuyển Brazil chiến bại	Seleção Brasil - Derrota	200
+Đội tuyển Croatia chiến thắng	Seleção Croácia - Vitória	200
+Đội tuyển Nga chiến thắng	Seleção Rússia - Vitória	200
+Đội tuyển Ai Cập chiến bại	Seleção Egito - Derrota	200
+Đội tuyển Bỉ chiến thắng	Seleção Bélgica - Vitória	200
+Đội tuyển Anh chiến thắng	Seleção Inglaterra - Vitória	200
+Đội tuyển Argentina chiến bại	Seleção Argentina - Derrota	200
+Đội tuyển Bồ Đào Nha hòa	Seleção Portugal - Empate	200
+Đội tuyển Colombia chiến bại	Seleção Colômbia - Derrota	200
+Đội tuyển Colombia chiến thắng	Seleção Colômbia - Vitória	200
+Đội tuyển Đan Mạch hòa	Seleção Dinamarca - Empate	200
+Đội tuyển Đức chiến bại	Seleção Alemanha - Derrota	200
+Đội tuyển Iceland chiến bại	Seleção Islândia - Derrota	200
+Đội tuyển Maroc chiến bại	Seleção Marrocos - Derrota	200
+Đội tuyển Nigeria chiến bại	Seleção Nigéria - Derrota	200
+Đội tuyển Panama chiến bại	Seleção Panamá - Derrota	200
+Đội tuyển Pháp chiến thắng	Seleção França - Vitória	200
+Đội tuyển Serbia chiến bại	Seleção Sérvia - Derrota	200
+Đội tuyển Tây Ban Nha hòa	Seleção Espanha - Empate	200
+Đội tuyển Thụy Điển chiến bại	Seleção Suécia - Derrota	200
+Đội tuyển Thụy Điển chiến thắng	Seleção Suécia - Vitória	200
+Đội tuyển	Elmo	100
+chiến thắng	Vitória	1
+chiến bại	Derrota	1
+hòa	Empate	1
+
+# ---------- GÀ (Galo / eventos) ----------
+Ocean | Gà Sấm Sét	Ocean | Galo do Raio	200
+๖ۣۜTình♥Bạn | Gà Vườn	๖ۣۜAmor♥Amigo | Galo do Jardim	200
+๖ۣۜTìnhBạn | Gà Vườn	๖ۣۜAmigo | Galo do Jardim	200
+AE★Gàthần | Gà Teen	AE★Gãothần | Galo Teen	200
+Gà Sấm Sét	Galo do Raio	100
+Gà Vườn	Galo do Jardim	100
+Gà Teen	Galo Teen	100
+Gà thần	Galo Divino	100
+Gà	Galo	1
+
+# ---------- DIVERSOS ----------
+Bình Mực	Frasco de Tinta	200
+Bút Mực	Caneta	200
+Bay Lượn	Planar	200
+Sao Lấp Lánh	Estrela Cintilante	200
+Bông Tuyết	Algodão de Neve	200
+Cặp Đôi	Casal	200
+Châu báu phòng thủ 5-17	Tesouro de Defesa 5-17	200
+Châu báu tấn công 5-17	Tesouro de Ataque 5-17	200
+Chiến thần*	Divino Guerreiro	200
+Thời Trang	Figurino	100
+Trang Phục	Traje	100
+Trang Bị	Equipamento	100
+Vũ Khí	Arma	100
+Đá tăng cấp	Pedra de Avanço	200
+Cấp Bậc	Rank	100
+Hắc Ám	Trevas	1
+Phượng Âm Cửu Thiên	Fênix do Portal dos Nove Céus	100
+Hồ Lô Bát Quái	Cabaça Bagua	100
+Chổi	Caixa	1
+Côn Nhị Khúc	Segundo Firmamento	100
+Nạp	Recarga	1
+Thưởng	Prêmio	1
+Hạng	Rank	1
+Tuyển	Selecionar	1
+Lễ Hội	Festival	1
+Hợp Sức	Ação Conjunta	1
+Thần Tài	Deus da Fortuna	1
+Xui Xẻo	Sorte	1
+Giải Cứu	Resgate	1
+Tài Giỏi	Talento	1
+Kẻ Trộm	Ladrão	1
+Tròn Trịa	Completo	1
+Bóng Tối	Escuridão	1
+Cỏ Vàng	Grama Dourada	1
+Đền Bù	Compensação	1
+Đỡ Đạn	Antibalas	1
+Đột Biến	Mutação	1
+Tôn Ngộ	Epifania	1
+Nguyệt	Lua	1
+Tuần	Semana	1
+Tháng	Mês	1
+Aniversário	Aniversário	1
+Lễ Hội Thần Tài	Festival do Deus da Fortuna	100
+Nhiếp Tây	Maestro da Mão Esquerda	100
+Ma pháp	Poder Mágico	100
+Ma thạch	Cristal Mágico	100

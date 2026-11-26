@@ -1,0 +1,211 @@
+# ============================================================================
+# LOTE 5 - destrava nomesAdding qualquer palavra que falta
+# ============================================================================
+
+# ---------- BANDEIRAS / PAISES ----------
+Thụy Sĩ	Suíça	200
+Đức	Alemanha	100
+Hải	Mar	100
+Hồ	Lago	100
+Thủy	Água	100
+Hỏa	Fogo	100
+Sắc	Nitidez	100
+Nhật	Japão	100
+Trung Quốc	China	200
+Việt	Vietnã	100
+Việt Nam	Vietnã	200
+Nước	País	100
+Nước	Água	1
+
+# ---------- PALAVRAS DE FREQUENCIA MEDIA-ALTA ----------
+Cờ	Bandeira	100
+Hiệu	Eficiência	100
+Tầng	Andar	100
+Anh	Irmão	100
+Huy	Lendário	100
+kẹo	Doce	100
+hồn	Alma	100
+Thắng	Vitória	100
+Sứ	Força	100
+Công	Público	100
+Phiếu	Cupom	100
+Châu	Tesouro	100
+Động	Móvel	100
+Nguyên	Original	100
+Hoàng	Imperial	100
+ngày	Dia	100
+Sinh	Nascimento	100
+Cứu	Resgate	100
+Đại	Grande	100
+Cá	Peixe	100
+Viện	Posto	100
+Vui	Diversão	100
+phụ kiện	Acessório	200
+Tài	Talentos	100
+đồ	Objeto	100
+Hiến	Presente	100
+Tình	Amor	100
+Anos	Anos	100
+Khóa	Chave	100
+Thời trang	Figurino	200
+Địch	Inimigo	100
+Tinh	Essência	100
+Manual	Manual	100
+báu	Tesouro	100
+Hộp	Caixa	100
+ma	Mágico	100
+Phúc	Bên	100
+thuộc	de	100
+Sổ	Caderno	100
+Thành	Cidade	100
+Giá	Preço	100
+Gói	Pacote	100
+Gunny	Gunny	100
+Tết	Ano Novo Lunar	100
+yêu	Amor	100
+Thuyết	Teoria	100
+Thỏ	Coelho	100
+Tạc	Gravado	100
+tính	Natureza	100
+Tồn	Existir	100
+Cầu	Ponte	100
+Vẻ	Aparência	100
+Rừng	Floresta	100
+Sự	O	100
+Quả	Fruta	100
+Kỳ	Estilo	100
+Sĩ	Guerreiro	100
+bản	Edição	100
+thuật	Técnica	100
+Lợi	Benefício	100
+Lạnh	Frio	100
+Băng	Gelo	100
+Khí	Gás	100
+Trưởng	Líder	100
+Cánh	Asa	100
+Tấn	Atacar	100
+Sản	Produto	100
+Tộc	Clã	100
+Độc	Veneno	100
+Hiếm	Raro	100
+Bí	Secreto	100
+Người	Pessoa	100
+Ấm	Quente	100
+Lực	Força	100
+Giảm	Reduzir	100
+Tắm	Banho	100
+Tự	Automático	100
+Tịch	Silencioso	100
+Tứ	Quatro	100
+Thường	Normal	100
+Thế	Mundo	100
+Vật	Objeto	100
+Đèn	Lanterna	100
+giống	Tipo	100
+giản	Simples	100
+Tướng	General	100
+Học	Estudo	100
+Đất	Terra	100
+màu	Cor	100
+Nắng	Sol	100
+Trăng	Lua	100
+bột	Pó	100
+Hình	Forma	100
+Cương	Aço	100
+Nhà	Casa	100
+Ơn	Graça	100
+Nhận	Receber	100
+Thạch	Cristal	100
+Thân	Corpo	100
+phó	Vice	100
+Hợp	Unir	100
+Hạt	Grão	100
+Quyển	Livro	100
+Gia	Casa	100
+Nhất	Primeiro	100
+Thượng	Superior	100
+Ác	Mal	100
+Tử	Morte	100
+Linh	Espiritual	100
+Chuột	Rato	100
+Lấp	Brilhar	100
+Vương	Rei	100
+Truyền	Lendário	100
+Tranh	Trama	100
+Thú	Besta	100
+Đoan	Duplo	100
+Chống	Resistir	100
+Ban	Dar	100
+Con	Animal	100
+Hoạt	Ativo	100
+Tim	Coração	100
+Ẩn	Escondido	100
+Hung	Feroz	100
+Lao	Trabalho	100
+rộng	Largo	100
+Trường	Campo	100
+Nổi	Destacado	100
+Chỉ	Só	100
+phòng	Sala	100
+Cuồng	Louco	100
+Lánh	Ágil	100
+Mộng	Sonho	100
+Hùng	Corpo	100
+Tà	Maligno	100
+Áp	Compressão	100
+Viên	Pílula	100
+Mệnh	Destino	100
+của	de	100
+Vỏ	Casca	100
+Cốt	Xương	100
+Gân	Tendão	100
+Máu	Sangue	100
+Thịt	Carne	100
+Rau	Verdura	100
+Bột	Farinha	100
+Khoai	Batata	100
+Bắp	Milho	100
+Đường	Açúcar	100
+Muối	Sal	100
+Nước mắm	Caldo	200
+Tương	Shoyu	100
+Trứng	Ovo	100
+Sữa	Leite	100
+Cà	Chá	100
+Rượu	Vinho	100
+Bia	Cerveja	100
+Nước ngọt	Refrigerante	200
+Sữa chua	Iogurte	200
+Bánh mì	Pão	100
+Phở	Pho	100
+Bún	Bún	100
+Mì	Macarrão	100
+Cháo	Congee	100
+Gỏi	Salada	100
+Nem	Rolo	100
+Gà	Galo	100
+Vịt	Pato	100
+Lợn	Porco	100
+Bò	Boi	100
+Cá	hồi	Salmão	200
+Tôm	Camarão	100
+Mực	Lula	100
+Cua	Craba	100
+Ốc	Caracol	100
+Rau muống	Espinafre de Água	200
+Bắp cải	Repolho	200
+Cà rốt	Cenoura	100
+Khoai tây	Batata	100
+Cam	Laranja	100
+Quýt	Tangerina	100
+Chuối	Banana	100
+Xoài	Manga	100
+Dứa	Abacaxi	100
+Táo	Maçã	100
+Lê	Pera	100
+Mận	Ameixa	100
+Nho	Uva	100
+Dưa	Banana	100
+Đuối	Melancia	200
+Mít	Durian	200
+Măng	Bambu	100

@@ -1,0 +1,2 @@
+Exception: Valor não pode ser nulo.
+Nome do parâmetro: path1

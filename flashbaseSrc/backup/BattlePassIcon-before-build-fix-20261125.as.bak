@@ -1,0 +1,75 @@
+package battlePass
+{
+   import com.pickgliss.ui.core.Disposeable;
+   import flash.display.Sprite;
+   import flash.display.Bitmap;
+   import flash.display.BitmapData;
+    import flash.display.DisplayObject;
+    import flash.system.ApplicationDomain;
+    import com.pickgliss.utils.ClassUtils;
+    import com.pickgliss.utils.SwfIconResolver;
+    import com.pickgliss.ui.ComponentSetting;
+    import ddt.data.UIModuleTypes;
+    import flash.events.Event;
+    import flash.events.MouseEvent;
+    import flash.utils.getQualifiedClassName;
+    public final class BattlePassIcon extends Sprite implements Disposeable
+    {
+       private static const ICON_CLASS:String = "assets.hallIcon.battlePassIcon";
+       private var iconLoaded:Boolean = false;
+
+       public function BattlePassIcon()
+       {
+          buttonMode=true; mouseChildren=false;
+          graphics.beginFill(0,0);
+          graphics.drawRect(0,0,70,70);
+          graphics.endFill();
+          loadSwfIcon();
+          if(!iconLoaded) addEventListener(Event.ENTER_FRAME,retryLoad);
+          addEventListener(MouseEvent.CLICK,onClick);
+       }
+       private function loadSwfIcon(logFailure:Boolean = true):Boolean
+       {
+          var swfUrl:String = "";
+          try
+          {
+             swfUrl = getHallIconSwfUrl();
+             var visual:DisplayObject = SwfIconResolver.create(ICON_CLASS,70,70);
+             if(visual == null || visual.width <= 0 || visual.height <= 0)
+             {
+                throw new Error("Asset sem dimensões válidas: " + ICON_CLASS);
+             }
+             var scale:Number = Math.min(70 / visual.width, 70 / visual.height);
+             visual.scaleX *= scale;
+             visual.scaleY *= scale;
+              visual.x = (70 - visual.width) / 2;
+              visual.y = (70 - visual.height) / 2;
+              addChild(visual);
+              iconLoaded = true;
+              removeEventListener(Event.ENTER_FRAME,retryLoad);
+              return true;
+          }
+           catch(e:Error)
+           {
+               if(logFailure)
+               {
+                  trace("[BATTLEPASS][ICON] classe=" + ICON_CLASS + " swf=" + swfUrl + " erro=" + e.message + "\n" + e.getStackTrace());
+               }
+               return false;
+           }
+        }
+       private function retryLoad(e:Event):void
+       {
+          loadSwfIcon(false);
+       }
+       private function getHallIconSwfUrl():String
+       {
+          var base:String = ComponentSetting.FLASHSITE;
+          if(base == null) base = "";
+          if(base.length > 0 && base.charAt(base.length - 1) != "/") base += "/";
+          return base + ComponentSetting.getUISourcePath(UIModuleTypes.DDT_HALLICON);
+       }
+       private function onClick(e:MouseEvent):void { e.stopPropagation(); BattlePassManager.instance.open(); }
+       public function dispose():void { removeEventListener(Event.ENTER_FRAME,retryLoad); removeEventListener(MouseEvent.CLICK,onClick); if(parent) parent.removeChild(this); }
+   }
+}

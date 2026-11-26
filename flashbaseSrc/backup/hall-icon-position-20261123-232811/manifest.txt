@@ -1,0 +1,4 @@
+﻿Backup pré-edição criado em 2026-11-23 23:28:11
+Arquivo: src/hallIcon/view/HallRightIconView.as
+SHA-256: B4DC87EE1F16D56AFC1FC349DB0CC6F36AB08200A094F6E3778AA7C963B911F9
+Motivo: corrigir cálculo de bounds/escala e centralização vertical.

@@ -1,0 +1,64 @@
+package battlePass
+{
+   import com.pickgliss.ui.core.Disposeable;
+   import flash.display.Sprite;
+   import flash.display.Bitmap;
+   import flash.display.BitmapData;
+   import flash.display.DisplayObject;
+   import flash.system.ApplicationDomain;
+   import com.pickgliss.utils.ClassUtils;
+   import flash.events.MouseEvent;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
+   import flash.text.TextFormatAlign;
+   public final class BattlePassIcon extends Sprite implements Disposeable
+   {
+      public function BattlePassIcon()
+      {
+         buttonMode=true; mouseChildren=false;
+         if(!loadSwfIcon())
+         {
+         graphics.beginFill(0x253C56); graphics.lineStyle(2,0xE6B95F);
+         graphics.drawRoundRect(1,1,68,68,14); graphics.endFill();
+         graphics.lineStyle(2,0xFFE8A0); graphics.beginFill(0xC39038);
+         graphics.moveTo(35,7); graphics.lineTo(52,14); graphics.lineTo(49,33); graphics.lineTo(35,43); graphics.lineTo(21,33); graphics.lineTo(18,14); graphics.lineTo(35,7); graphics.endFill();
+         graphics.lineStyle(3,0xFFF3B9); graphics.moveTo(28,25); graphics.lineTo(34,31); graphics.lineTo(43,18);
+         var t:TextField=new TextField(); t.defaultTextFormat=new TextFormat("_sans",10,0xFFFFFF,true,null,null,null,null,TextFormatAlign.CENTER); t.width=70; t.height=27; t.y=43; t.multiline=true; t.wordWrap=true; t.selectable=false; t.mouseEnabled=false; t.text="PASSE DE\nBATALHA"; addChild(t);
+         }
+         addEventListener(MouseEvent.CLICK,onClick);
+      }
+      private function loadSwfIcon():Boolean
+      {
+         const linkage:String = "assets.hallIcon.battlePassIcon";
+         try
+         {
+            var domain:ApplicationDomain = ApplicationDomain.currentDomain;
+            if(!domain.hasDefinition(linkage)) domain = ClassUtils.uiSourceDomain;
+            if(domain == null || !domain.hasDefinition(linkage)) return false;
+            var assetClass:Class = domain.getDefinition(linkage) as Class;
+            if(assetClass == null) return false;
+            var asset:Object;
+            try { asset = new assetClass(); }
+            catch(e:ArgumentError) { asset = new assetClass(70,70); }
+            var visual:DisplayObject;
+            if(asset is BitmapData) visual = new Bitmap(asset as BitmapData, "auto", true);
+            else if(asset is DisplayObject) visual = asset as DisplayObject;
+            if(visual == null || visual.width <= 0 || visual.height <= 0) return false;
+            var scale:Number = Math.min(70 / visual.width, 70 / visual.height);
+            visual.scaleX *= scale;
+            visual.scaleY *= scale;
+            visual.x = (70 - visual.width) / 2;
+            visual.y = (70 - visual.height) / 2;
+            addChild(visual);
+            return true;
+         }
+         catch(e:Error)
+         {
+            trace("[BATTLEPASS][ICON] " + e.message);
+            return false;
+         }
+      }
+      private function onClick(e:MouseEvent):void { e.stopPropagation(); BattlePassManager.instance.open(); }
+      public function dispose():void { removeEventListener(MouseEvent.CLICK,onClick); if(parent) parent.removeChild(this); }
+   }
+}

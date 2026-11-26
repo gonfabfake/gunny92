@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cross-domain-policy>
+	<site-control permitted-cross-domain-policies="all" />
+	<allow-http-request-headers-from domain="*" headers="*" />
+	<allow-access-from domain="*" />
+	<allow-access-from domain="*" toPorts="8400,8401,9302,9308" />
+</cross-domain-policy>

@@ -1,0 +1,1062 @@
+// Decompiled with JetBrains decompiler
+// Type: ddtank_helper.FrmShop_Goods
+// Assembly: ddtank helper, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: D3E56799-80AE-4BFA-AFD0-1710DFAE6AA0
+// Assembly location: E:\crack tool ddtank helper 9.0\ddtank helper-cleaned.exe
+
+using DevExpress.Utils;
+using DevExpress.XtraEditors;
+using DevExpress.XtraEditors.Controls;
+using DevExpress.XtraLayout;
+using System;
+using System.ComponentModel;
+using System.Drawing;
+using System.Windows.Forms;
+
+namespace ddtank_helper
+{
+  public class FrmShop_Goods : XtraForm
+  {
+    private Shop_Goods_Info m_info;
+    private bool m_bAddNew = false;
+    private int m_iTemplateID;
+    private IContainer components = (IContainer) null;
+    private GroupControl groupControl1;
+    private LayoutControl layoutControl1;
+    private LayoutControlGroup layoutControlGroup1;
+    private SimpleButton btnCancel;
+    private SimpleButton btnSave;
+    private TextEdit txtTemplateID;
+    private LayoutControlItem lciTemplateID;
+    private TextEdit txtName;
+    private LayoutControlItem lciName;
+    private TextEdit txtRemark;
+    private LayoutControlItem lciRemark;
+    private TextEdit txtCategoryID;
+    private LayoutControlItem lciCategoryID;
+    private TextEdit txtDescription;
+    private LayoutControlItem lciDescription;
+    private TextEdit txtAttack;
+    private LayoutControlItem lciAttack;
+    private TextEdit txtDefence;
+    private LayoutControlItem lciDefence;
+    private TextEdit txtAgility;
+    private LayoutControlItem lciAgility;
+    private TextEdit txtLuck;
+    private LayoutControlItem lciLuck;
+    private TextEdit txtLevel;
+    private LayoutControlItem lciLevel;
+    private TextEdit txtQuality;
+    private LayoutControlItem lciQuality;
+    private TextEdit txtPic;
+    private LayoutControlItem lciPic;
+    private TextEdit txtMaxCount;
+    private LayoutControlItem lciMaxCount;
+    private TextEdit txtNeedSex;
+    private LayoutControlItem lciNeedSex;
+    private TextEdit txtNeedLevel;
+    private LayoutControlItem lciNeedLevel;
+    private CheckEdit ckeCanStrengthen;
+    private LayoutControlItem lciCanStrengthen;
+    private CheckEdit ckeCanCompose;
+    private LayoutControlItem lciCanCompose;
+    private CheckEdit ckeCanDrop;
+    private LayoutControlItem lciCanDrop;
+    private CheckEdit ckeCanEquip;
+    private LayoutControlItem lciCanEquip;
+    private CheckEdit ckeCanUse;
+    private LayoutControlItem lciCanUse;
+    private CheckEdit ckeCanDelete;
+    private LayoutControlItem lciCanDelete;
+    private TextEdit txtScript;
+    private LayoutControlItem lciScript;
+    private TextEdit txtData;
+    private LayoutControlItem lciData;
+    private TextEdit txtColors;
+    private LayoutControlItem lciColors;
+    private TextEdit txtProperty1;
+    private LayoutControlItem lciProperty1;
+    private TextEdit txtProperty2;
+    private LayoutControlItem lciProperty2;
+    private TextEdit txtProperty3;
+    private LayoutControlItem lciProperty3;
+    private TextEdit txtProperty4;
+    private LayoutControlItem lciProperty4;
+    private TextEdit txtProperty5;
+    private LayoutControlItem lciProperty5;
+    private TextEdit txtProperty6;
+    private LayoutControlItem lciProperty6;
+    private TextEdit txtProperty7;
+    private LayoutControlItem lciProperty7;
+    private TextEdit txtProperty8;
+    private LayoutControlItem lciProperty8;
+    private TextEdit txtValid;
+    private TextEdit txtCount;
+    private LayoutControlItem lciCount;
+    private DateEdit dteAddTime;
+    private LayoutControlItem lciAddTime;
+    private TextEdit txtBindType;
+    private LayoutControlItem lciBindType;
+    private TextEdit txtFusionType;
+    private LayoutControlItem lciFusionType;
+    private TextEdit txtFusionRate;
+    private LayoutControlItem lciFusionRate;
+    private TextEdit txtFusionNeedRate;
+    private LayoutControlItem lciFusionNeedRate;
+    private TextEdit txtHole;
+    private LayoutControlItem lciHole;
+    private TextEdit txtRefineryLevel;
+    private LayoutControlItem lciRefineryLevel;
+
+    public FrmShop_Goods()
+    {
+      this.InitializeComponent();
+      this.m_bAddNew = true;
+    }
+
+    public FrmShop_Goods(int _iTemplateID)
+    {
+      this.InitializeComponent();
+      this.m_bAddNew = false;
+      this.m_iTemplateID = _iTemplateID;
+    }
+
+    private void FrmShop_Goods_Load(object sender, EventArgs e)
+    {
+      this.LoadInfo();
+      this.LoadData();
+      if (!(Form1.Lang == "eng"))
+        return;
+      this.btnCancel.Text = "Close";
+      this.btnSave.Text = "Save";
+    }
+
+    private void btnSave_Click(object sender, EventArgs e)
+    {
+      if (this.SaveInfo())
+      {
+        this.Close();
+      }
+      else
+      {
+        int num = (int) XtraMessageBox.Show("Error: " + this.m_info.Message);
+      }
+    }
+
+    private void btnCancel_Click(object sender, EventArgs e) => this.Close();
+
+    private void LoadInfo()
+    {
+      this.m_info = !this.m_bAddNew ? new Shop_Goods_Info(this.m_iTemplateID) : new Shop_Goods_Info();
+      if (this.m_info.ExistInDatabase)
+        ;
+      this.layoutControlGroup1.LoadInfo<Shop_Goods_Info>(this.m_info);
+    }
+
+    private void LoadData()
+    {
+    }
+
+    private bool CheckSaveInfo() => true;
+
+    private bool SaveInfo() => this.CheckSaveInfo() && (!this.m_bAddNew ? this.m_info.Update() : this.m_info.Create());
+
+    protected override void Dispose(bool disposing)
+    {
+      if ((!disposing ? 1 : (this.components == null ? 1 : 0)) == 0)
+        this.components.Dispose();
+      base.Dispose(disposing);
+    }
+
+    private void InitializeComponent()
+    {
+      this.groupControl1 = new GroupControl();
+      this.layoutControl1 = new LayoutControl();
+      this.txtTemplateID = new TextEdit();
+      this.txtName = new TextEdit();
+      this.txtRemark = new TextEdit();
+      this.txtCategoryID = new TextEdit();
+      this.txtDescription = new TextEdit();
+      this.txtAttack = new TextEdit();
+      this.txtDefence = new TextEdit();
+      this.txtAgility = new TextEdit();
+      this.txtLuck = new TextEdit();
+      this.txtLevel = new TextEdit();
+      this.txtQuality = new TextEdit();
+      this.txtPic = new TextEdit();
+      this.txtMaxCount = new TextEdit();
+      this.txtNeedSex = new TextEdit();
+      this.txtNeedLevel = new TextEdit();
+      this.ckeCanStrengthen = new CheckEdit();
+      this.ckeCanCompose = new CheckEdit();
+      this.ckeCanDrop = new CheckEdit();
+      this.ckeCanEquip = new CheckEdit();
+      this.ckeCanUse = new CheckEdit();
+      this.ckeCanDelete = new CheckEdit();
+      this.txtScript = new TextEdit();
+      this.txtData = new TextEdit();
+      this.txtColors = new TextEdit();
+      this.txtProperty1 = new TextEdit();
+      this.txtProperty2 = new TextEdit();
+      this.txtProperty3 = new TextEdit();
+      this.txtProperty4 = new TextEdit();
+      this.txtProperty5 = new TextEdit();
+      this.txtProperty6 = new TextEdit();
+      this.txtProperty7 = new TextEdit();
+      this.txtProperty8 = new TextEdit();
+      this.txtCount = new TextEdit();
+      this.dteAddTime = new DateEdit();
+      this.txtBindType = new TextEdit();
+      this.txtFusionType = new TextEdit();
+      this.txtFusionRate = new TextEdit();
+      this.txtFusionNeedRate = new TextEdit();
+      this.txtHole = new TextEdit();
+      this.txtRefineryLevel = new TextEdit();
+      this.layoutControlGroup1 = new LayoutControlGroup();
+      this.lciTemplateID = new LayoutControlItem();
+      this.lciRemark = new LayoutControlItem();
+      this.lciAttack = new LayoutControlItem();
+      this.lciDefence = new LayoutControlItem();
+      this.lciLuck = new LayoutControlItem();
+      this.lciQuality = new LayoutControlItem();
+      this.lciMaxCount = new LayoutControlItem();
+      this.lciNeedLevel = new LayoutControlItem();
+      this.lciCanCompose = new LayoutControlItem();
+      this.lciCanEquip = new LayoutControlItem();
+      this.lciCanDelete = new LayoutControlItem();
+      this.lciData = new LayoutControlItem();
+      this.lciProperty1 = new LayoutControlItem();
+      this.lciProperty3 = new LayoutControlItem();
+      this.lciProperty5 = new LayoutControlItem();
+      this.lciProperty7 = new LayoutControlItem();
+      this.lciCount = new LayoutControlItem();
+      this.lciBindType = new LayoutControlItem();
+      this.lciHole = new LayoutControlItem();
+      this.lciRefineryLevel = new LayoutControlItem();
+      this.lciFusionNeedRate = new LayoutControlItem();
+      this.lciFusionType = new LayoutControlItem();
+      this.lciFusionRate = new LayoutControlItem();
+      this.lciAddTime = new LayoutControlItem();
+      this.lciProperty8 = new LayoutControlItem();
+      this.lciProperty6 = new LayoutControlItem();
+      this.lciProperty4 = new LayoutControlItem();
+      this.lciProperty2 = new LayoutControlItem();
+      this.lciColors = new LayoutControlItem();
+      this.lciScript = new LayoutControlItem();
+      this.lciCanUse = new LayoutControlItem();
+      this.lciCanDrop = new LayoutControlItem();
+      this.lciCanStrengthen = new LayoutControlItem();
+      this.lciNeedSex = new LayoutControlItem();
+      this.lciPic = new LayoutControlItem();
+      this.lciLevel = new LayoutControlItem();
+      this.lciAgility = new LayoutControlItem();
+      this.lciDescription = new LayoutControlItem();
+      this.lciCategoryID = new LayoutControlItem();
+      this.lciName = new LayoutControlItem();
+      this.txtValid = new TextEdit();
+      this.btnCancel = new SimpleButton();
+      this.btnSave = new SimpleButton();
+      this.groupControl1.BeginInit();
+      this.groupControl1.SuspendLayout();
+      this.layoutControl1.BeginInit();
+      this.layoutControl1.SuspendLayout();
+      this.txtTemplateID.Properties.BeginInit();
+      this.txtName.Properties.BeginInit();
+      this.txtRemark.Properties.BeginInit();
+      this.txtCategoryID.Properties.BeginInit();
+      this.txtDescription.Properties.BeginInit();
+      this.txtAttack.Properties.BeginInit();
+      this.txtDefence.Properties.BeginInit();
+      this.txtAgility.Properties.BeginInit();
+      this.txtLuck.Properties.BeginInit();
+      this.txtLevel.Properties.BeginInit();
+      this.txtQuality.Properties.BeginInit();
+      this.txtPic.Properties.BeginInit();
+      this.txtMaxCount.Properties.BeginInit();
+      this.txtNeedSex.Properties.BeginInit();
+      this.txtNeedLevel.Properties.BeginInit();
+      this.ckeCanStrengthen.Properties.BeginInit();
+      this.ckeCanCompose.Properties.BeginInit();
+      this.ckeCanDrop.Properties.BeginInit();
+      this.ckeCanEquip.Properties.BeginInit();
+      this.ckeCanUse.Properties.BeginInit();
+      this.ckeCanDelete.Properties.BeginInit();
+      this.txtScript.Properties.BeginInit();
+      this.txtData.Properties.BeginInit();
+      this.txtColors.Properties.BeginInit();
+      this.txtProperty1.Properties.BeginInit();
+      this.txtProperty2.Properties.BeginInit();
+      this.txtProperty3.Properties.BeginInit();
+      this.txtProperty4.Properties.BeginInit();
+      this.txtProperty5.Properties.BeginInit();
+      this.txtProperty6.Properties.BeginInit();
+      this.txtProperty7.Properties.BeginInit();
+      this.txtProperty8.Properties.BeginInit();
+      this.txtCount.Properties.BeginInit();
+      this.dteAddTime.Properties.VistaTimeProperties.BeginInit();
+      this.dteAddTime.Properties.BeginInit();
+      this.txtBindType.Properties.BeginInit();
+      this.txtFusionType.Properties.BeginInit();
+      this.txtFusionRate.Properties.BeginInit();
+      this.txtFusionNeedRate.Properties.BeginInit();
+      this.txtHole.Properties.BeginInit();
+      this.txtRefineryLevel.Properties.BeginInit();
+      this.layoutControlGroup1.BeginInit();
+      this.lciTemplateID.BeginInit();
+      this.lciRemark.BeginInit();
+      this.lciAttack.BeginInit();
+      this.lciDefence.BeginInit();
+      this.lciLuck.BeginInit();
+      this.lciQuality.BeginInit();
+      this.lciMaxCount.BeginInit();
+      this.lciNeedLevel.BeginInit();
+      this.lciCanCompose.BeginInit();
+      this.lciCanEquip.BeginInit();
+      this.lciCanDelete.BeginInit();
+      this.lciData.BeginInit();
+      this.lciProperty1.BeginInit();
+      this.lciProperty3.BeginInit();
+      this.lciProperty5.BeginInit();
+      this.lciProperty7.BeginInit();
+      this.lciCount.BeginInit();
+      this.lciBindType.BeginInit();
+      this.lciHole.BeginInit();
+      this.lciRefineryLevel.BeginInit();
+      this.lciFusionNeedRate.BeginInit();
+      this.lciFusionType.BeginInit();
+      this.lciFusionRate.BeginInit();
+      this.lciAddTime.BeginInit();
+      this.lciProperty8.BeginInit();
+      this.lciProperty6.BeginInit();
+      this.lciProperty4.BeginInit();
+      this.lciProperty2.BeginInit();
+      this.lciColors.BeginInit();
+      this.lciScript.BeginInit();
+      this.lciCanUse.BeginInit();
+      this.lciCanDrop.BeginInit();
+      this.lciCanStrengthen.BeginInit();
+      this.lciNeedSex.BeginInit();
+      this.lciPic.BeginInit();
+      this.lciLevel.BeginInit();
+      this.lciAgility.BeginInit();
+      this.lciDescription.BeginInit();
+      this.lciCategoryID.BeginInit();
+      this.lciName.BeginInit();
+      this.txtValid.Properties.BeginInit();
+      this.SuspendLayout();
+      this.groupControl1.Controls.Add((Control) this.layoutControl1);
+      this.groupControl1.Location = new Point(0, 0);
+      this.groupControl1.Name = "groupControl1";
+      this.groupControl1.Size = new Size(707, 535);
+      this.groupControl1.TabIndex = 0;
+      this.groupControl1.Text = "Informações";
+      this.layoutControl1.Controls.Add((Control) this.txtTemplateID);
+      this.layoutControl1.Controls.Add((Control) this.txtName);
+      this.layoutControl1.Controls.Add((Control) this.txtRemark);
+      this.layoutControl1.Controls.Add((Control) this.txtCategoryID);
+      this.layoutControl1.Controls.Add((Control) this.txtDescription);
+      this.layoutControl1.Controls.Add((Control) this.txtAttack);
+      this.layoutControl1.Controls.Add((Control) this.txtDefence);
+      this.layoutControl1.Controls.Add((Control) this.txtAgility);
+      this.layoutControl1.Controls.Add((Control) this.txtLuck);
+      this.layoutControl1.Controls.Add((Control) this.txtLevel);
+      this.layoutControl1.Controls.Add((Control) this.txtQuality);
+      this.layoutControl1.Controls.Add((Control) this.txtPic);
+      this.layoutControl1.Controls.Add((Control) this.txtMaxCount);
+      this.layoutControl1.Controls.Add((Control) this.txtNeedSex);
+      this.layoutControl1.Controls.Add((Control) this.txtNeedLevel);
+      this.layoutControl1.Controls.Add((Control) this.ckeCanStrengthen);
+      this.layoutControl1.Controls.Add((Control) this.ckeCanCompose);
+      this.layoutControl1.Controls.Add((Control) this.ckeCanDrop);
+      this.layoutControl1.Controls.Add((Control) this.ckeCanEquip);
+      this.layoutControl1.Controls.Add((Control) this.ckeCanUse);
+      this.layoutControl1.Controls.Add((Control) this.ckeCanDelete);
+      this.layoutControl1.Controls.Add((Control) this.txtScript);
+      this.layoutControl1.Controls.Add((Control) this.txtData);
+      this.layoutControl1.Controls.Add((Control) this.txtColors);
+      this.layoutControl1.Controls.Add((Control) this.txtProperty1);
+      this.layoutControl1.Controls.Add((Control) this.txtProperty2);
+      this.layoutControl1.Controls.Add((Control) this.txtProperty3);
+      this.layoutControl1.Controls.Add((Control) this.txtProperty4);
+      this.layoutControl1.Controls.Add((Control) this.txtProperty5);
+      this.layoutControl1.Controls.Add((Control) this.txtProperty6);
+      this.layoutControl1.Controls.Add((Control) this.txtProperty7);
+      this.layoutControl1.Controls.Add((Control) this.txtProperty8);
+      this.layoutControl1.Controls.Add((Control) this.txtCount);
+      this.layoutControl1.Controls.Add((Control) this.dteAddTime);
+      this.layoutControl1.Controls.Add((Control) this.txtBindType);
+      this.layoutControl1.Controls.Add((Control) this.txtFusionType);
+      this.layoutControl1.Controls.Add((Control) this.txtFusionRate);
+      this.layoutControl1.Controls.Add((Control) this.txtFusionNeedRate);
+      this.layoutControl1.Controls.Add((Control) this.txtHole);
+      this.layoutControl1.Controls.Add((Control) this.txtRefineryLevel);
+      this.layoutControl1.Dock = DockStyle.Fill;
+      this.layoutControl1.Location = new Point(2, 22);
+      this.layoutControl1.Name = "layoutControl1";
+      this.layoutControl1.Root = this.layoutControlGroup1;
+      this.layoutControl1.Size = new Size(703, 511);
+      this.layoutControl1.TabIndex = 0;
+      this.layoutControl1.Text = "layoutControl1";
+      this.txtTemplateID.Location = new Point(94, 12);
+      this.txtTemplateID.Name = "txtTemplateID";
+      this.txtTemplateID.Size = new Size(256, 20);
+      this.txtTemplateID.StyleController = (IStyleController) this.layoutControl1;
+      this.txtTemplateID.TabIndex = 1;
+      this.txtName.Location = new Point(436, 465);
+      this.txtName.Name = "txtName";
+      this.txtName.Size = new Size((int) byte.MaxValue, 20);
+      this.txtName.StyleController = (IStyleController) this.layoutControl1;
+      this.txtName.TabIndex = 2;
+      this.txtRemark.Location = new Point(94, 465);
+      this.txtRemark.Name = "txtRemark";
+      this.txtRemark.Size = new Size(256, 20);
+      this.txtRemark.StyleController = (IStyleController) this.layoutControl1;
+      this.txtRemark.TabIndex = 3;
+      this.txtCategoryID.Location = new Point(436, 441);
+      this.txtCategoryID.Name = "txtCategoryID";
+      this.txtCategoryID.Size = new Size((int) byte.MaxValue, 20);
+      this.txtCategoryID.StyleController = (IStyleController) this.layoutControl1;
+      this.txtCategoryID.TabIndex = 4;
+      this.txtDescription.Location = new Point(436, 417);
+      this.txtDescription.Name = "txtDescription";
+      this.txtDescription.Size = new Size((int) byte.MaxValue, 20);
+      this.txtDescription.StyleController = (IStyleController) this.layoutControl1;
+      this.txtDescription.TabIndex = 5;
+      this.txtAttack.Location = new Point(94, 441);
+      this.txtAttack.Name = "txtAttack";
+      this.txtAttack.Size = new Size(256, 20);
+      this.txtAttack.StyleController = (IStyleController) this.layoutControl1;
+      this.txtAttack.TabIndex = 6;
+      this.txtDefence.Location = new Point(94, 417);
+      this.txtDefence.Name = "txtDefence";
+      this.txtDefence.Size = new Size(256, 20);
+      this.txtDefence.StyleController = (IStyleController) this.layoutControl1;
+      this.txtDefence.TabIndex = 7;
+      this.txtAgility.Location = new Point(436, 393);
+      this.txtAgility.Name = "txtAgility";
+      this.txtAgility.Size = new Size((int) byte.MaxValue, 20);
+      this.txtAgility.StyleController = (IStyleController) this.layoutControl1;
+      this.txtAgility.TabIndex = 8;
+      this.txtLuck.Location = new Point(94, 393);
+      this.txtLuck.Name = "txtLuck";
+      this.txtLuck.Size = new Size(256, 20);
+      this.txtLuck.StyleController = (IStyleController) this.layoutControl1;
+      this.txtLuck.TabIndex = 9;
+      this.txtLevel.Location = new Point(436, 369);
+      this.txtLevel.Name = "txtLevel";
+      this.txtLevel.Size = new Size((int) byte.MaxValue, 20);
+      this.txtLevel.StyleController = (IStyleController) this.layoutControl1;
+      this.txtLevel.TabIndex = 10;
+      this.txtQuality.Location = new Point(94, 369);
+      this.txtQuality.Name = "txtQuality";
+      this.txtQuality.Size = new Size(256, 20);
+      this.txtQuality.StyleController = (IStyleController) this.layoutControl1;
+      this.txtQuality.TabIndex = 11;
+      this.txtPic.Location = new Point(436, 345);
+      this.txtPic.Name = "txtPic";
+      this.txtPic.Size = new Size((int) byte.MaxValue, 20);
+      this.txtPic.StyleController = (IStyleController) this.layoutControl1;
+      this.txtPic.TabIndex = 12;
+      this.txtMaxCount.Location = new Point(94, 345);
+      this.txtMaxCount.Name = "txtMaxCount";
+      this.txtMaxCount.Size = new Size(256, 20);
+      this.txtMaxCount.StyleController = (IStyleController) this.layoutControl1;
+      this.txtMaxCount.TabIndex = 13;
+      this.txtNeedSex.Location = new Point(436, 321);
+      this.txtNeedSex.Name = "txtNeedSex";
+      this.txtNeedSex.Size = new Size((int) byte.MaxValue, 20);
+      this.txtNeedSex.StyleController = (IStyleController) this.layoutControl1;
+      this.txtNeedSex.TabIndex = 14;
+      this.txtNeedLevel.Location = new Point(94, 321);
+      this.txtNeedLevel.Name = "txtNeedLevel";
+      this.txtNeedLevel.Size = new Size(256, 20);
+      this.txtNeedLevel.StyleController = (IStyleController) this.layoutControl1;
+      this.txtNeedLevel.TabIndex = 15;
+      this.ckeCanStrengthen.Location = new Point(436, 298);
+      this.ckeCanStrengthen.Name = "ckeCanStrengthen";
+      this.ckeCanStrengthen.Properties.Caption = "CanStrengthen";
+      this.ckeCanStrengthen.Size = new Size((int) byte.MaxValue, 19);
+      this.ckeCanStrengthen.StyleController = (IStyleController) this.layoutControl1;
+      this.ckeCanStrengthen.TabIndex = 16;
+      this.ckeCanCompose.Location = new Point(94, 298);
+      this.ckeCanCompose.Name = "ckeCanCompose";
+      this.ckeCanCompose.Properties.Caption = "CanCompose";
+      this.ckeCanCompose.Size = new Size(256, 19);
+      this.ckeCanCompose.StyleController = (IStyleController) this.layoutControl1;
+      this.ckeCanCompose.TabIndex = 17;
+      this.ckeCanDrop.Location = new Point(436, 275);
+      this.ckeCanDrop.Name = "ckeCanDrop";
+      this.ckeCanDrop.Properties.Caption = "CanDrop";
+      this.ckeCanDrop.Size = new Size((int) byte.MaxValue, 19);
+      this.ckeCanDrop.StyleController = (IStyleController) this.layoutControl1;
+      this.ckeCanDrop.TabIndex = 18;
+      this.ckeCanEquip.Location = new Point(94, 275);
+      this.ckeCanEquip.Name = "ckeCanEquip";
+      this.ckeCanEquip.Properties.Caption = "CanEquip";
+      this.ckeCanEquip.Size = new Size(256, 19);
+      this.ckeCanEquip.StyleController = (IStyleController) this.layoutControl1;
+      this.ckeCanEquip.TabIndex = 19;
+      this.ckeCanUse.Location = new Point(436, 252);
+      this.ckeCanUse.Name = "ckeCanUse";
+      this.ckeCanUse.Properties.Caption = "CanUse";
+      this.ckeCanUse.Size = new Size((int) byte.MaxValue, 19);
+      this.ckeCanUse.StyleController = (IStyleController) this.layoutControl1;
+      this.ckeCanUse.TabIndex = 20;
+      this.ckeCanDelete.Location = new Point(94, 252);
+      this.ckeCanDelete.Name = "ckeCanDelete";
+      this.ckeCanDelete.Properties.Caption = "CanDelete";
+      this.ckeCanDelete.Size = new Size(256, 19);
+      this.ckeCanDelete.StyleController = (IStyleController) this.layoutControl1;
+      this.ckeCanDelete.TabIndex = 21;
+      this.txtScript.Location = new Point(436, 228);
+      this.txtScript.Name = "txtScript";
+      this.txtScript.Size = new Size((int) byte.MaxValue, 20);
+      this.txtScript.StyleController = (IStyleController) this.layoutControl1;
+      this.txtScript.TabIndex = 22;
+      this.txtData.Location = new Point(94, 228);
+      this.txtData.Name = "txtData";
+      this.txtData.Size = new Size(256, 20);
+      this.txtData.StyleController = (IStyleController) this.layoutControl1;
+      this.txtData.TabIndex = 23;
+      this.txtColors.Location = new Point(436, 204);
+      this.txtColors.Name = "txtColors";
+      this.txtColors.Size = new Size((int) byte.MaxValue, 20);
+      this.txtColors.StyleController = (IStyleController) this.layoutControl1;
+      this.txtColors.TabIndex = 24;
+      this.txtProperty1.Location = new Point(94, 204);
+      this.txtProperty1.Name = "txtProperty1";
+      this.txtProperty1.Size = new Size(256, 20);
+      this.txtProperty1.StyleController = (IStyleController) this.layoutControl1;
+      this.txtProperty1.TabIndex = 25;
+      this.txtProperty2.Location = new Point(436, 180);
+      this.txtProperty2.Name = "txtProperty2";
+      this.txtProperty2.Size = new Size((int) byte.MaxValue, 20);
+      this.txtProperty2.StyleController = (IStyleController) this.layoutControl1;
+      this.txtProperty2.TabIndex = 26;
+      this.txtProperty3.Location = new Point(94, 180);
+      this.txtProperty3.Name = "txtProperty3";
+      this.txtProperty3.Size = new Size(256, 20);
+      this.txtProperty3.StyleController = (IStyleController) this.layoutControl1;
+      this.txtProperty3.TabIndex = 27;
+      this.txtProperty4.Location = new Point(436, 156);
+      this.txtProperty4.Name = "txtProperty4";
+      this.txtProperty4.Size = new Size((int) byte.MaxValue, 20);
+      this.txtProperty4.StyleController = (IStyleController) this.layoutControl1;
+      this.txtProperty4.TabIndex = 28;
+      this.txtProperty5.Location = new Point(94, 156);
+      this.txtProperty5.Name = "txtProperty5";
+      this.txtProperty5.Size = new Size(256, 20);
+      this.txtProperty5.StyleController = (IStyleController) this.layoutControl1;
+      this.txtProperty5.TabIndex = 29;
+      this.txtProperty6.Location = new Point(436, 132);
+      this.txtProperty6.Name = "txtProperty6";
+      this.txtProperty6.Size = new Size((int) byte.MaxValue, 20);
+      this.txtProperty6.StyleController = (IStyleController) this.layoutControl1;
+      this.txtProperty6.TabIndex = 30;
+      this.txtProperty7.Location = new Point(94, 132);
+      this.txtProperty7.Name = "txtProperty7";
+      this.txtProperty7.Size = new Size(256, 20);
+      this.txtProperty7.StyleController = (IStyleController) this.layoutControl1;
+      this.txtProperty7.TabIndex = 31;
+      this.txtProperty8.Location = new Point(436, 108);
+      this.txtProperty8.Name = "txtProperty8";
+      this.txtProperty8.Size = new Size((int) byte.MaxValue, 20);
+      this.txtProperty8.StyleController = (IStyleController) this.layoutControl1;
+      this.txtProperty8.TabIndex = 32;
+      this.txtCount.Location = new Point(94, 108);
+      this.txtCount.Name = "txtCount";
+      this.txtCount.Size = new Size(256, 20);
+      this.txtCount.StyleController = (IStyleController) this.layoutControl1;
+      this.txtCount.TabIndex = 34;
+      this.dteAddTime.EditValue = (object) null;
+      this.dteAddTime.Location = new Point(436, 84);
+      this.dteAddTime.Name = "dteAddTime";
+      this.dteAddTime.Properties.Buttons.AddRange(new EditorButton[1]
+      {
+        new EditorButton(ButtonPredefines.Combo)
+      });
+      this.dteAddTime.Properties.VistaTimeProperties.Buttons.AddRange(new EditorButton[1]
+      {
+        new EditorButton()
+      });
+      this.dteAddTime.Size = new Size((int) byte.MaxValue, 20);
+      this.dteAddTime.StyleController = (IStyleController) this.layoutControl1;
+      this.dteAddTime.TabIndex = 35;
+      this.txtBindType.Location = new Point(94, 84);
+      this.txtBindType.Name = "txtBindType";
+      this.txtBindType.Size = new Size(256, 20);
+      this.txtBindType.StyleController = (IStyleController) this.layoutControl1;
+      this.txtBindType.TabIndex = 36;
+      this.txtFusionType.Location = new Point(94, 60);
+      this.txtFusionType.Name = "txtFusionType";
+      this.txtFusionType.Size = new Size(256, 20);
+      this.txtFusionType.StyleController = (IStyleController) this.layoutControl1;
+      this.txtFusionType.TabIndex = 37;
+      this.txtFusionRate.Location = new Point(436, 60);
+      this.txtFusionRate.Name = "txtFusionRate";
+      this.txtFusionRate.Size = new Size((int) byte.MaxValue, 20);
+      this.txtFusionRate.StyleController = (IStyleController) this.layoutControl1;
+      this.txtFusionRate.TabIndex = 38;
+      this.txtFusionNeedRate.Location = new Point(436, 36);
+      this.txtFusionNeedRate.Name = "txtFusionNeedRate";
+      this.txtFusionNeedRate.Size = new Size((int) byte.MaxValue, 20);
+      this.txtFusionNeedRate.StyleController = (IStyleController) this.layoutControl1;
+      this.txtFusionNeedRate.TabIndex = 39;
+      this.txtHole.Location = new Point(94, 36);
+      this.txtHole.Name = "txtHole";
+      this.txtHole.Size = new Size(256, 20);
+      this.txtHole.StyleController = (IStyleController) this.layoutControl1;
+      this.txtHole.TabIndex = 40;
+      this.txtRefineryLevel.Location = new Point(436, 12);
+      this.txtRefineryLevel.Name = "txtRefineryLevel";
+      this.txtRefineryLevel.Size = new Size((int) byte.MaxValue, 20);
+      this.txtRefineryLevel.StyleController = (IStyleController) this.layoutControl1;
+      this.txtRefineryLevel.TabIndex = 41;
+      this.layoutControlGroup1.CustomizationFormText = "layoutControlGroup1";
+      this.layoutControlGroup1.EnableIndentsWithoutBorders = DefaultBoolean.True;
+      this.layoutControlGroup1.GroupBordersVisible = false;
+      this.layoutControlGroup1.Items.AddRange(new BaseLayoutItem[40]
+      {
+        (BaseLayoutItem) this.lciTemplateID,
+        (BaseLayoutItem) this.lciRemark,
+        (BaseLayoutItem) this.lciAttack,
+        (BaseLayoutItem) this.lciDefence,
+        (BaseLayoutItem) this.lciLuck,
+        (BaseLayoutItem) this.lciQuality,
+        (BaseLayoutItem) this.lciMaxCount,
+        (BaseLayoutItem) this.lciNeedLevel,
+        (BaseLayoutItem) this.lciCanCompose,
+        (BaseLayoutItem) this.lciCanEquip,
+        (BaseLayoutItem) this.lciCanDelete,
+        (BaseLayoutItem) this.lciData,
+        (BaseLayoutItem) this.lciProperty1,
+        (BaseLayoutItem) this.lciProperty3,
+        (BaseLayoutItem) this.lciProperty5,
+        (BaseLayoutItem) this.lciProperty7,
+        (BaseLayoutItem) this.lciCount,
+        (BaseLayoutItem) this.lciBindType,
+        (BaseLayoutItem) this.lciHole,
+        (BaseLayoutItem) this.lciRefineryLevel,
+        (BaseLayoutItem) this.lciFusionNeedRate,
+        (BaseLayoutItem) this.lciFusionType,
+        (BaseLayoutItem) this.lciFusionRate,
+        (BaseLayoutItem) this.lciAddTime,
+        (BaseLayoutItem) this.lciProperty8,
+        (BaseLayoutItem) this.lciProperty6,
+        (BaseLayoutItem) this.lciProperty4,
+        (BaseLayoutItem) this.lciProperty2,
+        (BaseLayoutItem) this.lciColors,
+        (BaseLayoutItem) this.lciScript,
+        (BaseLayoutItem) this.lciCanUse,
+        (BaseLayoutItem) this.lciCanDrop,
+        (BaseLayoutItem) this.lciCanStrengthen,
+        (BaseLayoutItem) this.lciNeedSex,
+        (BaseLayoutItem) this.lciPic,
+        (BaseLayoutItem) this.lciLevel,
+        (BaseLayoutItem) this.lciAgility,
+        (BaseLayoutItem) this.lciDescription,
+        (BaseLayoutItem) this.lciCategoryID,
+        (BaseLayoutItem) this.lciName
+      });
+      this.layoutControlGroup1.Location = new Point(0, 0);
+      this.layoutControlGroup1.Name = "layoutControlGroup1";
+      this.layoutControlGroup1.Size = new Size(703, 511);
+      this.layoutControlGroup1.Text = "layoutControlGroup1";
+      this.layoutControlGroup1.TextVisible = false;
+      this.lciTemplateID.Control = (Control) this.txtTemplateID;
+      this.lciTemplateID.CustomizationFormText = "lciTemplateID";
+      this.lciTemplateID.Location = new Point(0, 0);
+      this.lciTemplateID.Name = "lciTemplateID";
+      this.lciTemplateID.Size = new Size(342, 24);
+      this.lciTemplateID.Text = "TemplateID";
+      this.lciTemplateID.TextSize = new Size(79, 13);
+      this.lciRemark.Control = (Control) this.txtRemark;
+      this.lciRemark.CustomizationFormText = "lciRemark";
+      this.lciRemark.Location = new Point(0, 453);
+      this.lciRemark.Name = "lciRemark";
+      this.lciRemark.Size = new Size(342, 38);
+      this.lciRemark.Text = "Remark";
+      this.lciRemark.TextSize = new Size(79, 13);
+      this.lciAttack.Control = (Control) this.txtAttack;
+      this.lciAttack.CustomizationFormText = "lciAttack";
+      this.lciAttack.Location = new Point(0, 429);
+      this.lciAttack.Name = "lciAttack";
+      this.lciAttack.Size = new Size(342, 24);
+      this.lciAttack.Text = "Attack";
+      this.lciAttack.TextSize = new Size(79, 13);
+      this.lciDefence.Control = (Control) this.txtDefence;
+      this.lciDefence.CustomizationFormText = "lciDefence";
+      this.lciDefence.Location = new Point(0, 405);
+      this.lciDefence.Name = "lciDefence";
+      this.lciDefence.Size = new Size(342, 24);
+      this.lciDefence.Text = "Defence";
+      this.lciDefence.TextSize = new Size(79, 13);
+      this.lciLuck.Control = (Control) this.txtLuck;
+      this.lciLuck.CustomizationFormText = "lciLuck";
+      this.lciLuck.Location = new Point(0, 381);
+      this.lciLuck.Name = "lciLuck";
+      this.lciLuck.Size = new Size(342, 24);
+      this.lciLuck.Text = "Luck";
+      this.lciLuck.TextSize = new Size(79, 13);
+      this.lciQuality.Control = (Control) this.txtQuality;
+      this.lciQuality.CustomizationFormText = "lciQuality";
+      this.lciQuality.Location = new Point(0, 357);
+      this.lciQuality.Name = "lciQuality";
+      this.lciQuality.Size = new Size(342, 24);
+      this.lciQuality.Text = "Quality";
+      this.lciQuality.TextSize = new Size(79, 13);
+      this.lciMaxCount.Control = (Control) this.txtMaxCount;
+      this.lciMaxCount.CustomizationFormText = "lciMaxCount";
+      this.lciMaxCount.Location = new Point(0, 333);
+      this.lciMaxCount.Name = "lciMaxCount";
+      this.lciMaxCount.Size = new Size(342, 24);
+      this.lciMaxCount.Text = "MaxCount";
+      this.lciMaxCount.TextSize = new Size(79, 13);
+      this.lciNeedLevel.Control = (Control) this.txtNeedLevel;
+      this.lciNeedLevel.CustomizationFormText = "lciNeedLevel";
+      this.lciNeedLevel.Location = new Point(0, 309);
+      this.lciNeedLevel.Name = "lciNeedLevel";
+      this.lciNeedLevel.Size = new Size(342, 24);
+      this.lciNeedLevel.Text = "NeedLevel";
+      this.lciNeedLevel.TextSize = new Size(79, 13);
+      this.lciCanCompose.Control = (Control) this.ckeCanCompose;
+      this.lciCanCompose.CustomizationFormText = "lciCanCompose";
+      this.lciCanCompose.Location = new Point(0, 286);
+      this.lciCanCompose.Name = "lciCanCompose";
+      this.lciCanCompose.Size = new Size(342, 23);
+      this.lciCanCompose.Text = "CanCompose";
+      this.lciCanCompose.TextSize = new Size(79, 13);
+      this.lciCanEquip.Control = (Control) this.ckeCanEquip;
+      this.lciCanEquip.CustomizationFormText = "lciCanEquip";
+      this.lciCanEquip.Location = new Point(0, 263);
+      this.lciCanEquip.Name = "lciCanEquip";
+      this.lciCanEquip.Size = new Size(342, 23);
+      this.lciCanEquip.Text = "CanEquip";
+      this.lciCanEquip.TextSize = new Size(79, 13);
+      this.lciCanDelete.Control = (Control) this.ckeCanDelete;
+      this.lciCanDelete.CustomizationFormText = "lciCanDelete";
+      this.lciCanDelete.Location = new Point(0, 240);
+      this.lciCanDelete.Name = "lciCanDelete";
+      this.lciCanDelete.Size = new Size(342, 23);
+      this.lciCanDelete.Text = "CanDelete";
+      this.lciCanDelete.TextSize = new Size(79, 13);
+      this.lciData.Control = (Control) this.txtData;
+      this.lciData.CustomizationFormText = "lciData";
+      this.lciData.Location = new Point(0, 216);
+      this.lciData.Name = "lciData";
+      this.lciData.Size = new Size(342, 24);
+      this.lciData.Text = "Data";
+      this.lciData.TextSize = new Size(79, 13);
+      this.lciProperty1.Control = (Control) this.txtProperty1;
+      this.lciProperty1.CustomizationFormText = "lciProperty1";
+      this.lciProperty1.Location = new Point(0, 192);
+      this.lciProperty1.Name = "lciProperty1";
+      this.lciProperty1.Size = new Size(342, 24);
+      this.lciProperty1.Text = "Property1";
+      this.lciProperty1.TextSize = new Size(79, 13);
+      this.lciProperty3.Control = (Control) this.txtProperty3;
+      this.lciProperty3.CustomizationFormText = "lciProperty3";
+      this.lciProperty3.Location = new Point(0, 168);
+      this.lciProperty3.Name = "lciProperty3";
+      this.lciProperty3.Size = new Size(342, 24);
+      this.lciProperty3.Text = "Property3";
+      this.lciProperty3.TextSize = new Size(79, 13);
+      this.lciProperty5.Control = (Control) this.txtProperty5;
+      this.lciProperty5.CustomizationFormText = "lciProperty5";
+      this.lciProperty5.Location = new Point(0, 144);
+      this.lciProperty5.Name = "lciProperty5";
+      this.lciProperty5.Size = new Size(342, 24);
+      this.lciProperty5.Text = "Property5";
+      this.lciProperty5.TextSize = new Size(79, 13);
+      this.lciProperty7.Control = (Control) this.txtProperty7;
+      this.lciProperty7.CustomizationFormText = "lciProperty7";
+      this.lciProperty7.Location = new Point(0, 120);
+      this.lciProperty7.Name = "lciProperty7";
+      this.lciProperty7.Size = new Size(342, 24);
+      this.lciProperty7.Text = "Property7";
+      this.lciProperty7.TextSize = new Size(79, 13);
+      this.lciCount.Control = (Control) this.txtCount;
+      this.lciCount.CustomizationFormText = "lciCount";
+      this.lciCount.Location = new Point(0, 96);
+      this.lciCount.Name = "lciCount";
+      this.lciCount.Size = new Size(342, 24);
+      this.lciCount.Text = "Count";
+      this.lciCount.TextSize = new Size(79, 13);
+      this.lciBindType.Control = (Control) this.txtBindType;
+      this.lciBindType.CustomizationFormText = "lciBindType";
+      this.lciBindType.Location = new Point(0, 72);
+      this.lciBindType.Name = "lciBindType";
+      this.lciBindType.Size = new Size(342, 24);
+      this.lciBindType.Text = "BindType";
+      this.lciBindType.TextSize = new Size(79, 13);
+      this.lciHole.Control = (Control) this.txtHole;
+      this.lciHole.CustomizationFormText = "lciHole";
+      this.lciHole.Location = new Point(0, 24);
+      this.lciHole.Name = "lciHole";
+      this.lciHole.Size = new Size(342, 24);
+      this.lciHole.Text = "Hole";
+      this.lciHole.TextSize = new Size(79, 13);
+      this.lciRefineryLevel.Control = (Control) this.txtRefineryLevel;
+      this.lciRefineryLevel.CustomizationFormText = "lciRefineryLevel";
+      this.lciRefineryLevel.Location = new Point(342, 0);
+      this.lciRefineryLevel.Name = "lciRefineryLevel";
+      this.lciRefineryLevel.Size = new Size(341, 24);
+      this.lciRefineryLevel.Text = "RefineryLevel";
+      this.lciRefineryLevel.TextSize = new Size(79, 13);
+      this.lciFusionNeedRate.Control = (Control) this.txtFusionNeedRate;
+      this.lciFusionNeedRate.CustomizationFormText = "lciFusionNeedRate";
+      this.lciFusionNeedRate.Location = new Point(342, 24);
+      this.lciFusionNeedRate.Name = "lciFusionNeedRate";
+      this.lciFusionNeedRate.Size = new Size(341, 24);
+      this.lciFusionNeedRate.Text = "FusionNeedRate";
+      this.lciFusionNeedRate.TextSize = new Size(79, 13);
+      this.lciFusionType.Control = (Control) this.txtFusionType;
+      this.lciFusionType.CustomizationFormText = "lciFusionType";
+      this.lciFusionType.Location = new Point(0, 48);
+      this.lciFusionType.Name = "lciFusionType";
+      this.lciFusionType.Size = new Size(342, 24);
+      this.lciFusionType.Text = "FusionType";
+      this.lciFusionType.TextSize = new Size(79, 13);
+      this.lciFusionRate.Control = (Control) this.txtFusionRate;
+      this.lciFusionRate.CustomizationFormText = "lciFusionRate";
+      this.lciFusionRate.Location = new Point(342, 48);
+      this.lciFusionRate.Name = "lciFusionRate";
+      this.lciFusionRate.Size = new Size(341, 24);
+      this.lciFusionRate.Text = "FusionRate";
+      this.lciFusionRate.TextSize = new Size(79, 13);
+      this.lciAddTime.Control = (Control) this.dteAddTime;
+      this.lciAddTime.CustomizationFormText = "lciAddTime";
+      this.lciAddTime.Location = new Point(342, 72);
+      this.lciAddTime.Name = "lciAddTime";
+      this.lciAddTime.Size = new Size(341, 24);
+      this.lciAddTime.Text = "AddTime";
+      this.lciAddTime.TextSize = new Size(79, 13);
+      this.lciProperty8.Control = (Control) this.txtProperty8;
+      this.lciProperty8.CustomizationFormText = "lciProperty8";
+      this.lciProperty8.Location = new Point(342, 96);
+      this.lciProperty8.Name = "lciProperty8";
+      this.lciProperty8.Size = new Size(341, 24);
+      this.lciProperty8.Text = "Property8";
+      this.lciProperty8.TextSize = new Size(79, 13);
+      this.lciProperty6.Control = (Control) this.txtProperty6;
+      this.lciProperty6.CustomizationFormText = "lciProperty6";
+      this.lciProperty6.Location = new Point(342, 120);
+      this.lciProperty6.Name = "lciProperty6";
+      this.lciProperty6.Size = new Size(341, 24);
+      this.lciProperty6.Text = "Property6";
+      this.lciProperty6.TextSize = new Size(79, 13);
+      this.lciProperty4.Control = (Control) this.txtProperty4;
+      this.lciProperty4.CustomizationFormText = "lciProperty4";
+      this.lciProperty4.Location = new Point(342, 144);
+      this.lciProperty4.Name = "lciProperty4";
+      this.lciProperty4.Size = new Size(341, 24);
+      this.lciProperty4.Text = "Property4";
+      this.lciProperty4.TextSize = new Size(79, 13);
+      this.lciProperty2.Control = (Control) this.txtProperty2;
+      this.lciProperty2.CustomizationFormText = "lciProperty2";
+      this.lciProperty2.Location = new Point(342, 168);
+      this.lciProperty2.Name = "lciProperty2";
+      this.lciProperty2.Size = new Size(341, 24);
+      this.lciProperty2.Text = "Property2";
+      this.lciProperty2.TextSize = new Size(79, 13);
+      this.lciColors.Control = (Control) this.txtColors;
+      this.lciColors.CustomizationFormText = "lciColors";
+      this.lciColors.Location = new Point(342, 192);
+      this.lciColors.Name = "lciColors";
+      this.lciColors.Size = new Size(341, 24);
+      this.lciColors.Text = "Colors";
+      this.lciColors.TextSize = new Size(79, 13);
+      this.lciScript.Control = (Control) this.txtScript;
+      this.lciScript.CustomizationFormText = "lciScript";
+      this.lciScript.Location = new Point(342, 216);
+      this.lciScript.Name = "lciScript";
+      this.lciScript.Size = new Size(341, 24);
+      this.lciScript.Text = "Script";
+      this.lciScript.TextSize = new Size(79, 13);
+      this.lciCanUse.Control = (Control) this.ckeCanUse;
+      this.lciCanUse.CustomizationFormText = "lciCanUse";
+      this.lciCanUse.Location = new Point(342, 240);
+      this.lciCanUse.Name = "lciCanUse";
+      this.lciCanUse.Size = new Size(341, 23);
+      this.lciCanUse.Text = "CanUse";
+      this.lciCanUse.TextSize = new Size(79, 13);
+      this.lciCanDrop.Control = (Control) this.ckeCanDrop;
+      this.lciCanDrop.CustomizationFormText = "lciCanDrop";
+      this.lciCanDrop.Location = new Point(342, 263);
+      this.lciCanDrop.Name = "lciCanDrop";
+      this.lciCanDrop.Size = new Size(341, 23);
+      this.lciCanDrop.Text = "CanDrop";
+      this.lciCanDrop.TextSize = new Size(79, 13);
+      this.lciCanStrengthen.Control = (Control) this.ckeCanStrengthen;
+      this.lciCanStrengthen.CustomizationFormText = "lciCanStrengthen";
+      this.lciCanStrengthen.Location = new Point(342, 286);
+      this.lciCanStrengthen.Name = "lciCanStrengthen";
+      this.lciCanStrengthen.Size = new Size(341, 23);
+      this.lciCanStrengthen.Text = "CanStrengthen";
+      this.lciCanStrengthen.TextSize = new Size(79, 13);
+      this.lciNeedSex.Control = (Control) this.txtNeedSex;
+      this.lciNeedSex.CustomizationFormText = "lciNeedSex";
+      this.lciNeedSex.Location = new Point(342, 309);
+      this.lciNeedSex.Name = "lciNeedSex";
+      this.lciNeedSex.Size = new Size(341, 24);
+      this.lciNeedSex.Text = "NeedSex";
+      this.lciNeedSex.TextSize = new Size(79, 13);
+      this.lciPic.Control = (Control) this.txtPic;
+      this.lciPic.CustomizationFormText = "lciPic";
+      this.lciPic.Location = new Point(342, 333);
+      this.lciPic.Name = "lciPic";
+      this.lciPic.Size = new Size(341, 24);
+      this.lciPic.Text = "Pic";
+      this.lciPic.TextSize = new Size(79, 13);
+      this.lciLevel.Control = (Control) this.txtLevel;
+      this.lciLevel.CustomizationFormText = "lciLevel";
+      this.lciLevel.Location = new Point(342, 357);
+      this.lciLevel.Name = "lciLevel";
+      this.lciLevel.Size = new Size(341, 24);
+      this.lciLevel.Text = "Level";
+      this.lciLevel.TextSize = new Size(79, 13);
+      this.lciAgility.Control = (Control) this.txtAgility;
+      this.lciAgility.CustomizationFormText = "lciAgility";
+      this.lciAgility.Location = new Point(342, 381);
+      this.lciAgility.Name = "lciAgility";
+      this.lciAgility.Size = new Size(341, 24);
+      this.lciAgility.Text = "Agility";
+      this.lciAgility.TextSize = new Size(79, 13);
+      this.lciDescription.Control = (Control) this.txtDescription;
+      this.lciDescription.CustomizationFormText = "lciDescription";
+      this.lciDescription.Location = new Point(342, 405);
+      this.lciDescription.Name = "lciDescription";
+      this.lciDescription.Size = new Size(341, 24);
+      this.lciDescription.Text = "Description";
+      this.lciDescription.TextSize = new Size(79, 13);
+      this.lciCategoryID.Control = (Control) this.txtCategoryID;
+      this.lciCategoryID.CustomizationFormText = "lciCategoryID";
+      this.lciCategoryID.Location = new Point(342, 429);
+      this.lciCategoryID.Name = "lciCategoryID";
+      this.lciCategoryID.Size = new Size(341, 24);
+      this.lciCategoryID.Text = "CategoryID";
+      this.lciCategoryID.TextSize = new Size(79, 13);
+      this.lciName.Control = (Control) this.txtName;
+      this.lciName.CustomizationFormText = "lciName";
+      this.lciName.Location = new Point(342, 453);
+      this.lciName.Name = "lciName";
+      this.lciName.Size = new Size(341, 38);
+      this.lciName.Text = "Name";
+      this.lciName.TextSize = new Size(79, 13);
+      this.txtValid.Location = new Point(94, 228);
+      this.txtValid.Name = "txtValid";
+      this.txtValid.Size = new Size(580, 20);
+      this.txtValid.TabIndex = 33;
+      this.btnCancel.Location = new Point(582, 541);
+      this.btnCancel.Name = "btnCancel";
+      this.btnCancel.Size = new Size(55, 22);
+      this.btnCancel.TabIndex = 98;
+      this.btnCancel.Text = "Sair";
+      this.btnCancel.Click += new EventHandler(this.btnCancel_Click);
+      this.btnSave.Location = new Point(499, 541);
+      this.btnSave.Name = "btnSave";
+      this.btnSave.Size = new Size(58, 22);
+      this.btnSave.TabIndex = 99;
+      this.btnSave.Text = "Salvar";
+      this.btnSave.Click += new EventHandler(this.btnSave_Click);
+      this.AutoScaleDimensions = new SizeF(6f, 13f);
+      this.AutoScaleMode = AutoScaleMode.Font;
+      this.ClientSize = new Size(707, 568);
+      this.Controls.Add((Control) this.btnSave);
+      this.Controls.Add((Control) this.btnCancel);
+      this.Controls.Add((Control) this.groupControl1);
+      this.Controls.Add((Control) this.txtValid);
+      this.Name = nameof (FrmShop_Goods);
+      this.Text = "Shop_Goods";
+      this.Load += new EventHandler(this.FrmShop_Goods_Load);
+      this.groupControl1.EndInit();
+      this.groupControl1.ResumeLayout(false);
+      this.layoutControl1.EndInit();
+      this.layoutControl1.ResumeLayout(false);
+      this.txtTemplateID.Properties.EndInit();
+      this.txtName.Properties.EndInit();
+      this.txtRemark.Properties.EndInit();
+      this.txtCategoryID.Properties.EndInit();
+      this.txtDescription.Properties.EndInit();
+      this.txtAttack.Properties.EndInit();
+      this.txtDefence.Properties.EndInit();
+      this.txtAgility.Properties.EndInit();
+      this.txtLuck.Properties.EndInit();
+      this.txtLevel.Properties.EndInit();
+      this.txtQuality.Properties.EndInit();
+      this.txtPic.Properties.EndInit();
+      this.txtMaxCount.Properties.EndInit();
+      this.txtNeedSex.Properties.EndInit();
+      this.txtNeedLevel.Properties.EndInit();
+      this.ckeCanStrengthen.Properties.EndInit();
+      this.ckeCanCompose.Properties.EndInit();
+      this.ckeCanDrop.Properties.EndInit();
+      this.ckeCanEquip.Properties.EndInit();
+      this.ckeCanUse.Properties.EndInit();
+      this.ckeCanDelete.Properties.EndInit();
+      this.txtScript.Properties.EndInit();
+      this.txtData.Properties.EndInit();
+      this.txtColors.Properties.EndInit();
+      this.txtProperty1.Properties.EndInit();
+      this.txtProperty2.Properties.EndInit();
+      this.txtProperty3.Properties.EndInit();
+      this.txtProperty4.Properties.EndInit();
+      this.txtProperty5.Properties.EndInit();
+      this.txtProperty6.Properties.EndInit();
+      this.txtProperty7.Properties.EndInit();
+      this.txtProperty8.Properties.EndInit();
+      this.txtCount.Properties.EndInit();
+      this.dteAddTime.Properties.VistaTimeProperties.EndInit();
+      this.dteAddTime.Properties.EndInit();
+      this.txtBindType.Properties.EndInit();
+      this.txtFusionType.Properties.EndInit();
+      this.txtFusionRate.Properties.EndInit();
+      this.txtFusionNeedRate.Properties.EndInit();
+      this.txtHole.Properties.EndInit();
+      this.txtRefineryLevel.Properties.EndInit();
+      this.layoutControlGroup1.EndInit();
+      this.lciTemplateID.EndInit();
+      this.lciRemark.EndInit();
+      this.lciAttack.EndInit();
+      this.lciDefence.EndInit();
+      this.lciLuck.EndInit();
+      this.lciQuality.EndInit();
+      this.lciMaxCount.EndInit();
+      this.lciNeedLevel.EndInit();
+      this.lciCanCompose.EndInit();
+      this.lciCanEquip.EndInit();
+      this.lciCanDelete.EndInit();
+      this.lciData.EndInit();
+      this.lciProperty1.EndInit();
+      this.lciProperty3.EndInit();
+      this.lciProperty5.EndInit();
+      this.lciProperty7.EndInit();
+      this.lciCount.EndInit();
+      this.lciBindType.EndInit();
+      this.lciHole.EndInit();
+      this.lciRefineryLevel.EndInit();
+      this.lciFusionNeedRate.EndInit();
+      this.lciFusionType.EndInit();
+      this.lciFusionRate.EndInit();
+      this.lciAddTime.EndInit();
+      this.lciProperty8.EndInit();
+      this.lciProperty6.EndInit();
+      this.lciProperty4.EndInit();
+      this.lciProperty2.EndInit();
+      this.lciColors.EndInit();
+      this.lciScript.EndInit();
+      this.lciCanUse.EndInit();
+      this.lciCanDrop.EndInit();
+      this.lciCanStrengthen.EndInit();
+      this.lciNeedSex.EndInit();
+      this.lciPic.EndInit();
+      this.lciLevel.EndInit();
+      this.lciAgility.EndInit();
+      this.lciDescription.EndInit();
+      this.lciCategoryID.EndInit();
+      this.lciName.EndInit();
+      this.txtValid.Properties.EndInit();
+      this.ResumeLayout(false);
+    }
+  }
+}

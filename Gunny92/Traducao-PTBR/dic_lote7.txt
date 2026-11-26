@@ -1,0 +1,228 @@
+# ============================================================================
+# LOTE 7 - corrige compostos que estavam saindo "sala de palavras"
+# ============================================================================
+
+# ---------- COMPOSTOS QUEBRADOS ----------
+Thuốc ma thuật	Remédio Mágico	200
+Tình yêu giản đơn	Amor Simples	200
+Băng keo	Fita Adesiva	200
+Băng keo lớn	Fita Adesiva Grande	200
+Băng keo nhỏ	Fita Adesiva Pequena	200
+Đàn Lồng	Lanterna	200
+Quà Cống Hiến	Presente de Doação	200
+Cống Hiến	Doação	200
+Quà Cứu Viện	Presente de Resgate	200
+Cứu Viện	Resgate	100
+Đá Viên	Pedra Redonda	200
+Viên	Pílula	1
+Quà Giảm Giá	Presente de Desconto	200
+Giảm giá	Desconto	200
+Tình yêu	Amor	200
+Quà Thăm Hiểm	Presente Expedição	100
+Quà Hạng	Presente Rank	200
+Hạng	Rank	1
+ngân hàng	Banco	100
+Quà Tuần	Presente Semanal	200
+tuần	Semana	1
+Cấp tình bạn	Nível de Amizade	200
+Đòn bẩy	Alavanca	200
+Đá tảng	Rocha	200
+Muối ăn	Sal de Mesa	200
+Quà Nạp	Presente de Recarga	200
+Quà Server	Presente do Servidor	200
+Quà Sự Kiện	Presente do Evento	200
+Sự kiện	Evento	100
+Quà Thanh Toán	Presente de Pagamento	200
+Thanh toán	Pagamento	100
+Mùa thu	Outono	200
+Mùa hè	Verão	200
+Mùa xuân	Primavera	200
+Mùa đông	Inverno	200
+Hoa hướng dương	Girassol	200
+Cây bàng	Árvore de Plata	200
+Băng keo lớn	Fita Adesiva Grande	200
+Kẹo bơ	Caramelo	200
+Bánh mì ngọt	Pão Doce	200
+Sữa chua	Iogurte	200
+Phở bò	Pho de Carne	200
+Bún riêu	Bún de Frango	200
+Chè đậu	Bolo de Feijão	200
+Xôi gà	Xôi de Galo	200
+Gà sống	Galo Vivo	200
+Bắn súng	Atirar	200
+Trượt tuyết	Esquiar	200
+Trượt nước	Deslizar na Água	200
+Bơi ngựa	Cavalgar	200
+Đua ngựa	Corrida de Cavalos	200
+Lội nước	Nadar	200
+Nhảy dây	Pular Corda	200
+Dây leo	Corda de Escalada	200
+Chèo thuyền	Remar	200
+Thuyền đánh	Banco de Pescar	200
+Câu cá	Pescar	200
+Lưới câu	Rede de Pesca	200
+Cần câu	Vara de Pesca	200
+Mồi câu	Isca	200
+Giỏ câu	Cesto de Pesca	200
+Thời tiết	Tempo	200
+Trời mưa	Chuva	200
+Trời nắng	Sol	200
+Gió mạnh	Vento Forte	200
+Bão tố	Tempestade	200
+Sóng thần	Tsunami	200
+Động đất	Terremoto	200
+Núi lửa	Volcão	200
+Hỏa hoạn	Incêndio	200
+Tai nạn	Acidente	200
+Cứu hộ	Resgate	200
+Trinh thám	Detetive	200
+Mật mã	Código Secreto	200
+Ẩn thân	Esconderijo	200
+Hộ tống	Escolta	200
+Tuần tra	Patrulha	200
+Vệ binh	Guarda	200
+Cảnh giác	Alerta	200
+Pháo đài	Bastião	200
+Cổng thành	Portão	200
+Tường thành	Muralha	200
+Hào sâu	Fosso	200
+Bắn tỉa	Atirador	200
+Cung thuỷ	Arco de Água	200
+Mũi tên	Seta	200
+Tên lửa	Rajada de Fogo	200
+Tuyết lởn	Avalanche	200
+Đá tảng lớn	Rocha Grande	200
+Hang động	Caverna	200
+Mỏ vàng	Mina de Ouro	200
+Mỏ đá	Mina de Pedra	200
+Mỏ than	Mina de Carvão	200
+Suối nước	Nascente	200
+Thác nước	Cachoeira	200
+Ao hồ	Lago	200
+Bãi biển	Praia	200
+Rừng thông	Floresta de Pinheiros	200
+Đồng cỏ	Campo	200
+Sa mạc	Deserto	200
+Rừng rậm	Floresta Densa	200
+Trăng lưỡi liềm	Lua Crescente	200
+Mặt trời mọc	Nascer do Sol	200
+Mặt trời lặn	Pôr do Sol	200
+Sao băng	Estrela Cadente	200
+Cầu vồng	Arco-Íris	200
+Mây cầu vồng	Arco-Íris de Nuvens	200
+Cầu vồng kỳ ảo	Arco-Íris Mágico	200
+Hoa anh đào	Flor de Cerejeira	200
+Rợn da	Gelo na Pele	200
+Nóng rực	Quente	200
+Lạnh cóng	Frio Congelante	200
+Ấm áp	Acolhedor	200
+Mát lạnh	Fresco	200
+Tiếng vang	Eco	200
+Tiếng nổ	Golpe Sonoro	200
+Tiếng chuông	Campainha	200
+Tiếng kêu	Grito	200
+Cánh cò	Braço do Guindaste	200
+Tháp canh	Farol	200
+Đèn lồng	Lanterna	200
+Đuốc	Tocha	200
+Lửa trại	Fogueira	200
+Nước mắt	Lágrima	200
+Nước mồ hôi	Suor	200
+Mồ hôi	Suor	200
+Khăn lông	Toalha de Pelo	200
+Khăn tắm	Toalha	200
+Xà phòng	Sabonete	200
+Bóng đèn	Lâmpada	200
+Gương	Espelho	200
+Lược	Pente	200
+Nước hoa	Perfume	200
+Sữa tắm	Shampoo	200
+Kem đánh răng	Pasta de Dente	200
+Bàn chải	Escova de Dentes	200
+Bông tay	Cotão	200
+Quần áo	Roupa	200
+Giày	Sapato	200
+Mũ	Boné	200
+Nón	Boné	100
+Khăn	Bandana	100
+Tất	Meias	200
+Găng tay	Luvas	200
+Thắt lưng	Cinto	200
+Nút	Botão	200
+Túi	Saco	100
+Ví	Carteira	200
+Óng kính	Óculos	200
+Kính râm	Óculos de Sol	200
+Mặt nạ	Máscara	100
+Mũ bảo hiểm	Capacete	200
+Mặt kính	Máscara	200
+Mông	Quad	200
+Cánh tay	Braço	200
+Chân	Pé	200
+Đầu	Cabeça	200
+Bụng	Barriga	200
+Lưng	Costas	200
+Tim	Coração	100
+Chổi	Vassoura	200
+Xẻng	Pá	200
+Cây sào	Enxada	200
+Thùng rác	Lixeira	200
+Chậu	Bacia	200
+Chén	Copo	200
+Đĩa	Prato	200
+Nĩa	Garfo	200
+Thìa	Colher	200
+ dao	Faca	200
+Kéo	Tesoura	200
+Chìa khóa	Chave	200
+Ổ khóa	Cadeado	200
+Giày dép	Calçado	200
+Ba lô	Mochila	200
+Vali	Mala	200
+Hộp búp phê	Cofre	200
+Rương	Baú	100
+Tủ	Armário	200
+Kệ	Estante	200
+Bàn	Mesa	200
+Ghế	Cadeira	200
+Sofa	Sofá	200
+Giường	Cama	200
+Gối	Travesseiro	200
+Chăn	Cobertor	200
+Đèn ngủ	Lanterna	200
+Cửa sổ	Janela	200
+Cửa	Porta	200
+Tường	Parede	200
+Sàn	Piso	200
+Trần	Teto	200
+Lầu	Andar	200
+Cầu thang	Escada	200
+Vườn	Jardim	200
+Cây	Árvore	1
+Hoa	Flor	1
+Cỏ	Grama	1
+Lá	Folha	200
+Rễ	Raiz	200
+Cành	Galho	200
+Trái	Fruta	1
+Hạt	Semente	200
+Thân	Caule	200
+Vỏ	Casca	100
+Nhựa	Resina	200
+Mủi	Nariz	200
+Miệng	Boca	200
+Mắt	Olho	200
+Tai	Orelha	200
+Nariz	Nariz	100
+Cằm	Queixo	200
+Tóa	Cabelo	200
+Răng	Dente	200
+Lưỡi	Língua	200
+Cổ	Pescoço	200
+Vai	Ombro	200
+Khuỷu	Cotovelo	200
+Bàn tay	Mão	200
+Ngón tay	Dedo	200
+Đầu gối	Joelho	200
+Bắp chân	Canela	200
+Bàn chân	Pé	200

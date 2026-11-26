@@ -1,0 +1,32 @@
+# Gunny92 - build e dependencias
+Gunny92/**/bin/
+Gunny92/**/obj/
+Gunny92/**/packages/
+Gunny92/**/node_modules/
+Gunny92/**/.vs/
+Gunny92/**/dist/
+Gunny92/**/win-unpacked/
+Gunny92/**/win-ia32-unpacked/
+Gunny92/**/*.suo
+Gunny92/**/*.user
+Gunny92/**/*.pdb
+Gunny92/**/*.dll
+Gunny92/**/*.exe
+Gunny92/**/*.nupkg
+Gunny92/**/*.snapedata
+Gunny92/**/backups/
+Gunny92/**/_backup*/
+Gunny92/**/logs/
+Gunny92/**/*.log
+Gunny92/**/*.bak
+Gunny92/**/*.tmp
+Gunny92/**/*.cache
+
+# Segredos (nunca versionar)
+**/.env
+**/.voice-secret
+**/*.pfx
+**/*.pem
+**/*.key
+**/*.p12
+**/*.jks

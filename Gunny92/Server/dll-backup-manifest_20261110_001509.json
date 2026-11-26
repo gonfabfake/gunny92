@@ -1,0 +1,34 @@
+﻿[
+    {
+        "ActivePath":  "D:\\Gunny92\\Server\\road\\Game.Logic.dll",
+        "OriginalSha256":  "310D9C1756BF056ADABFD801CFF9A7EBD6515EB1CCA9C00CA50CCEF282176769",
+        "BackupPath":  "D:\\Gunny92\\Server\\road\\backup_20261110_001509\\Game.Logic.dll",
+        "BackupSha256":  "310D9C1756BF056ADABFD801CFF9A7EBD6515EB1CCA9C00CA50CCEF282176769",
+        "BuildSource":  "D:\\Gunny92\\gameSrc\\Game.Logic\\bin\\Debug\\Game.Logic.dll",
+        "BuildSha256":  "9C179B556FDA26F2ABA46E56E7FBBE49ABFA9F44BD5A45F0EE38F595D1A5A5CB"
+    },
+    {
+        "ActivePath":  "D:\\Gunny92\\Server\\road\\Game.Server.dll",
+        "OriginalSha256":  "C27B2DD88C40ABFE7E0211C9FC4FE5E02B33A505B778B9DBD9658C421D9C1BBA",
+        "BackupPath":  "D:\\Gunny92\\Server\\road\\backup_20261110_001509\\Game.Server.dll",
+        "BackupSha256":  "C27B2DD88C40ABFE7E0211C9FC4FE5E02B33A505B778B9DBD9658C421D9C1BBA",
+        "BuildSource":  "D:\\Gunny92\\gameSrc\\Game.Server\\bin\\Debug\\Game.Server.dll",
+        "BuildSha256":  "A79E08E548D8AC1D853A440D9D51E16AF458B4A565D6F1801F0A9A338E1A4A69"
+    },
+    {
+        "ActivePath":  "D:\\Gunny92\\Server\\fight\\Game.Logic.dll",
+        "OriginalSha256":  "310D9C1756BF056ADABFD801CFF9A7EBD6515EB1CCA9C00CA50CCEF282176769",
+        "BackupPath":  "D:\\Gunny92\\Server\\fight\\backup_20261110_001509\\Game.Logic.dll",
+        "BackupSha256":  "310D9C1756BF056ADABFD801CFF9A7EBD6515EB1CCA9C00CA50CCEF282176769",
+        "BuildSource":  "D:\\Gunny92\\gameSrc\\Game.Logic\\bin\\Debug\\Game.Logic.dll",
+        "BuildSha256":  "9C179B556FDA26F2ABA46E56E7FBBE49ABFA9F44BD5A45F0EE38F595D1A5A5CB"
+    },
+    {
+        "ActivePath":  "D:\\Gunny92\\Server\\fight\\Fighting.Server.dll",
+        "OriginalSha256":  "FB306B1BDAB065A19906A6F79CB4B8957DD2533A970F92D0053B91BC04418C55",
+        "BackupPath":  "D:\\Gunny92\\Server\\fight\\backup_20261110_001509\\Fighting.Server.dll",
+        "BackupSha256":  "FB306B1BDAB065A19906A6F79CB4B8957DD2533A970F92D0053B91BC04418C55",
+        "BuildSource":  "D:\\Gunny92\\gameSrc\\Fighting.Server\\bin\\Debug\\Fighting.Server.dll",
+        "BuildSha256":  "991EB0422560C7BF4BD690103C703D9CE15B23E159F6DA8415150F72B4E88610"
+    }
+]

@@ -1,0 +1,1661 @@
+# Pacote de idioma PT-BR
+Game.Server.Hello: Olá.
+
+# Pacote de protocolo sem prefixo de namespace
+ConsortiaAllyAddHandler.Add_Success1: Cancelamento bem-sucedido.
+ConsortiaAllyAddHandler.Add_Success2: Declaração de guerra bem sucedida.
+ConsortiaAllyAddHandler.Add_Failed: A operação falhou.
+ConsortiaApplyAllyAddHandler.Add_Success:Solicitação enviada com sucesso.
+ConsortiaApplyAllyAddHandler.Add_Failed:Falha ao enviar solicitação.
+ConsortiaApplyAllyDeleteHandler.Success:Excluído com sucesso.
+ConsortiaApplyAllyDeleteHandler.Failed:Falha na exclusão.
+ConsortiaApplyAllyDeleteHandler.Failed:Recuse-se a pedir permissão para falhar.
+ConsortiaApplyAllyDeleteHandler.Success:Permissão recusada com sucesso.
+ConsortiaApplyLoginHandler.ADD_Success:Solicitação enviada com sucesso.
+ConsortiaApplyLoginHandler.ADD_Failed:Falha ao enviar solicitação.
+ConsortiaApplyLoginHandler.DELETE_Success:Exclua a permissão com sucesso.
+ConsortiaApplyLoginPassHandler.Failed:Falha na aprovação do convite.
+ConsortiaApplyLoginPassHandler.Success:A facção aprovou o convite com sucesso.
+ConsortiaChangeChairmanHandler.Failed:A transferência do presidente falhou.
+ConsortiaChangeChairmanHandler.Success1:Renda-se ao presidente para <
+ConsortiaChangeChairmanHandler.Success2:>.
+ConsortiaDescriptionUpdateHandler.Success:Atualizacom sucesso.
+ConsortiaDescriptionUpdateHandler.Failed:Falha na atualização.
+ConsortiaDisbandHandler.Success1:<
+ConsortiaDisbandHandler.Success2:>Dissolvido.
+ConsortiaDisbandHandler.Failed:A guilda se desfez e falhou.
+ConsortiaDutyDeleteHandler.Failed:Exclusão de posição com falha.
+ConsortiaDutyDeleteHandler.Success:Posição excluída com sucesso.
+ConsortiaDutyUpdateHandler.Failed:Falha na atualização do trabalho.
+ConsortiaDutyUpdateHandler.Success:Posição atualizada com sucesso.
+ConsortiaInviteAddHandler.Failed:Convide o fracasso.
+ConsortiaInviteAddHandler.Success:Convite enviado com sucesso.
+ConsortiaInviteDeleteHandler.Failed:Falha ao excluir o convite.
+ConsortiaInviteDeleteHandler.Success:Convite excluído com sucesso.
+ConsortiaInvitePassHandler.Failed:Por falha no convite.
+ConsortiaInvitePassHandler.Success:Aprovado no convite com sucesso.
+ConsortiaIsBanChatHandler.Failed:A operação falhou.
+ConsortiaIsBanChatHandler.Success:Operação bem-sucedida.
+ConsortiaPlacardUpdateHandler.Failed:Falha na atualização.
+ConsortiaPlacardUpdateHandler.Success:Atualizacom sucesso.
+ConsortiaUserDeleteHandler.ExitFailed:Falha ao sair da guilda.
+ConsortiaUserDeleteHandler.KickFailed:A expulsão da guilda falhou.
+ConsortiaUserDeleteHandler.ExitSuccess:Saiu da guilda com sucesso.
+ConsortiaUserDeleteHandler.KickSuccess:Expulso com sucesso da guilda.
+ConsortiaUserGradeUpdateHandler.Failed:A operação falhou.
+ConsortiaUserGradeUpdateHandler.Success:Operação bem-sucedida.
+ConsortiaUserRemarkHandler.Failed:A operação falhou.
+ConsortiaUserRemarkHandler.Success:Operação bem-sucedida.
+FriendAddHandler.Falied:Bons amigos já existem.
+FriendAddHandler.Success:Não existe, apelido de erro.
+FriendAddHandler.Success2:Amigos adicionados com sucesso
+GameTakeTempItemsHandler.Msg:A bagagem está cheia. Itens enviados por e-mail.
+GameUserCreateHandler.Failed:A sala está cheia. Tente novamente mais tarde.
+GameUserLoginHandler.Capture:Atualmente não existem tipos de quartos adequados disponíveis.
+GameUserLoginHandler.Team:Atualmente não existem tipos de quartos adequados disponíveis.
+GameUserLoginHandler.Failed:Esta sala está cheia.
+GameUserStartHandler.Failed:A equipe está desequilibrada ou despreparada.
+GameUserStartHandler.Failed2:Tem uma equipe que não está preparada.
+GoodsPresentHandler.Success:Doação enviada com sucesso.
+GoodsPresentHandler.Content:Envie para seu amigo 1 [
+GoodsPresentHandler.NoMoney:As moedas não são suficientes.
+GoodsPresentHandler.NoUser:O usuário não existe.
+ItemComposeHandler.NoMoney:As moedas não são suficientes.
+ItemComposeHandler.NoLevel:Os atributos do item são superiores aos atributos da gema.
+ItemComposeHandler.NoCondition:As condições de composição do item estão incorretas.
+ItemFusionHandler.NoMoney:As moedas não são suficientes.
+ItemFusionHandler.NoPlace:Não há espaço suficiente na bagagem.
+ItemFusionHandler.NoCondition:Os itens não podem ser fundidos.
+ItemFusionHandler.ItemNotEnough:Os itens não estão em quantidade suficiente.
+ItemOverdueHandler.Content:O item expirou.
+ItemOverdueHandler.Title:O item expirou.
+ItemStrengthenHandler.NoMoney:As moedas não são suficientes.
+ItemStrengthenHandler.NoStrength:Este item não pode ser aprimorado.
+ItemStrengthenHandler.Content1:Não elegível para aprimorar itens, mínimo necessário: [
+ItemStrengthenHandler.Content2:] pedra.
+ItemStrengthenHandler.NoCondition:A condição de aprimoramento do item relata um erro.
+MailGetAttachHandler.Falied:Falha ao receber e-mail.
+MailGetAttachHandler.NoMoney:As moedas não são suficientes.
+MailGetAttachHandler.Success:E-mail recebicom sucesso.
+MailGetAttachHandler.NoPlace:O inventário está cheio, os itens não podem ser salvos.
+OpenUpArkHandler.NoPlace:Não há espaço suficiente na bagagem.
+OpenUpArkHandler.Start:Você recebe 
+OpenUpArkHandler.Money:  Cupons, 
+OpenUpArkHandler.Gold:  ouro,
+OpenUpArkHandler.GiftToken: cerimônia de ouro,
+OpenUpArkHandler.Exp: experiência,
+PropBuyHandler.NoMoney:Moedas de ouro não são suficientes.
+UserBuyItemHandler.Success:Compra realizada com sucesso.
+UserBuyItemHandler.Save:Salvo com sucesso.
+UserBuyItemHandler.Title:Compre itens [
+UserBuyItemHandler.Mail:Bagagem insuficiente, itens armazenados.
+UserBuyItemHandler.NoMoney:As moedas não são suficientes.
+UserLoginHandler.EditionError:A versão do cliente é muito baixa. Limpe o cache e tente novamente.
+UserLoginHandler.Forbid:Sua conta está bloqueada. Se você tiver alguma dúvida, entre em contato com o suporte ao cliente.
+UserLoginHandler.Register:Por favor registre sua imagem antes de entrar no jogo.
+UserLoginHandler.OverTime:Seu login expirou, faça login novamente.
+UserLoginHandler.LoginError:Sua conta já está logada em outro lugar.
+UserLoginHandler.ServerError:Falha no login no servidor, tente acessar outro servidor...
+UserPrivateChatHandler.NoUser:Este usuário não está disponível ou não está online.
+UserSendMailHandler.Success:E-mail enviacom sucesso.
+UserSendMailHandler.Failed1:Não é possível me enviar e-mail.
+UserSendMailHandler.Failed2:O usuário não existe.
+ConsortiaApplyAllyPassHandler.Success:Processacom sucesso.
+ConsortiaApplyAllyPassHandler.Failed:Falha ao processar.
+UserItemContineueHandler.NoMoney:O dinheiro não é suficiente.
+MailGetAttachHandler.Deduct:Dedução bem-sucedida,
+ConsortiaUpGradeHandler.Success:A guilda subiu de nível com sucesso.
+ConsortiaUpGradeHandler.Failed:Devido a um erro de sistema, o nivelamento da guilda falhou, tente novamente mais tarde.
+ConsortiaCreateHandler.Failed:Crie fracasso.
+ConsortiaCreateHandler.Success:Criado com sucesso.
+OpenUpArkHandler.Title:Abra o baú de itens recebidos [
+OpenUpArkHandler.Content1:Porque quando você abre o inventário que já está cheio, [
+OpenUpArkHandler.Content2:] é enviado para seu e-mail.
+OpenUpArkHandler.Mail:Itens enviados temporariamente pelo e-mail, 
+ConsortiaUpGradeHandler.NoUpGrade:Não é mais possível subir de nível.
+ConsortiaUpGradeHandler.NoItem:Faltando itens de nivelamento.
+ConsortiaUpGradeHandler.NoConsortia:A guilda não existe.
+ConsortiaUpGradeHandler.NoGold:As moedas não são suficientes.
+ConsortiaChangeChairmanHandler.NoName:O nome de usuário não pode ficar em branco.
+ConsortiaChangeChairmanHandler.Self:Não é possível enviar para mim.
+ConsortiaChatHandler.IsBanChat:Você foi proibido de falar.
+ConsortiaCreateHandler.Long:O nome do trabalho de integração é muito longo.
+ConsortiaDescriptionUpdateHandler.Long:O conteúdo de entrada é muito longo.
+ConsortiaDutyUpdateHandler.Long:O título de membro inserido é muito longo.
+ConsortiaPlacardUpdateHandler.Long:O conteúdo de entrada é muito longo.
+ConsortiaUserRemarkHandler.Long:O conteúdo de entrada é muito longo.
+ActivePullDownHandler.Fail:Falha ao receber.
+ActivePullDownHandler.Fail2:Este evento não existe
+ActivePullDownHandler.Fail3:Este evento não está aberto ou fechado.
+
+
+
+
+
+Game.Server.GameObjects.Equip:Equipamento
+Game.Server.GameObjects.Prop:Adereços
+Game.Server.GameObjects.Task:Missão 
+Game.Server.GameObjects.NoEquip:O item não pode ser equipado.
+Game.Server.GameObjects.CanEquip:Você não pode usar este equipamento.
+Game.Server.GameObjects.CanLevel:O nível está muito baixo, este equipamento não pode ser usado.
+
+
+
+Game.Server.GameUtils.Title:O item expirou.
+Game.Server.GameUtils.Content:O item expirou.
+
+
+Game.Server.Managers.GameStart:O jogo começou.
+Game.Server.Managers.PWDError:A senha está incorreta.
+Game.Server.Managers.ConsortiaError:Não é a mesma Guilda.
+
+
+Game.Server.Quests.NoQuest:A tarefa não existe.
+Game.Server.Quests.QuestFull:A lista de missões está cheia.
+Game.Server.Quests.NoTime:A hora da missão chegou.
+Game.Server.Quests.TimeOver:A tarefa está atrasada.
+Game.Server.Quests.LevelLow:O nível do personagem não é suficiente.
+Game.Server.Quests.LevelTop:O nível do personagem é muito alto.
+Game.Server.Quests.NoFinish:A missão anterior não foi concluída.
+Game.Server.Quests.Have:Aceitei esta missão.
+Game.Server.Quests.NoRepeat:Esta tarefa não pode ser duplicada.
+Game.Server.Quests.Rest:Por favor, tente novamente mais tarde.
+Game.Server.Quests.BagFull:O inventário está cheio, não é possível completar a missão.
+
+
+
+Game.Server.SceneGames.TankHandle.PropFull:A barra de ferramentas está cheia, não foi possível recuperá-la.
+Game.Server.SceneGames.KickRoom:Você é empurrado para fora da sala.
+Game.Server.SceneGames.NoEquip:Sem armas.
+Game.Server.SceneGames.NoConsortia:Nem todos estão na mesma guilda.
+Game.Server.SceneGames.KickMsg1:Sua rede está muito lenta. Verifique sua rede e tente novamente.
+Game.Server.SceneGames.KickMsg2:Sua rede está muito lenta. Verifique sua rede e tente novamente.
+Game.Server.SceneGames.KickMsg3:O tempo de espera foi muito longo.
+Game.Server.SceneGames.OnStopping.Msg1:Desafio <
+Game.Server.SceneGames.OnStopping.Msg2:> Vitória.
+Game.Server.SceneGames.OnStopping.Msg3:tenho <
+Game.Server.SceneGames.OnStopping.Msg4:> ataque.
+Game.Server.SceneGames.KickRoom2:foi empurrado para fora da sala.
+Game.Server.SceneGames.PairUpTimeOut:No momento não há equipe adequada. Tente novamente mais tarde.
+
+Game.Server.LoginNext:Sua conta já está logada em outro lugar.
+
+
+Game.Service.actions.ShutDown1:Manutenção mais tarde 
+Game.Service.actions.ShutDown2: minutos, por favor saia rapidamente.
+
+
+
+ActiveBussiness.Msg0:Recebicom sucesso, o item foi enviado para o e-mail do usuário.
+ActiveBussiness.Msg1:Erro desconhecido.
+ActiveBussiness.Msg2:O nome de usuário não existe.
+ActiveBussiness.Msg3:Falha ao receber itens.
+ActiveBussiness.Msg4:Este número não existe, verifique novamente.
+ActiveBussiness.Msg5:Este número já recebeu a recompensa e não pode mais ser recebido.
+ActiveBussiness.Msg6:Você já recebeu esta recompensa.
+ActiveBussiness.Msg7:A atividade ainda não começou.
+ActiveBussiness.Msg8:A atividade está atrasada.
+ActiveBussiness.Msg9:Receba recompensa pelo fracasso.
+ActiveBussiness.Msg10:Recompensas de atividades
+ActiveBussiness.Msg11:Você recebe a recompensa de atividade {0}. Desejo que você se divirta jogando.
+
+
+ConsortiaBussiness.AddConsortia.Msg2:Este nome foi registrado.
+ConsortiaBussiness.DeleteConsortia.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.UpdateConsortiaDescription.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.UpdateConsortiaPlacard.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.UpdateConsortiaChairman.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.AddConsortiaApplyUsers.Msg2:A guilda não existe.
+ConsortiaBussiness.AddConsortiaApplyUsers.Msg6:O número de guildas está cheio.
+ConsortiaBussiness.DeleteConsortiaApplyUsers.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.PassConsortiaApplyUsers.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.PassConsortiaApplyUsers.Msg3:Este registro não existe.
+ConsortiaBussiness.AddConsortiaInviteUsers.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.AddConsortiaInviteUsers.Msg4:Este usuário não existe.
+ConsortiaBussiness.AddConsortiaInviteUsers.Msg5:O jogador se juntou à Guilda.
+ConsortiaBussiness.AddConsortiaInviteUsers.Msg6:O número de guildas está cheio.
+ConsortiaBussiness.PassConsortiaInviteUsers.Msg3:Este convite não está disponível.
+ConsortiaBussiness.DeleteConsortiaUser.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.DeleteConsortiaUser.Msg3:O mestre da guilda não pode sair da guilda.
+ConsortiaBussiness.DeleteConsortiaUser.Msg4:O Mestre da Guilda não pode ser expulso.
+ConsortiaBussiness.UpdateConsortiaIsBanChat.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.UpdateConsortiaUserRemark.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.UpdateConsortiaUserGrade.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.AddConsortiaDuty.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.AddConsortiaDuty.Msg3:A posição está cheia.
+ConsortiaBussiness.DeleteConsortiaDuty.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.DeleteConsortiaDuty.Msg3:Esta posição não pode ser excluída.
+ConsortiaBussiness.UpdateConsortiaDuty.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.UpdateConsortiaDuty.Msg3:Não consigo mais me mover.
+ConsortiaBussiness.UpdateConsortiaDuty.Msg4:Não consigo mais me mover.
+ConsortiaBussiness.DeleteConsortiaDuty.Msg5:A posição está cheia.
+ConsortiaBussiness.AddConsortiaApplyAlly.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.AddConsortiaApplyAlly.Msg3:A guilda não existe.
+ConsortiaBussiness.AddConsortiaApplyAlly.Msg4:Esta guilda se juntou à aliança.
+ConsortiaBussiness.DeleteConsortiaApplyAlly.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.PassConsortiaApplyAlly.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.PassConsortiaApplyAlly.Msg3:Esses dados não existem.
+ConsortiaBussiness.AddConsortiaAlly.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.AddConsortiaAlly.Msg3:Você não tem essa autoridade.
+ConsortiaBussiness.UpGradeConsortia.Msg2:Você não tem essa autoridade.
+ConsortiaBussiness.UpGradeConsortia.Msg3:Não é mais possível subir de nível.
+ConsortiaBussiness.UpGradeConsortia.Msg4:O orçamento da guilda não é suficiente.
+ConsortiaBussiness.PassConsortiaInviteUsers.Msg6:O número de guildas está cheio.
+ConsortiaBussiness.PassConsortiaApplyUsers.Msg6:O número de guildas está cheio.
+ConsortiaBussiness.UpdateConsortiaUserGrade.Msg3:O mestre da guilda não pode ser promovido.
+ConsortiaBussiness.UpdateConsortiaUserGrade.Msg4:Não é mais possível subir de nível.
+ConsortiaBussiness.UpdateConsortiaUserGrade.Msg5:Não é mais possível fazer downgrade.
+ConsortiaBussiness.UpdateConsortiaUserGrade.Msg10:O mestre da guilda não pode fazer downgrade.
+ConsortiaBussiness.UpdateConsortiaIsBanChat.Msg3:Este usuário não existe.
+
+
+
+
+ManageBussiness.Forbid:Sua conta foi bloqueada, entre em contato com a GM para obter mais informações.
+
+
+PlayerBussiness.RegisterPlayer.Msg2:O nome de usuário já existe.
+PlayerBussiness.RegisterPlayer.Msg3:O nome de usuário já existe.
+PlayerBussiness.SendMailAndItem.Sender:Administrador do sistema
+PlayerBussiness.DeleteAuction.Msg1:Cancelamento bem-sucedido.
+PlayerBussiness.DeleteAuction.Msg2:Leilão não existe.
+PlayerBussiness.DeleteAuction.Msg3:Este item entrou no leilão.
+PlayerBussiness.DeleteAuction.Msg4:Falha no cancelamento.
+
+
+
+
+
+
+
+
+
+
+
+Tank.Request.Login.Fail1:Falha no login.
+Tank.Request.Login.Fail2:Falha no login..
+Tank.Request.Login.Success:Faça login com sucesso.
+Tank.Request.VisualizeRegister.Fail1:Falha no registro da imagem.
+Tank.Request.VisualizeRegister.Success:Registro de imagem bem-sucedido.
+Tank.Request.VisualizeRegister.Long:O apelido do usuário é muito longo.
+
+
+
+
+
+BaseInterface.LoginAndUpdate.Fail:Falha na ativação.
+BaseInterface.LoginAndUpdate.Try:O tempo de login expirou, faça login novamente.
+
+
+PlayerBussiness.RegisterPlayer.Msg2:O apelido do usuário já existe.
+PlayerBussiness.RegisterPlayer.Msg3:O apelido do usuário já existe.
+
+
+
+
+Center.Server.SendKitoffUser:Sua conta está logada em outro lugar...
+
+
+
+
+AuctionAddHandler.Fail:Falha no leilão.
+AuctionAddHandler.Msg1:O preço inicial não pode ser inferior a 0.
+AuctionAddHandler.Msg2:O preço de ajuste não pode ser inferior ao preço inicial.
+AuctionAddHandler.Msg3:A taxa de armazenamento não é suficiente.
+AuctionAddHandler.Msg4:O item não existe.
+AuctionAddHandler.Msg5:Itens bloqueados não podem ser leiloados.
+AuctionAddHandler.Msg6:Este item foi adicionado à linha de leilão.
+AuctionDeleteHandler.Fail:Cancelar leilão falhado.
+AuctionUpdateHandler.Fail:Falha no leilão.
+AuctionUpdateHandler.Msg1:Este item não existe.
+AuctionUpdateHandler.Msg2:As moedas não são suficientes.
+AuctionUpdateHandler.Msg3:Pontos insuficientes.
+AuctionUpdateHandler.Msg4:O preço oferecido não pode ser inferior ao preço inicial.
+AuctionUpdateHandler.Msg5:O preço oferecido não pode ser inferior ao preço atual.
+AuctionUpdateHandler.Msg6:Leilão bem sucedido.
+AuctionUpdateHandler.Msg7:Sucesso, receba o item.
+
+
+
+
+ItemFusionHandler.Succeed1: Sucesso!!!
+ItemFusionHandler.Failed: O cultivo falhou
+
+
+UserItemContineueHandler.Success:Pago com sucesso
+
+#tempo adicionado 09-05-21
+ConsortiaRichesOfferHandler.Failed:Falha na entrega 
+ConsortiaRichesOfferHandler.Success:Entrega bem-sucedida 
+ConsortiaRichesOfferHandler.NoMoney:Não há dinheiro suficiente 
+ConsortiaApplyAllyDeleteHandler.Success2:Operação bem-sucedida.
+LoginServerConnector.HandleSysMess.Msg1:[{0}]Off-line.
+
+ItemTransferHandler.NoMoney:Sua quantia não é suficiente. 	
+ItemTransferHandler.NoGold:Seu ouro não é suficiente.    
+ItemTransferHandler.NoCondition:As condições de transferência não estão estabelecidas.  
+ItemTransferHandler.Success:Transferência de atributo de item bem-sucedida.
+
+#adicionar horário 09-06-03
+Game.Server.SceneGames.PairUp.Failed:A combinação falhou. Tente novamente.
+Game.Server.Quests.NoConsortia:Sem uma Guilda, as missões de guilda não podem ser aceitas.
+Game.Server.SceneGames.OnStopping.Msg5:Jogador   
+
+
+
+AbstractPacketLib.SendGamePlayerLeave.Msg1: O jogador [{0}] saiu. 
+AbstractPacketLib.SendGamePlayerLeave.Msg2: Sair da batalha não é normal, menos pontos de mérito {0} 
+AbstractPacketLib.SendGamePlayerLeave.Msg3: O jogador [{0}] sai da partida de forma anormal menos pontos de crédito {1}.  
+
+
+
+
+# 09-07-07
+ConsortiaBussiness.UpdateConsotiaApplyState.Msg2: Você não tem direitos
+CONSORTIA_APPLY_STATE.Failed:Falha na operação
+CONSORTIA_APPLY_STATE.Success: Operação bem-sucedida
+ConsortiaBussiness.AddConsortiaApplyUsers.Msg7: Esta guilda está temporariamente não aceitando membros 
+
+UserSendMailHandler.AnnexRemark:  Anexo:
+UserSendMailHandler.Money:Xu
+UserSendMailHandler.PayMoney:Pagar moedas
+GoodsPresentHandler.AnnexRemark: Anexo:
+
+
+
+
+AbstractPacketLib.SendGamePlayerLeave.Msg4: Saída anormal, - pontos de experiência {0}
+AbstractPacketLib.SendGamePlayerLeave.Msg5: [{0}] saiu de forma anormal, - pontos de experiência {1}
+
+AbstractPacketLib.SendGamePlayerLeave.Msg6:  Fuga anormal, - experiência {0}, - mérito {1} 
+
+AbstractPacketLib.SendGamePlayerLeave.Msg7: [{0}] saída anormal, - experiência {1}, - mérito {2} 
+
+                                    
+
+
+#2009-7-15
+ASSInfoSetHandle.NoPlace: Após a verificação, a sacola está cheia, o recebimento da recompensa falha
+ASSInfoSetHandle.Success: Após a verificação, receba <{0}>.
+
+CheckCodeHandler.Msg1: Responda corretamente, recompense pontos de experiência {0}
+CheckCodeHandler.Msg2: Resposta correta, bolsa cheia, não recebimento de recompensa
+CheckCodeHandler.Msg3: Resposta errada
+
+
+Tank.Request.NickNameCheck.Long: O apelido é muito longo
+Tank.Request.NickNameCheck.Right:parabéns! Nomes de personagens utilizáveis.
+Tank.Request.NickNameCheck.Exist: Nome usado
+Tank.Request.VisualizeRegister.Illegalcharacters:O nome contém caracteres especiais
+
+                                                                  
+
+#2009-7-24
+ConsortiaBussiness.UpGradeStoreConsortia.Msg2: Você não tem direitos
+ConsortiaBussiness.UpGradeStoreConsortia.Msg3: A guilda não está nivelada o suficiente e não pode mais ser atualizada
+ConsortiaBussiness.UpGradeStoreConsortia.Msg4: Os ativos da guilda não são suficientes
+ConsortiaStoreUpGradeHandler.Success: O cofre foi atualizado 
+ConsortiaStoreUpGradeHandler.Failed: Falha na atualização. Tente novamente mais tarde
+ConsortiaStoreUpGradeHandler.NoConsortia: Guilda não existe
+ConsortiaBussiness.UpGradeSmithConsortia.Msg2: Você não tem direitos
+ConsortiaBussiness.UpGradeSmithConsortia.Msg3: A guilda não está nivelada o suficiente e não pode ser atualizada
+ConsortiaBussiness.UpGradeSmithConsortia.Msg4: Os ativos da guilda não são suficientes
+
+
+Game.Server.GameUtils.CommonBag.AnnexRemark: Anexo:
+Game.Server.GameUtils.CommonBag.Title: Nome do item
+Game.Server.GameUtils.CommonBag.Sender: Cofre da guilda retornado
+
+#2009-7-28
+ConsortiaSmithUpGradeHandler.Failed: Falha na atualização da oficina do ferreiro, tente novamente mais tarde
+
+ConsortiaSmithUpGradeHandler.NoConsortia: Guilda não existe 
+ConsortiaSmithUpGradeHandler.Success: Loja de ferreiro atualizada com sucesso.
+
+
+
+ConsortiaShopUpGradeHandler.Failed: Falha na atualização da loja. Tente novamente mais tarde
+
+ConsortiaShopUpGradeHandler.NoConsortia: Guilda não existe 
+
+ConsortiaShopUpGradeHandler.Success: Loja atualizada com sucesso
+ConsortiaBussiness.UpGradeShopConsortia.Msg2: Você não tem direitos 
+ConsortiaBussiness.UpGradeShopConsortia.Msg3: A guilda não está nivelada o suficiente e não pode ser atualizada
+ConsortiaBussiness.UpGradeShopConsortia.Msg4: Os ativos da guilda não são suficientes 
+
+
+UserChangeItemColorHandler.Success: Mudança de cor bem-sucedida
+UserChangeItemColorHandler.NoMoney: Moedas não são suficientes
+
+
+
+BuffList.AddBuff.Msg1: Não pode ser usado
+BuffList.AddBuff.Msg2: Este efeito já existe 
+
+
+Game.Server.SceneGames.Protect: Esta pessoa usa um cartão anti-kick.
+ItemStrengthenHandler.Fail: Falha no aprimoramento
+ItemStrengthenHandler.congratulation:|{0}| - Parabéns a [{1}] que aprimorou com sucesso o {2} para o nível {3} e elevou seu poder de combate a um novo nível!
+ItemRefineryRingHandler.congratulation:Parabéns! [{0}] refinou com sucesso {1} para o nível {2}, aumentando seu poder de combate a novos patamares.
+ManageBussiness.Forbid1: Conta bloqueada até {0}ano{1}mês{2}dia{3}hora{4}minuto
+
+
+UserLoginHandler.RsaCryptorError: Erro de decodificação
+UserLoginHandler.LengthError: Maneira errada
+CardUseHandler.Success: Sucesso
+
+Tank.Request.NickNameCheck.Exist: Nome usado
+
+#2009-07-27
+MarryInfoAddHandler.Fail: Mais informações sobre falhas 
+MarryInfoAddHandler.Msg1: Carga insuficiente
+MarryInfoAddHandler.Msg2: Informações adicionadas
+
+MarryInfoDeleteHandler.Fail: Falha ao excluir informações 
+PlayerBussiness.DeleteAuction.Succeed: Informações excluídas com sucesso
+
+MarryInfoUpdateHandler.Fail: Informações atualizadas com sucesso
+
+MarryInfoUpdateHandler.Msg1: A informação foi excluída
+MarryInfoUpdateHandler.Succeed: Informações atualizadas com sucesso
+
+MarryRoomLoginHandler.Failed:  Falha ao entrar no quarto, o quarto não estava disponível  
+MarryRoomLoginHandler.Forbid: Você está proibido de entrar nesta sala
+MarryRoomLoginHandler.AlreadyBegin: O casamento está sendo realizado, por favor aguarde
+MarryRoomLoginHandler.RoomExist: Você tem 1 cerimônia, não pode ter mais. Sua cerimônia é on-line {0} número {1}. Entre 
+
+MarryApplyHandler.Msg1: Moedas não são suficientes
+MarryApplyHandler.Msg2: Você está em um relacionamento conjugal
+MarryApplyHandler.Msg3: Após propor, aguarde uma resposta. Seu amor vai tocar aquela pessoa 
+MarryApplyHandler.Msg4: A outra parte aceita as palavras da outra pessoa
+MarryApplyHandler.Msg5:[{0}] expressou corajosamente seus sentimentos e pediu [{1}] em casamento. 
+MarryApplyHandler.Msg6: Falha na compra de itens
+
+
+DivorceApplyHandler.Msg1: Moedas não são suficientes
+DivorceApplyHandler.Msg2: O casamento ainda não foi concluído e não pode haver divórcio
+
+MarryApplyReplyHandler.Msg1: Parabéns a [{0}] e [{1}] se tornarem oficialmente marido e mulher. 
+MarryApplyReplyHandler.Msg2: Você é casado, não pode mudar de ideia
+MarryApplyReplyHandler.Msg3:  A outra pessoa vai se casar com outra pessoa, seja mais rápido da próxima vez
+MarryApplyReplyHandler.Content:  Parece que você é uma boa pessoa
+MarryApplyReplyHandler.Title: Você recebe um cartão de boa pessoa
+
+MarryRoom.TimeOver: A cerimônia está fora de uso
+
+HymenealCommand.Content: Esta é uma prova do seu amor e {0}. Use-o na mão para apertar seu coração 
+HymenealCommand.Title: Aliança de casamento
+HymenealCommand.NoGroom: O noivo estava ausente e não pôde realizar a cerimônia
+HymenealCommand.NoBride: A noiva estava ausente e não pôde realizar a cerimônia
+
+HymenealCommand.Sender: E-mail do sistema
+
+
+HymenealCommand.Succeed: O casamento de [{0}] e [{1}] começa 
+
+LargessCommand.Content: {0} dá a você {1} uma cerimônia de ouro
+LargessCommand.Title: Cerimônia de ouro doada por {0}
+LargessCommand.Sender: E-mail do sistema
+
+LargessCommand.Succeed:	 Ofereça uma cerimônia de ouro de sucesso
+LargessCommand.Notice: [{0}] deu ao jovem casal envelopes vermelhos com moedas {1}
+
+Game.Server.Quests.FinishQuest.RewardGB:  Você ganha experiência {0}
+
+Game.Server.Quests.FinishQuest.RewardGold:  {0} amarelo
+Game.Server.Quests.FinishQuest.RewardOffer: Mérito {0}
+Game.Server.Quests.FinishQuest.RewardRiches: Propriedade {0}
+Game.Server.Quests.FinishQuest.RewardProp:{0}x{1}
+
+
+AwardMgr.AddDailyAward.Content: Como a bolsa está cheia,[{0}] é enviado para sua caixa de e-mail
+AwardMgr.AddDailyAward.Title: Todos os dias online, receba [{0}].
+
+Bag.Locked: A bolsa não está desbloqueada
+BagUnlock.success: Desbloqueacom sucesso
+SetPassword.success: Senha definida com sucesso
+SetPassword.Fail: Falha na criação da senha
+PasswordTwo.error: Senha errada
+UpdatePasswordTwo.Success: Correção de senha bem-sucedida
+UpdatePasswordTwo.Fail: Senha inicial errada
+
+
+AwardMgr.AddDailyAward.Start: Você recebe
+AwardMgr.AddDailyAward.Mail: Itens armazenados no e-mail
+AwardMgr.AddDailyAward.Gold: Ouro
+AwardMgr.AddDailyAward.Money: Xu
+AwardMgr.AddDailyAward.GP: Experiência
+AwardMgr.AddDailyAward.Offer: Méritos
+AwardMgr.AddDailyAward.Buff: Minuto
+
+
+
+ItemStrengthenHandler.FailbyPermission: Os pontos de contribuição não são suficientes, pressione o botão de gerenciamento da guilda para visualizar.
+UserBuyItemHandler.FailbyPermission:Os pontos de contribuição não são suficientes, pressione o botão de gerenciamento da guilda para visualizar.
+
+
+
+ConsortiaBussiness.AddAndUpdateConsortiaEuqipControl.Msg2: Você não tem direitos
+ConsortiaEquipControlHandler.Success: Sucesso
+ConsortiaEquipControlHandler.Fail: Falha
+
+UserFirecrackersCommand.GoldNotEnough: O ouro não é suficiente.
+UserFirecrackersCommand.MoneyNotEnough: Moedas não são suficientes
+UserFirecrackersCommand.Successed1: Depois de acender os fogos de artifício, exceto o {0} amarelo
+UserFirecrackersCommand.Successed2: Depois de acender os fogos de artifício, exceto o {0} amarelo
+
+
+ConsortiaRichesOfferHandler.Successed: Quyen teve sucesso
+
+ContinuationCommand.Successed: Recarga bem-sucedida
+
+MarryRoomCreateHandler.Msg1: Você já possui uma cerimônia, não pode recriá-la. 
+DeletePassword.success: Senha excluída com sucesso
+DeletePassword.Fail: Falha ao excluir senha 
+
+MarryRoom.Msg1: A sala está cheia
+
+MarryRoomInfoUpdateHandler.Successed: Informações atualizadas com sucesso
+
+MarryRoomCreateHandler.IsCreating: Seu parceiro está criando uma sala. Aguarde. 
+
+OpenUpArkHandler.Notice:Parabéns {0}start {1} obter {2}.
+
+
+Game.Server.Quest.QuestInventory.HaveMarry:Solteiro.
+GunsaluteCommand.GoldNotEnough:O ouro não é suficiente.
+GunsaluteCommand.MoneyNotEnough:As moedas não são suficientes.
+GunsaluteCommand.Successed1:[{0}] disparou fogos de artifício.
+SceneChatHandler.Fast:Você digitou muito rápido.
+
+
+GamePairUpCancelHandler.PlayerCancel:Como o jogador cancelou sua prontidão, a combinação falhou, tente novamente.
+Game.Server.Quests.FinishQuest.RewardMoney: Pontos de Cupom {0} 
+
+
+Game.Server.Quests.FinishQuest.Reward: Você obtém: 
+Game.Server.Quests.FinishQuest.RewardGB1: Experiência {0} 
+
+Game.Server.Quests.FinishQuest.RewardBuff: Horas {0} {1} 
+
+
+
+
+# 2009/09/22 
+Game.Server.Quests.FinishQuest.NoCount: Número insuficiente de itens de missão na inventário. 
+
+
+# 2009/09/26 
+PlayerBussiness.RenameNick.Msg1:Dados inadequados
+PlayerBussiness.RenameNick.Msg2:Personagem não existe
+PlayerBussiness.RenameNick.Msg4:O apelido já existe. 
+Tank.Request.RenameNick.Success:O apelido do usuário foi alteracom sucesso. 
+Tank.Request.RenameNick.Fail1: Falha na alteração do apelido. 
+Tank.Request.RenameNick.Fail2: falha na alteração do apelido.. 
+
+
+PlayerBussiness.SP_Users_RenameConsortiaName.Msg4: A associação de nomes já existe. 
+Tank.Request.RenameConsortiaName.Success: Nome da guilda alteracom sucesso. 
+Tank.Request.RenameConsortiaName.Fail1: A alteração do nome da guilda falhou. 
+Tank.Request.RenameConsortiaName.Fail2: A alteração do nome da guilda falhou. 
+ItemRefineryHandler.ItemNotEnough: Quantidade insuficiente de itens. 
+ItemRefineryHandler.IsBinds: Após o refinamento e a função do dispositivo será vinculada, se deve continuar. 
+ItemRefineryHandler.NoGold: escassez de ouro. 
+ItemRefineryHandler.Success: refinacom sucesso, para obter {0}. 
+ItemRefineryHandler.Failed: não refinado. 
+ItemTrendHandle.Success: Ativos e equipamentos tendem a mudar com sucesso. 
+ItemTrendHandle.Fail: tendência de alterar propriedades em equipamentos com falha. 
+ItemStrengthenHandler.StoneMatch: Vamos aumentar os chutes nos pênaltis. 
+ItemRefineryHandler.NoFormula: Não existe uma fórmula para essas refinarias. 
+ItemTrendHandle.Fail: tendência de alterar propriedades em equipamentos com falha. 
+UserBuyItemHandler.NoEnoughItem: O produto está incompleto. 
+ItemInlayHandle.NoPlace: Não este local. 
+ItemInlayHandle.Success: {0} montacom sucesso. 
+
+
+friendnotinthesameserver.Fail: Amigos não estão no mesmo canal. 
+GPDanUser.Success: Você recebe pontos de experiência {0}. 
+GPDanUser.Fail: A experiência de Dan com a falha do {0}. 
+ConsortiaUpGradeHandler.Notice: Parabéns à Guilda <{0}> pela atualização bem-sucedida para a classe Guilda} {1}. 
+ConsortiaShopUpGradeHandler.Notice: Parabéns à Guilda <{0}> pela atualização bem-sucedida da loja da Guilda para a classe {1}. 
+ConsortiaSmithUpGradeHandler.Notice: Parabéns à Guilda <{0}> por atualizar com sucesso as ferrarias da Guilda para a classe {1}. 
+AddTempInventory.Notice: Parabéns aos jogadores [{0}] na luta para obter {1}. 
+AddTempInventory.Notice1: [{0}] na luta para obter {1}. 
+ConsortiaBussiness.UpdateConsortiaChairman.Msg3: Este jogador foi parado selado, intransferível. 
+
+# 2009/11/16 
+GameUserDailyAward.Success: Receba recompensas diárias com sucesso! 
+GameUserDailyAward.Fail: não recebido diariamente. 
+
+GameUserDailyAward.Fail1: Limite diário para receber depois de ter recebido antes. 
+friendnotinthesameserver.Sameroom: amigos na mesma sala. 
+GameUserDailyAward.Fail1: Limite diário para receber depois de ter recebido antes.
+
+GameUserDailyAward.Fail1: Limite diário para receber depois de ter recebido antes. 
+friendnotinthesameserver.Sameroom: amigos na mesma sala. 
+GameUserDailyAward.Fail1: Limite diário para receber depois de ter recebido antes. 
+
+# 2009/11/19 
+ItemFusionHandler.Notice: Parabéns a [{0}] por cultivar {1} com sucesso, elevando seu poder de combate a novos patamares. 
+
+# 2009/12/05 
+UserBuyItemHandler.NoBuyItem: Medalhas insuficientes. 
+UserBuyItemHandler.NoGold: Ouro insuficiente. 
+UserBuyItemHandler.NoOffer: trabalho suficiente. 
+UserBuyItemHandler.GiftToken: Cerimônia de Ouro insuficiente. 
+UserBuyItemHandler.Money: ponto menor que o volume. 
+UserBuyItemHandler.Failed: Saldo insuficiente para comprar. 
+friendnotinthesameserver.Room: jogador em outra sala. 
+
+# 2009/12/07 
+Game.Server.Quests.FinishQuest.RewardGiftToken: Presente {0} 
+
+PlayerEquipEffect.Success1: <{0}> ataca Pearl com efeito. 
+PlayerEquipEffect.Success: Ataque de efeito de anel de pérola. 
+PlayerEquipEffect.Success3: <{0}> Sarah dá um efeito defensivo. 
+PlayerEquipEffect.Success2: Sarah se virou para lançar um efeito defensivo. 
+
+
+# 2010/01/14 
+ConsortiaBussiness.DeleteConsortiaUser.Msg5: Alcance o limite máximo diário de chutes. 
+PlayerEquipEffect.Success2: Sarah se virou para lançar um efeito defensivo. 
+UpdatePasswordInfo.Success: Configure a proteção por senha com sucesso. 
+UpdatePasswordInfo.Fail: Falha na configuração da proteção por senha. 
+ItemStrengthenHandler.FullStrengthLevel: Este dispositivo possui o nível mais alto. 
+CreateRoomAction.MaxRoom: O número do quarto está completo, por favor junte-se a outros quartos. 
+
+# 2010/02/09 
+DropInventory.DropItem.Msg1: Parabéns aos jogadores na batalha {0} {1} para conseguir. 
+DropInventory.ItemBox.Msg1: Parabéns aos jogadores [{0}] {1} pela abertura do acesso [{2}]. 
+
+
+# 2010/01/10 
+MarryRoom.Close: O salão está fechado. 
+
+# 2010/02/24 
+Game.Server.GameObjects.AnswerHandler.RewardGB: Você ganha: Experiência {0} 
+Game.Server.Quests.FinishQuest.RewardGold: {0} amarelo 
+Game.Server.Quests.FinishQuest.RewardOffer: Mérito {0} 
+Game.Server.Quests.FinishQuest.RewardRiches: Propriedade {0}
+
+Game.Server.GameObjects.AnswerHandler.RewardGet: Você obtém: 
+Game.Server.GameObjects.AnswerHandler.RewardPro: {0} x {1} 
+Game.Server.GameObjects.AnswerHandler.RewardGold: {0} amarelo 
+Game.Server.GameObjects.AnswerHandler.RewardPoint: Moedas {0} 
+Game.Server.GameObjects.AnswerHandler.RewardGiftToken: Cerimônia de ouro {0} 
+ChargeToUser.Content: Caro jogador: Você já possui uma conta {0} de pontos de Cupom de depósito. 
+ChargeToUser.Title: Você depositou dinheiro com sucesso. 
+ASSInfoSetHandle.Title: Nome real do prêmio verificado. 
+ASSInfoSetHandle.Content: Nome real do prêmio verificado. 
+
+
+# 2010/03/22 
+GameInviteHandler.LessThanLevelLimit: Jogadores que não atendem ao nível de classe {0} não podem ser convidados. 
+RoomSetupChangeAction.GradeNotAchieved: você não atingiu o nível da classe {0}, cópias não podem ser criadas. 
+
+DismountGem.success: Sarah é eliminada com sucesso. 
+DismountGem.Fail: Sarah não pode ser removida. 
+GameServerScript.AI.Messions.CHM1273.msg1: tampão capitão 
+GameServerScript.AI.Messions.CHM1273.msg2: Você se atreve a invadir meu site, prepare-se para morrer! 
+GameServerScript.AI.Messions.CHM1276.msg1: Almofada King Boo 
+GameServerScript.AI.Messions.CHM1276.msg2: Todos vocês, humildes plebeus, ousem ter confiança em meu palácio! 
+GameServerScript.AI.Messions.CHM1276.msg3: <span class='red'> você está com raiva de mim, eu não te perdoo! </ Span> 
+GameServerScript.AI.Messions.CHM1277.msg1: ah ~ ~ minha cabeça dói...... Por que estou aqui!? 
+GameServerScript.AI.Messions.CHM1277.msg2: Bomba <span class='red'> Rei Mathias </ span> isso?... eu me lembro agora. 
+GameServerScript.AI.Messions.CHM1277.msg3: Obrigado, seu nobre guerreiro, I <span class='red'> Boo Goo King Nierluao </ span>. 
+GameServerScript.AI.Messions.CHM1277.msg4: Sem você, eu nunca poderia escapar do controle de Mathias. 
+GameServerScript.AI.Messions.CHM1277.msg5: Há alguns anos, uma bomba foi escondida no país em guerra, durante uma batalha. 
+GameServerScript.AI.Messions.CHM1277.msg6: Não estou interessado nos truques de bombardeio de Mathias, rei 
+GameServerScript.AI.Messions.CHM1277.msg7: Ele é amaldiçoado com algemas mentais controladas por <span class='red'>. 
+GameServerScript.AI.Messions.CHM1277.msg8: Apenas no duelo, sua maldição é destruída, para recuperar minha liberdade!, 
+GameServerScript.AI.Messions.CHM1277.msg9: O tempo estava se esgotando, ele desapareceu assim que a maldição viria em breve 
+GameServerScript.AI.Messions.CHM1277.msg10: Mathias é muito forte, fraco, não resisto por muito tempo...... 
+GameServerScript.AI.Messions.CHM1277.msg11: Antes que ele chegue peça para você sair daqui! 
+GameServerScript.AI.Messions.CHM1277.msg12: Rei da bomba 
+GameServerScript.AI.Messions.CHM1277.msg13: Nierluao não achou que você pudesse realmente quebrar as algemas do meu espírito! 
+GameServerScript.AI.Messions.CHM1277.msg14: assim...... na verdade é com alguma força externa. 
+GameServerScript.AI.Messions.CHM1277.msg15: Vou te dar uma última chance, me envie, ou, 
+GameServerScript.AI.Messions.CHM1277.msg16: ser banido para sempre para uma dor sem fim no vazio? 
+GameServerScript.AI.Messions.CHM1277.msg17: Você vai!! 
+GameServerScript.AI.Messions.CHM1277.msg18: Vamos! Mathias!! 
+GameServerScript.AI.Messions.CHM1277.msg19: Não permitirei que você prejudique meu povo e pessoas boas. 
+GameServerScript.AI.Messions.CHM1277.msg20: Sim, fofo. 
+GameServerScript.AI.Messions.CHM1277.msg21: Esta é a sua resposta? 
+GameServerScript.AI.Messions.CHM1277.msg22: Tão teimoso que você não tem valor e o perde! 
+GameServerScript.AI.Messions.CHM1277.msg23: Exílio extradimensional <span class='red'>! </ Span> 
+GameServerScript.AI.Messions.CHM1277.msg24: guerreiro! Lembre-se: <span class='red'> fonte de chama irritada para dispersar congelada para uso. </ Span> 
+GameServerScript.AI.Messions.CHM1277.msg25: guerreiro! Você me salva de novo, isso salva meu reino e meu povo, e então 
+GameServerScript.AI.Messions.CHM1277.msg26: Mais palavras não podem expressar minha gratidão a você, por favor, aceite meus sinceros desejos! 
+GameServerScript.AI.Messions.CHM1278.msg1: bomba real Wang 
+GameServerScript.AI.Messions.CHM1173.msg1: tampão capitão 
+GameServerScript.AI.Messions.CHM1173.msg2: Você se atreve a invadir meu site, prepare-se para morrer! 
+GameServerScript.AI.Messions.CHM1176.msg1: Almofada King Boo 
+GameServerScript.AI.Messions.CHM1176.msg2: Todos vocês, humildes plebeus, ousem ter confiança em meu palácio! 
+GameServerScript.AI.Messions.CHM1176.msg3: <span class='red'> você está com raiva de mim, eu não te perdoo! </ Span> 
+GameServerScript.AI.Messions.CHM1177.msg1: Rei da bomba 
+GameServerScript.AI.Messions.CHM1177.msg2: Você sabe demais, não posso deixar você continuar vivendo! 
+GameServerScript.AI.Messions.CHM1178.msg1: bomba real Wang 
+GameServerScript.AI.Messions.CHM1073.msg1: tampão capitão 
+GameServerScript.AI.Messions.CHM1073.msg2: Você se atreve a invadir meu site, prepare-se para morrer! 
+GameServerScript.AI.Messions.CHM1076.msg1: Almofada King Boo 
+GameServerScript.AI.Messions.CHM1076.msg2: Todos vocês, humildes plebeus, ousem ter confiança em meu palácio! 
+GameServerScript.AI.Messions.CHM1076.msg3: <span class='red'> você está com raiva de mim, eu não te perdoo! </ Span> 
+GameServerScript.AI.Messions.CHM1077.msg1: Rei da bomba 
+GameServerScript.AI.Messions.CHM1077.msg2: Você sabe demais, não posso deixar você continuar vivendo! 
+GameServerScript.AI.Messions.CHM1078.msg1: bomba real Wang 
+GameServerScript.AI.Messions.CHM1373.msg1: tampão capitão 
+GameServerScript.AI.Messions.CHM1373.msg2: Você se atreve a invadir meu site, prepare-se para morrer! 
+GameServerScript.AI.Messions.CHM1376.msg1: Almofada King Boo 
+GameServerScript.AI.Messions.CHM1376.msg2: Todos vocês, humildes plebeus, ousem ter confiança em meu palácio! 
+GameServerScript.AI.Messions.CHM1376.msg3: <span class='red'> você está com raiva de mim, eu não te perdoo! </ Span> 
+GameServerScript.AI.Messions.CHM1377.msg1: Rei da bomba 
+GameServerScript.AI.Messions.CHM1377.msg2: ah ~ ~ minha cabeça dói...... Por que estou aqui!? 
+GameServerScript.AI.Messions.CHM1377.msg3: Bomba <span class='red'> Rei Mathias </ span> isso?... eu me lembro agora. 
+GameServerScript.AI.Messions.CHM1377.msg4: Obrigado, seu nobre guerreiro, I <span class='red'> Boo Goo King Nierluao </ span>. 
+GameServerScript.AI.Messions.CHM1377.msg5: Sem você, eu nunca poderia escapar do controle de Mathias. 
+GameServerScript.AI.Messions.CHM1377.msg6: Há alguns anos, uma bomba foi escondida para o país em guerra, durante uma batalha, 
+GameServerScript.AI.Messions.CHM1377.msg7: Não estou interessado nos truques de bombardeio de Mathias, rei 
+GameServerScript.AI.Messions.CHM1377.msg8: Ele é amaldiçoado com algemas mentais controladas por <span class='red'>. 
+GameServerScript.AI.Messions.CHM1377.msg9: Apenas no duelo, sua maldição é destruída, para recuperar minha liberdade! 
+GameServerScript.AI.Messions.CHM1377.msg10: O tempo estava se esgotando, ele desapareceu assim que a maldição viria em breve 
+GameServerScript.AI.Messions.CHM1377.msg11: Mathias é muito forte, fraco, não resisto por muito tempo...... 
+GameServerScript.AI.Messions.CHM1377.msg12: Antes que ele chegue peça para você sair daqui! 
+GameServerScript.AI.Messions.CHM1377.msg13: Nierluao não achou que você pudesse realmente quebrar as algemas do meu espírito! 
+GameServerScript.AI.Messions.CHM1377.msg14: assim...... na verdade é com alguma força externa. 
+GameServerScript.AI.Messions.CHM1377.msg15: Vou te dar uma última chance, me envie, ou, 
+GameServerScript.AI.Messions.CHM1377.msg16: ser banido para sempre para uma dor sem fim no vazio? 
+GameServerScript.AI.Messions.CHM1377.msg17: Você vai!! 
+GameServerScript.AI.Messions.CHM1377.msg18: Vamos! Mathias!! 
+GameServerScript.AI.Messions.CHM1377.msg19: Não permitirei que você prejudique meu povo e pessoas boas. 
+GameServerScript.AI.Messions.CHM1377.msg20: Sim, fofo. 
+GameServerScript.AI.Messions.CHM1377.msg21: Esta é a sua resposta? 
+GameServerScript.AI.Messions.CHM1377.msg22: Tão teimoso que você não tem valor e o perde! 
+GameServerScript.AI.Messions.CHM1377.msg23: Exílio extradimensional <span class='red'>! </ Span> 
+GameServerScript.AI.Messions.CHM1377.msg24: guerreiro! Lembre-se: <span class='red'> fonte de chama irritada para dispersar congelada para uso. </ Span> 
+GameServerScript.AI.Messions.CHM1377.msg25: guerreiro! Você me salva de novo, isso salva meu reino e meu povo, e então 
+GameServerScript.AI.Messions.CHM1377.msg26: Mais palavras não podem expressar minha gratidão a você, por favor, aceite meus sinceros desejos! 
+GameServerScript.AI.Messions.CHM1378.msg1: bomba real Wang 
+
+mail.Content: O item expirou! 
+mail.Title: O item expirou! 
+AASInfoSetHandle.error: entrada de erro. 
+DismountGemHandler.Full: Inventário cheia, item temporário de volta à caixa de e-mail. 
+GameUserStartHandler.level: Você selecionou o nível de dificuldade errado. Selecione novamente. 
+
+# 2010/04/19 
+ItemFusionHandler.ItemValidDate: Itens com datas de validade são inferiores às datas restantes. 
+ItemFusionHandler.Itemvalid: não é uma entrada válida. 
+
+ItemFusionHandler.full: A inventário está cheia, os itens são entregues na caixa de e-mail. 
+ItemFusionHandler.mail: derreta o artigo com sucesso, "derreta o item com sucesso". 
+MailGetAttachHandler.error: o e-mail foi excluído, a extração do anexo falhou! 
+UserChangeItemPlaceHandler.full: inventário cheia. 
+EnterGameAction.error: sala de senha. 
+EnterRoomAction.noroom: Não há locais adequados, tente novamente mais tarde! 
+EnterRoomAction.noexist: sala não existe!. 
+EnterRoomAction.start: O jogo começou!. 
+EnterRoomAction.full: O tamanho do quarto é adequado!. 
+EnterRoomAction.level: sua série e não atende aos requisitos do quarto!. 
+EnterRoomAction.passworderror: sala de senha. 
+StartGameAction.noBattleServe: campo de batalha do servidor não está disponível!. 
+StartMessage.Consortia: Combinação com sucesso! Seu grupo inicia uma guerra de clãs. 
+StartMessage.free: Combinação com sucesso! Sua equipe inicia uma guerra pela liberdade. 
+
+GameServerScript.AI.Messions.DCNM2102.msg1: A caixa é minha, meu filho, desde que eu veja que é minha! 
+GameServerScript.AI.Messions.DCSM2002.msg1: A caixa é minha, meu filho, desde que eu veja que é minha! 
+GameServerScript.AI.NPC.HardCaptainAi.msg1: você é o beijo da morte! 
+GameServerScript.AI.NPC.HardCaptainAi.msg2: você fica bravo comigo! 
+GameServerScript.AI.NPC.HardCaptainAi.msg3: Terremoto invencível...... <br/> choque choque............ 
+GameServerScript.AI.NPC.HardCaptainAi.msg4: atingiu a estufa. 
+GameServerScript.AI.NPC.HardCaptainAi.msg5: Veja os detalhes do Kota além dos seus padrões 
+GameServerScript.AI.NPC.HardCaptainAi.msg6: para mandar você de volta para casa! 
+GameServerScript.AI.NPC.HardCaptainAi.msg7: delirando sozinho, você pode me bater? 
+GameServerScript.AI.NPC.HardCaptainAi.msg8: equipe! <br/> protege!! 
+GameServerScript.AI.NPC.HardCaptainAi.msg9: Boo buffer, ok!! <br/> me dê uma ajuda! 
+GameServerScript.AI.NPC.HardCaptainAi.msg10: Pela sua vitória, meu fogo <br/>! 
+GameServerScript.AI.NPC.HardCaptainAi.msg11: Eu dou meio passo à frente novamente para matá-lo! 
+GameServerScript.AI.NPC.HardCaptainAi.msg12: Alto! <br/> está realmente em alta! 
+GameServerScript.AI.NPC.HardCaptainAi.msg13: super bombardeiro!! 
+GameServerScript.AI.NPC.HardCaptainAi.msg14: para mandar você de volta para casa! 
+GameServerScript.AI.NPC.HardCaptainAi.msg15: delirando sozinho, você pode me bater? 
+GameServerScript.AI.NPC.HardCaptainAi.msg16: Desculpe! Doloroso... 
+GameServerScript.AI.NPC.HardCaptainAi.msg17: Eu também moro no topo... 
+GameServerScript.AI.NPC.HardCaptainAi.msg18: Viva o rei!! <br/> ah...... 
+GameServerScript.AI.NPC.HardKingFirst.msg1: eu mesmo ao terremoto!! <br/> por favor ajude Ay 
+GameServerScript.AI.NPC.HardKingFirst.msg2: O choque derruba sua arma! 
+GameServerScript.AI.NPC.HardKingFirst.msg3: Você aguenta ver alguns!! 
+GameServerScript.AI.NPC.HardKingFirst.msg4: dizer-lhe que tiro de crack! 
+GameServerScript.AI.NPC.HardKingFirst.msg5: te dá uma bola - você deve escolher Sim 
+GameServerScript.AI.NPC.HardKingFirst.msg6: Sua ignorância entre os grupos mais baixos de pessoas 
+GameServerScript.AI.NPC.HardKingFirst.msg7: ah ah torcido torcido torcido torcido <br/> ~ ~ ~
+GameServerScript.AI.NPC.HardKingFirst.msg8: Aleluia <br/> Luyaluya ~ ~ ~ 
+GameServerScript.AI.NPC.HardKingFirst.msg9: Sim, sim, <br/> ah, bom conforto! 
+GameServerScript.AI.NPC.HardKingFirst.msg10: Domine!! 
+GameServerScript.AI.NPC.HardKingFirst.msg11: Mathias Não me controle! 
+GameServerScript.AI.NPC.HardKingFirst.msg12: Este é o desafio do meu destino! 
+GameServerScript.AI.NPC.HardKingFirst.msg13: Não são!! Esta não é a minha vontade... 
+GameServerScript.AI.NPC.HardKingFirst.msg14: Oh ~ Por que você me atacou? <br/> o que estou fazendo? 
+GameServerScript.AI.NPC.HardKingFirst.msg15: Ah, isso dói. Por que eu tenho que lutar!? Eu tenho que lutar... 
+GameServerScript.AI.NPC.HardKingFirst.msg16: Adeus ao meu país... meu povo... Eu sempre bombardeio o Rei Mathias para te amaldiçoar! 
+GameServerScript.AI.NPC.HardKingLast.msg1: todo você pó, quero que saiba que terror e desespero! 
+GameServerScript.AI.NPC.HardKingLast.msg2: Você me deixaria fazer cócegas em você? 
+GameServerScript.AI.NPC.HardKingLast.msg3: Eu não posso desperdiçar como se você vencesse isso! 
+GameServerScript.AI.NPC.HardKingLast.msg4: Oh, você toca bem, isso me machuca, <br/> ha ha ha ha! 
+GameServerScript.AI.NPC.HardKingLast.msg5: Tut tut, então os ataques! 
+GameServerScript.AI.NPC.HardKingLast.msg6: Eu vejo sua honra! 
+GameServerScript.AI.NPC.HardKingLast.msg7: ah, <br/> bombardeia-os com sabor forte! 
+GameServerScript.AI.NPC.HardKingLast.msg8: Recorri a esse truque para forçar você! 
+GameServerScript.AI.NPC.HardKingLast.msg9: você até a morte? 
+GameServerScript.AI.NPC.HardKingLast.msg10: exílio extradimensional! 
+GameServerScript.AI.NPC.HardKingLast.msg11: A destruição é o seu único destino! 
+GameServerScript.AI.NPC.HardKingLast.msg12: muito vulnerável! 
+GameServerScript.AI.NPC.HardKingLast.msg13: Oh - você joga bem, isso me machuca! <br/> ah ha ha ha ha! 
+GameServerScript.AI.NPC.HardKingLast.msg14: Você só tem essa habilidade?! 
+GameServerScript.AI.NPC.HardKingLast.msg15: Bem - um significa menos 
+GameServerScript.AI.NPC.HardKingLast.msg16: Você acha que ganhou? A matéria está mais longe! Eu retornarei! 
+GameServerScript.AI.NPC.HardKingLast.msg17: Virei pó sob sua força poderosa - <span lớp ='red'> Armageddon! </ Span> 
+GameServerScript.AI.NPC.HardKingSecond.msg1: eu mesmo ao terremoto!! <br/> por favor ajude Ay 
+GameServerScript.AI.NPC.HardKingSecond.msg2: O choque derruba sua arma! Ah 
+GameServerScript.AI.NPC.HardKingSecond.msg3: Você aguenta ver alguns!! 
+GameServerScript.AI.NPC.HardKingSecond.msg4: dizer-lhe que tiro de crack! 
+GameServerScript.AI.NPC.HardKingSecond.msg5: te dá uma bola - você deve escolher Sim 
+GameServerScript.AI.NPC.HardKingSecond.msg6: Sua ignorância entre os grupos mais baixos de pessoas 
+GameServerScript.AI.NPC.HardKingSecond.msg7: ah ah torcido torcido torcido torcido <br/> ~ ~ ~ 
+GameServerScript.AI.NPC.HardKingSecond.msg8: Aleluia <br/> Luyaluya ~ ~ ~ 
+GameServerScript.AI.NPC.HardKingSecond.msg9: Sim, sim, <br/> ah, bom conforto! 
+GameServerScript.AI.NPC.HardKingSecond.msg10: Domine!! 
+GameServerScript.AI.NPC.HardKingSecond.msg11: esse sabor 
+GameServerScript.AI.NPC.HardKingSecond.msg12: permite que você se acalme 
+GameServerScript.AI.NPC.HardKingSecond.msg13: Meu amigo estava com raiva 
+GameServerScript.AI.NPC.HardKingSecond.msg14: Ó Deus, dá-me forças! 
+GameServerScript.AI.NPC.HardKingSecond.msg15: Desesperado, olhe para minha parede protetora de cristal! 
+GameServerScript.AI.NPC.HardKingSecond.msg16: Mathias Não me controle! 
+GameServerScript.AI.NPC.HardKingSecond.msg17: Este é o desafio do meu destino!
+GameServerScript.AI.NPC.HardKingSecond.msg18: Não são!! Esta não é a minha vontade... 
+GameServerScript.AI.NPC.HardKingSecond.msg19: Oh ~ Por que você me atacou? <br/> o que estou fazendo? 
+GameServerScript.AI.NPC.HardKingSecond.msg20: Ah, isso dói. Por que eu tenho que lutar!? Eu tenho que lutar... 
+GameServerScript.AI.NPC.HardKingSecond.msg21: Finalmente me livrei da dor de cabeça de controlar o Mathias ah! 
+GameServerScript.AI.NPC.HardKingSecond.msg22: pequeno, eles me ensinaram, uma boa lição! 
+GameServerScript.AI.NPC.HardKingZhen.msg1: Veja minhas habilidades! 
+GameServerScript.AI.NPC.HardKingZhen.msg2: Esse é um truque legal, <br/> não quer aprender? 
+GameServerScript.AI.NPC.HardKingZhen.msg3: perdi!!! <br/> humilde poeira! 
+GameServerScript.AI.NPC.HardKingZhen.msg4: Você vai pagar por isso! 
+GameServerScript.AI.NPC.HardKingZhen.msg5: Você me deixaria fazer cócegas em você? 
+GameServerScript.AI.NPC.HardKingZhen.msg6: Eu não posso desperdiçar como se você vencesse isso! 
+GameServerScript.AI.NPC.HardKingZhen.msg7: Oh, você toca bem, isso me machuca, <br/> ha ha ha ha! 
+GameServerScript.AI.NPC.HardKingZhen.msg8: Tut tut, então os ataques! 
+GameServerScript.AI.NPC.HardKingZhen.msg9: Eu vejo sua honra! 
+GameServerScript.AI.NPC.HardKingZhen.msg10: ah, <br/> bombardeia-os com sabor forte! 
+GameServerScript.AI.NPC.HardKingZhen.msg11: Recorri a esse truque para forçar você! 
+GameServerScript.AI.NPC.HardKingZhen.msg12: você até a morte? 
+GameServerScript.AI.NPC.HardKingZhen.msg13: exílio extradimensional! 
+GameServerScript.AI.NPC.HardKingZhen.msg14: A destruição é o seu único destino! 
+GameServerScript.AI.NPC.HardKingZhen.msg15: muito vulnerável! 
+GameServerScript.AI.NPC.HardKingZhen.msg16: Oh - você joga bem, isso me machuca! <br/> ah ha ha ha ha! 
+GameServerScript.AI.NPC.HardKingZhen.msg17: Você só tem essa habilidade?! 
+GameServerScript.AI.NPC.HardKingZhen.msg18: Bem - um significa menos 
+GameServerScript.AI.NPC.HardKingZhen.msg19: Mesmo que eu morra, também serei acompanhado pelos infinitos desejos deste mundo para sempre! 
+GameServerScript.AI.NPC.HardKingZhen.msg20: Haha, eu tenho poder total! 
+GameServerScript.AI.NPC.NormalCaptainAi.msg1: você é o beijo da morte! 
+GameServerScript.AI.NPC.NormalCaptainAi.msg2: você fica bravo comigo! 
+GameServerScript.AI.NPC.NormalCaptainAi.msg3: Terremoto invencível...... <br/> choque choque............ 
+GameServerScript.AI.NPC.NormalCaptainAi.msg4: atingiu a estufa. 
+GameServerScript.AI.NPC.NormalCaptainAi.msg5: Veja os detalhes do Kota além dos seus padrões 
+GameServerScript.AI.NPC.NormalCaptainAi.msg6: para mandar você de volta para casa! 
+GameServerScript.AI.NPC.NormalCaptainAi.msg7: delirando sozinho, você pode me bater? 
+GameServerScript.AI.NPC.NormalCaptainAi.msg8: equipe! <br/> protege!! 
+GameServerScript.AI.NPC.NormalCaptainAi.msg9: Boo buffer, ok!! <br/> me dê uma ajuda! 
+GameServerScript.AI.NPC.NormalCaptainAi.msg10: Pela sua vitória, meu fogo <br/>! 
+GameServerScript.AI.NPC.NormalCaptainAi.msg11: Eu dou meio passo à frente novamente para matá-lo! 
+GameServerScript.AI.NPC.NormalCaptainAi.msg12: Alto! <br/> está realmente em alta! 
+GameServerScript.AI.NPC.NormalCaptainAi.msg13: super bombardeiro!! 
+GameServerScript.AI.NPC.NormalCaptainAi.msg14: para mandar você de volta para casa! 
+GameServerScript.AI.NPC.NormalCaptainAi.msg15: delirando sozinho, você pode me bater? 
+GameServerScript.AI.NPC.NormalCaptainAi.msg16: Desculpe! Doloroso... 
+GameServerScript.AI.NPC.NormalCaptainAi.msg17: Eu também moro no topo... 
+GameServerScript.AI.NPC.NormalCaptainAi.msg18: Viva o rei!! <br/> ah...... 
+GameServerScript.AI.NPC.NormalKingFirst.msg1: eu mesmo ao terremoto!! <br/> por favor ajude Ay 
+GameServerScript.AI.NPC.NormalKingFirst.msg2: O choque derruba sua arma! 
+GameServerScript.AI.NPC.NormalKingFirst.msg3: Você aguenta ver alguns!! 
+GameServerScript.AI.NPC.NormalKingFirst.msg4: dizer-lhe que tiro de crack! 
+GameServerScript.AI.NPC.NormalKingFirst.msg5: te dá uma bola - você deve escolher Sim 
+GameServerScript.AI.NPC.NormalKingFirst.msg6: Sua ignorância entre os grupos mais baixos de pessoas 
+GameServerScript.AI.NPC.NormalKingFirst.msg7: ah ah torcido torcido torcido torcido <br/> ~ ~ ~ 
+GameServerScript.AI.NPC.NormalKingFirst.msg8: Aleluia <br/> Luyaluya ~ ~ ~ 
+GameServerScript.AI.NPC.NormalKingFirst.msg9: Sim, sim, <br/> ah, bom conforto! 
+GameServerScript.AI.NPC.NormalKingFirst.msg10: Domine!! 
+GameServerScript.AI.NPC.NormalKingFirst.msg11: Mathias Não me controle! 
+GameServerScript.AI.NPC.NormalKingFirst.msg12: Este é o desafio do meu destino! 
+GameServerScript.AI.NPC.NormalKingFirst.msg13: Não são!! Esta não é a minha vontade... 
+GameServerScript.AI.NPC.NormalKingFirst.msg14: Oh ~ Por que você me atacou? <br/> o que estou fazendo? 
+GameServerScript.AI.NPC.NormalKingFirst.msg15: Ah, isso dói. Por que eu tenho que lutar!? Eu tenho que lutar... 
+GameServerScript.AI.NPC.NormalKingFirst.msg16: Adeus ao meu país... meu povo... Eu sempre bombardeio o Rei Mathias para te amaldiçoar! 
+GameServerScript.AI.NPC.NormalKingLast.msg1: Veja minhas habilidades! 
+GameServerScript.AI.NPC.NormalKingLast.msg2: Esse é um truque legal, <br/> não quer aprender? 
+GameServerScript.AI.NPC.NormalKingLast.msg3: perdi!!! <br/> humilde poeira! 
+GameServerScript.AI.NPC.NormalKingLast.msg4: Você vai pagar por isso! 
+GameServerScript.AI.NPC.NormalKingLast.msg5: Você me deixaria fazer cócegas em você? 
+GameServerScript.AI.NPC.NormalKingLast.msg6: Eu não posso desperdiçar como se você vencesse isso! 
+GameServerScript.AI.NPC.NormalKingLast.msg7: Oh, você toca bem, isso me machuca, <br/> ha ha ha ha! 
+GameServerScript.AI.NPC.NormalKingLast.msg8: Tut tut, então os ataques! 
+GameServerScript.AI.NPC.NormalKingLast.msg9: Eu vejo sua honra! 
+GameServerScript.AI.NPC.NormalKingLast.msg10: ah, <br/> bombardeia-os com sabor forte! 
+GameServerScript.AI.NPC.NormalKingLast.msg11: Recorri a esse truque para forçar você! 
+GameServerScript.AI.NPC.NormalKingLast.msg12: você até a morte? 
+GameServerScript.AI.NPC.NormalKingLast.msg13: exílio extradimensional! 
+GameServerScript.AI.NPC.NormalKingLast.msg14: A destruição é o seu único destino! 
+GameServerScript.AI.NPC.NormalKingLast.msg15: muito vulnerável! 
+GameServerScript.AI.NPC.NormalKingLast.msg16: Oh - você joga bem, isso me machuca! <br/> ah ha ha ha ha! 
+GameServerScript.AI.NPC.NormalKingLast.msg17: Você só tem essa habilidade?! 
+GameServerScript.AI.NPC.NormalKingLast.msg18: Bem - um significa menos 
+GameServerScript.AI.NPC.NormalKingLast.msg19: Você acha que ganhou? A matéria está mais longe! Eu retornarei! 
+GameServerScript.AI.NPC.NormalKingSecond.msg1: eu mesmo ao terremoto!! <br/> por favor ajude Ay 
+GameServerScript.AI.NPC.NormalKingSecond.msg2: O choque derruba sua arma! 
+GameServerScript.AI.NPC.NormalKingSecond.msg3: Você aguenta ver alguns!! Ah 
+GameServerScript.AI.NPC.NormalKingSecond.msg4: dizer-lhe que tiro de crack! 
+GameServerScript.AI.NPC.NormalKingSecond.msg5: te dá uma bola - você deve escolher Sim 
+GameServerScript.AI.NPC.NormalKingSecond.msg6: Sua ignorância entre os grupos mais baixos de pessoas 
+GameServerScript.AI.NPC.NormalKingSecond.msg7: ah ah torcido torcido torcido torcido <br/> ~ ~ ~ 
+GameServerScript.AI.NPC.NormalKingSecond.msg8: Aleluia <br/> Luyaluya ~ ~ ~ 
+GameServerScript.AI.NPC.NormalKingSecond.msg9: Sim, sim, <br/> ah, bom conforto! 
+GameServerScript.AI.NPC.NormalKingSecond.msg10: Domine!! 
+GameServerScript.AI.NPC.NormalKingSecond.msg11: esse sabor 
+GameServerScript.AI.NPC.NormalKingSecond.msg12: Ah, você parece legal 
+GameServerScript.AI.NPC.NormalKingSecond.msg13: Meu amigo estava com raiva 
+GameServerScript.AI.NPC.NormalKingSecond.msg14: Ó Deus, dá-me forças! 
+GameServerScript.AI.NPC.NormalKingSecond.msg15: Desesperado, olhe para minha parede protetora de cristal! 
+GameServerScript.AI.NPC.NormalKingSecond.msg16: Mathias Não me controle! 
+GameServerScript.AI.NPC.NormalKingSecond.msg17: Este é o desafio do meu destino! 
+GameServerScript.AI.NPC.NormalKingSecond.msg18: Não são!! Esta não é a minha vontade... 
+GameServerScript.AI.NPC.NormalKingSecond.msg19: Oh ~ Por que você me atacou? <br/> o que estou fazendo? 
+GameServerScript.AI.NPC.NormalKingSecond.msg20: Ah, isso dói. Por que eu tenho que lutar!? Eu tenho que lutar... 
+GameServerScript.AI.NPC.NormalKingSecond.msg21: Adeus ao meu país... meu povo... Eu sempre bombardeio o Rei Mathias para te amaldiçoar! 
+GameServerScript.AI.NPC.NormalKingSecond.msg22: pequeno, eles me ensinaram, uma boa lição! 
+GameServerScript.AI.NPC.NormalKingZhen.msg1: Veja minhas habilidades! 
+GameServerScript.AI.NPC.NormalKingZhen.msg2: Esse é um truque legal, <br/> não quer aprender? 
+GameServerScript.AI.NPC.NormalKingZhen.msg3: perdi!!! <br/> humilde poeira! 
+GameServerScript.AI.NPC.NormalKingZhen.msg4: Você vai pagar por isso! 
+GameServerScript.AI.NPC.NormalKingZhen.msg5: Você me deixaria fazer cócegas em você? 
+GameServerScript.AI.NPC.NormalKingZhen.msg6: Eu não posso desperdiçar como se você vencesse isso! 
+GameServerScript.AI.NPC.NormalKingZhen.msg7: Oh, você toca bem, isso me machuca, <br/> ha ha ha ha! 
+GameServerScript.AI.NPC.NormalKingZhen.msg8: Tut tut, então os ataques! 
+GameServerScript.AI.NPC.NormalKingZhen.msg9: Eu vejo sua honra! 
+GameServerScript.AI.NPC.NormalKingZhen.msg10: ah, <br/> bombardeia-os com sabor forte! 
+GameServerScript.AI.NPC.NormalKingZhen.msg11: Recorri a esse truque para forçar você! 
+GameServerScript.AI.NPC.NormalKingZhen.msg12: você até a morte? 
+GameServerScript.AI.NPC.NormalKingZhen.msg13: exílio extradimensional! 
+GameServerScript.AI.NPC.NormalKingZhen.msg14: A destruição é o seu único destino! 
+GameServerScript.AI.NPC.NormalKingZhen.msg15: muito vulnerável! 
+GameServerScript.AI.NPC.NormalKingZhen.msg16: Oh - você joga bem, isso me machuca! <br/> ah ha ha ha ha! 
+GameServerScript.AI.NPC.NormalKingZhen.msg17: Você só tem essa habilidade?! 
+GameServerScript.AI.NPC.NormalKingZhen.msg18: Bem - um significa menos 
+GameServerScript.AI.NPC.NormalKingZhen.msg19: Mesmo que eu morra, também serei acompanhado pelos infinitos desejos deste mundo para sempre! 
+GameServerScript.AI.NPC.NormalKingZhen.msg20: Haha, eu tenho poder total! 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg1: você é o beijo da morte! 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg2: você fica bravo comigo! 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg3: Terremoto invencível...... <br/> choque choque............ 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg4: Tire fotos com incrível precisão! 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg5: dizer-lhe o meu mal! 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg6: delirando sozinho, você pode me bater? 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg7: o mundo um dos poucos idiotas. 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg8: Funcionários públicos – empenhados em eliminar os invasores! 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg9: Escolta! Escolta!! 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg10: Pela sua vitória, meu fogo <br/>! 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg11: Eu dou meio passo à frente novamente para matá-lo! 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg12: Alto! <br/> está realmente em alta! 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg13: Não brinquem de irmãs, minhas irmãs têm amigas que vomitam sangue! 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg14: Você acha que está tão morto?! <br/> para seu benefício!! 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg15: ah, minha cara...... 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg16: uh, eu criei uma armadura linda que estava arranhada...... 
+GameServerScript.AI.NPC.NormalQueenAntAi.msg17: ah, o todo... é... eu não... tenho...... 
+GameServerScript.AI.NPC.SimpleBomblingNpc.msg1: Ei, ei, ei, aqui vou eu! 
+GameServerScript.AI.NPC.SimpleBomblingNpc.msg2: e eu termino! 
+GameServerScript.AI.NPC.SimpleBomblingNpc.msg3: não posso deixar você viver! 
+GameServerScript.AI.NPC.SimpleBomblingNpc.msg4: Minha missão é destruir você! 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg1: você é o beijo da morte! 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg2: você fica bravo comigo! 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg3: Terremoto invencível...... <br/> choque choque............ 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg4: atingiu a estufa. 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg5: Veja os detalhes do Kota além dos seus padrões 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg6: para mandar você de volta para casa! 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg7: delirando sozinho, você pode me bater? 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg8: equipe! <br/> protege!! 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg9: Boo buffer, ok!! <br/> me dê uma ajuda!! 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg10: Pela sua vitória, meu fogo <br/>! 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg11: Eu dou meio passo à frente novamente para matá-lo! 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg12: Alto! <br/> está realmente em alta! 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg13: super bombardeiro!! 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg14: para mandar você de volta para casa! 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg15: delirando sozinho, você pode me bater? 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg16: Desculpe! Doloroso... 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg17: Eu também moro no topo... 
+GameServerScript.AI.NPC.SimpleCaptainAi.msg18: Viva o rei!! <br/> ah...... 
+GameServerScript.AI.NPC.SimpleKingFirst.msg1: eu mesmo ao terremoto!! <br/> por favor ajude Ay 
+GameServerScript.AI.NPC.SimpleKingFirst.msg2: O choque derruba sua arma! 
+GameServerScript.AI.NPC.SimpleKingFirst.msg3: Você aguenta ver alguns!! 
+GameServerScript.AI.NPC.SimpleKingFirst.msg4: dizer-lhe que tiro de crack! 
+GameServerScript.AI.NPC.SimpleKingFirst.msg5: te dá uma bola - você deve escolher Sim 
+GameServerScript.AI.NPC.SimpleKingFirst.msg6: Sua ignorância entre os grupos mais baixos de pessoas 
+GameServerScript.AI.NPC.SimpleKingFirst.msg7: ah ah torcido torcido torcido torcido <br/> ~ ~ ~ 
+GameServerScript.AI.NPC.SimpleKingFirst.msg8: Aleluia <br/> Luyaluya ~ ~ ~ 
+GameServerScript.AI.NPC.SimpleKingFirst.msg9: Sim, sim, <br/> ah, bom conforto! 
+GameServerScript.AI.NPC.SimpleKingFirst.msg10: Domine!! 
+GameServerScript.AI.NPC.SimpleKingFirst.msg11: Mathias Não me controle! 
+GameServerScript.AI.NPC.SimpleKingFirst.msg12: Este é o desafio do meu destino! 
+GameServerScript.AI.NPC.SimpleKingFirst.msg13: Não são!! Esta não é a minha vontade... 
+GameServerScript.AI.NPC.SimpleKingFirst.msg14: Oh ~ Por que você me atacou? <br/> o que estou fazendo? 
+GameServerScript.AI.NPC.SimpleKingFirst.msg15: Ah, isso dói. Por que eu tenho que lutar!? Eu tenho que lutar... 
+GameServerScript.AI.NPC.SimpleKingFirst.msg16: Adeus ao meu país... meu povo... Eu sempre bombardeio o Rei Mathias para te amaldiçoar! 
+GameServerScript.AI.NPC.SimpleKingLast.msg1: Veja minhas habilidades! 
+GameServerScript.AI.NPC.SimpleKingLast.msg2: Esse é um truque legal, <br/> não quer aprender? 
+GameServerScript.AI.NPC.SimpleKingLast.msg3: perdi!!! <br/> humilde poeira! 
+GameServerScript.AI.NPC.SimpleKingLast.msg4: Você vai pagar por isso! 
+GameServerScript.AI.NPC.SimpleKingLast.msg5: Você me deixaria fazer cócegas em você? 
+GameServerScript.AI.NPC.SimpleKingLast.msg6: Eu não posso desperdiçar como se você vencesse isso! 
+GameServerScript.AI.NPC.SimpleKingLast.msg7: Oh, você toca bem, isso me machuca, <br/> ha ha ha ha! 
+GameServerScript.AI.NPC.SimpleKingLast.msg8: Tut tut, então os ataques! 
+GameServerScript.AI.NPC.SimpleKingLast.msg9: Eu vejo sua honra! 
+GameServerScript.AI.NPC.SimpleKingLast.msg10: ah, <br/> bombardeia-os com sabor forte! 
+GameServerScript.AI.NPC.SimpleKingLast.msg11: Recorri a esse truque para forçar você! 
+GameServerScript.AI.NPC.SimpleKingLast.msg12: você até a morte? 
+GameServerScript.AI.NPC.SimpleKingLast.msg13: exílio extradimensional! 
+GameServerScript.AI.NPC.SimpleKingLast.msg14: A destruição é o seu único destino! 
+GameServerScript.AI.NPC.SimpleKingLast.msg15: muito vulnerável! 
+GameServerScript.AI.NPC.SimpleKingLast.msg16: Oh - você joga bem, isso me machuca! <br/> ah ha ha ha ha! 
+GameServerScript.AI.NPC.SimpleKingLast.msg17: Você só tem essa habilidade?! 
+GameServerScript.AI.NPC.SimpleKingLast.msg18: Bem - um significa menos 
+GameServerScript.AI.NPC.SimpleKingLast.msg19: Você acha que ganhou? A matéria está mais longe! Eu retornarei! 
+GameServerScript.AI.NPC.SimpleKingSecond.msg1: eu mesmo ao terremoto!! <br/> por favor ajude Ay 
+GameServerScript.AI.NPC.SimpleKingSecond.msg2: O choque derruba sua arma! 
+GameServerScript.AI.NPC.SimpleKingSecond.msg3: Você aguenta ver alguns!! 
+GameServerScript.AI.NPC.SimpleKingSecond.msg4: dizer-lhe que tiro de crack! 
+GameServerScript.AI.NPC.SimpleKingSecond.msg5: te dá uma bola - você deve escolher Sim 
+GameServerScript.AI.NPC.SimpleKingSecond.msg6: Sua ignorância entre os grupos mais baixos de pessoas 
+GameServerScript.AI.NPC.SimpleKingSecond.msg7: ah ah torcido torcido torcido torcido <br/> ~ ~ ~ 
+GameServerScript.AI.NPC.SimpleKingSecond.msg8: Aleluia <br/> Luyaluya ~ ~ ~ 
+GameServerScript.AI.NPC.SimpleKingSecond.msg9: Sim, sim, <br/> ah, bom conforto! 
+GameServerScript.AI.NPC.SimpleKingSecond.msg10: Domine!! 
+GameServerScript.AI.NPC.SimpleKingSecond.msg11: esse sabor 
+GameServerScript.AI.NPC.SimpleKingSecond.msg12: permite que você se acalme 
+GameServerScript.AI.NPC.SimpleKingSecond.msg13: Você está com raiva de mim, tudo bem 
+GameServerScript.AI.NPC.SimpleKingSecond.msg14: Ó Deus, dá-me forças! 
+GameServerScript.AI.NPC.SimpleKingSecond.msg15: Desesperado, olhe para minha parede protetora de cristal! 
+GameServerScript.AI.NPC.SimpleKingSecond.msg16: Mathias Não me controle! 
+GameServerScript.AI.NPC.SimpleKingSecond.msg17: Este é o desafio do meu destino! 
+GameServerScript.AI.NPC.SimpleKingSecond.msg18: Não são!! Esta não é a minha vontade... 
+GameServerScript.AI.NPC.SimpleKingSecond.msg19: Oh ~ Por que você me atacou? <br/> o que estou fazendo? 
+GameServerScript.AI.NPC.SimpleKingSecond.msg20: Ah, isso dói. Por que eu tenho que lutar!? Eu tenho que lutar... 
+GameServerScript.AI.NPC.SimpleKingSecond.msg21: Adeus ao meu país... meu povo... Eu sempre bombardeio o Rei Mathias para te amaldiçoar! 
+GameServerScript.AI.NPC.SimpleKingSecond.msg22: pequeno, eles me ensinaram, uma boa lição! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg1: Veja minhas habilidades! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg2: Esse é um truque legal, <br/> não quer aprender? 
+GameServerScript.AI.NPC.SimpleKingZhen.msg3: perdi!!! <br/> humilde poeira! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg4: Você vai pagar por isso! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg5: Você me deixaria fazer cócegas em você? 
+GameServerScript.AI.NPC.SimpleKingZhen.msg6: Eu não posso desperdiçar como se você vencesse isso! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg7: Oh, você toca bem, isso me machuca, <br/> ha ha ha ha! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg8: Tut tut, então os ataques! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg9: Eu vejo sua honra! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg10: ah, <br/> bombardeia-os com sabor forte! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg11: Recorri a esse truque para forçar você! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg12: você até a morte? 
+GameServerScript.AI.NPC.SimpleKingZhen.msg13: exílio extradimensional!! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg14: A destruição é o seu único destino! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg15: muito vulnerável! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg16: Oh - você joga bem, isso me machuca! <br/> ah ha ha ha ha! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg17: Você só tem essa habilidade?! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg18: Bem - um pouco faz sentido! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg19: Mesmo que eu morra, também serei acompanhado pelos infinitos desejos deste mundo para sempre! 
+GameServerScript.AI.NPC.SimpleKingZhen.msg20: Haha, eu tenho poder total! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg1: Para homenagear! Para vencer!! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg2: segurem suas armas, não vibrem ah ~ 
+GameServerScript.AI.NPC.SimpleNpcAi.msg3: Para lutar contra o rei! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg4: O inimigo está próximo, estamos prontos para a batalha! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg5: O rei das sensações vem apresentando comportamentos cada vez mais inusitados ultimamente...... 
+GameServerScript.AI.NPC.SimpleNpcAi.msg6: Deixe Boo amortecer a vitória!! Taxa de irmãos! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg7: Apresse-se e destrua o inimigo! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg8: Todos em força em números! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg9: Todos rapidamente! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg10: Cercado por inimigos, destrua-os. 
+GameServerScript.AI.NPC.SimpleNpcAi.msg11: Reforços! Reforço! Precisamos de mais reforços!! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg12: mesmo o seu sacrifício, foi planejado para completar a conquista da humanidade. 
+GameServerScript.AI.NPC.SimpleNpcAi.msg13: Não subestime o poder do colchão Boo ou você pagará o preço. 
+GameServerScript.AI.NPC.SimpleNpcAi.msg14: lutar... lutar... roubar! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg15: Elimine os invasores, a Rainha me recompensará! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg16: Pegue uma pedra de aprimoramento, posso atualizar a arma! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg17: Congelar todo o dinheiro da Câmara, a própria vida. 
+GameServerScript.AI.NPC.SimpleNpcAi.msg18: Pague todas as coisas valiosas! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg19: Não me culpe, força vital - forçada! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg20: cabeça, essa é a nossa linha. 
+GameServerScript.AI.NPC.SimpleNpcAi.msg21: A feroz guerreira será a rainha dos cabelos. 
+GameServerScript.AI.NPC.SimpleNpcAi.msg22: Não nos subestime! 
+GameServerScript.AI.NPC.SimpleNpcAi.msg23: Todas as coisas pertencentes à rainha! 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg1: você é o beijo da morte! 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg2: você fica bravo comigo! 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg3: Terremoto invencível...... <br/> choque choque............ 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg4: Tire fotos com incrível precisão! 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg5: dizer-lhe o meu mal! 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg6: delirando sozinho, você pode me bater? 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg7: o mundo um dos poucos idiotas. 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg8: Funcionários públicos – empenhados em eliminar os invasores! 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg9: Escolta! Escolta!! 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg10: Pela sua vitória, meu fogo <br/>! 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg11: Eu dou meio passo à frente novamente para matá-lo! 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg12: Alto! <br/> está realmente em alta! 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg13: Não brinquem de irmãs, minhas irmãs têm amigas que vomitam sangue! 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg14: Você acha que está tão morto?! <br/> para seu benefício!! 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg15: ah, minha cara...... 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg16: uh, eu criei uma armadura linda que estava arranhada...... 
+GameServerScript.AI.NPC.SimpleQueenAntAi.msg17: ah, o todo... é... eu não... tenho...... 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg1: você é o beijo da morte! 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg2: você fica bravo comigo! 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg3: Terremoto invencível...... <br/> choque choque............ 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg4: atingiu a estufa. 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg5: Veja os detalhes do Kota além dos seus padrões 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg6: para mandar você de volta para casa! 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg7: delirando sozinho, você pode me bater? 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg8: equipe! <br/> protege!! 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg9: Boo buffer, ok!! <br/> me dê uma ajuda! 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg10: Pela sua vitória, meu fogo <br/>! 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg11: Eu dou meio passo à frente novamente para matá-lo! 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg12: Alto! <br/> está realmente em alta! 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg13: super bombardeiro!! 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg14: para mandar você de volta para casa! 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg15: delirando sozinho, você pode me bater? 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg16: Desculpe! Doloroso... 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg17: Eu também moro no topo... 
+GameServerScript.AI.NPC.TerrorCaptainAi.msg18: Viva o rei!! <br/> ah...... 
+GameServerScript.AI.NPC.TerrorKingFirst.msg1: eu mesmo ao terremoto!! <br/> por favor ajude Ay 
+GameServerScript.AI.NPC.TerrorKingFirst.msg2: O choque derruba sua arma! 
+GameServerScript.AI.NPC.TerrorKingFirst.msg3: Você aguenta ver alguns!! 
+GameServerScript.AI.NPC.TerrorKingFirst.msg4: dizer-lhe que tiro de crack! 
+GameServerScript.AI.NPC.TerrorKingFirst.msg5: te dá uma bola - você deve escolher Sim 
+GameServerScript.AI.NPC.TerrorKingFirst.msg6: Sua ignorância entre os grupos mais baixos de pessoas 
+GameServerScript.AI.NPC.TerrorKingFirst.msg7: ah ah torcido torcido torcido torcido <br/> ~ ~ ~ 
+GameServerScript.AI.NPC.TerrorKingFirst.msg8: Aleluia <br/> Luyaluya ~ ~ ~ 
+GameServerScript.AI.NPC.TerrorKingFirst.msg9: Sim, sim, <br/> ah, bom conforto! 
+GameServerScript.AI.NPC.TerrorKingFirst.msg10: Domine!! 
+GameServerScript.AI.NPC.TerrorKingFirst.msg11: Mathias Não me controle! 
+GameServerScript.AI.NPC.TerrorKingFirst.msg12: Este é o desafio do meu destino! 
+GameServerScript.AI.NPC.TerrorKingFirst.msg13: Não são!! Esta não é a minha vontade... 
+GameServerScript.AI.NPC.TerrorKingFirst.msg14: Oh ~ Por que você me atacou? <br/> o que estou fazendo? 
+GameServerScript.AI.NPC.TerrorKingFirst.msg15: Ah, isso dói. Por que eu tenho que lutar!? Eu tenho que lutar... 
+GameServerScript.AI.NPC.TerrorKingFirst.msg16: Adeus ao meu país... meu povo... Eu sempre bombardeio o Rei Mathias para te amaldiçoar! 
+GameServerScript.AI.NPC.TerrorKingLast.msg1: Veja minhas habilidades! 
+GameServerScript.AI.NPC.TerrorKingLast.msg2: Esse é um truque legal, <br/> não quer aprender? 
+GameServerScript.AI.NPC.TerrorKingLast.msg3: perdi!!! <br/> humilde poeira! 
+GameServerScript.AI.NPC.TerrorKingLast.msg4: Você vai pagar por isso! 
+GameServerScript.AI.NPC.TerrorKingLast.msg5: Você me deixaria fazer cócegas em você? 
+GameServerScript.AI.NPC.TerrorKingLast.msg6: Eu não posso desperdiçar como se você vencesse isso! 
+GameServerScript.AI.NPC.TerrorKingLast.msg7: Oh, você toca bem, isso me machuca, <br/> ha ha ha ha! 
+GameServerScript.AI.NPC.TerrorKingLast.msg8: Tut tut, então os ataques! 
+GameServerScript.AI.NPC.TerrorKingLast.msg9: Eu vejo sua honra! 
+GameServerScript.AI.NPC.TerrorKingLast.msg10: ah, <br/> bombardeia-os com sabor forte! 
+GameServerScript.AI.NPC.TerrorKingLast.msg11: Recorri a esse truque para forçar você! 
+GameServerScript.AI.NPC.TerrorKingLast.msg12: você até a morte? 
+GameServerScript.AI.NPC.TerrorKingLast.msg13: exílio extradimensional!! 
+GameServerScript.AI.NPC.TerrorKingLast.msg14: A destruição é o seu único destino! 
+GameServerScript.AI.NPC.TerrorKingLast.msg15: muito vulnerável! 
+GameServerScript.AI.NPC.TerrorKingLast.msg16: Oh - você joga bem, isso me machuca! <br/> ah ha ha ha ha! 
+GameServerScript.AI.NPC.TerrorKingLast.msg17: Você só tem essa habilidade?! 
+GameServerScript.AI.NPC.TerrorKingLast.msg18: Bem - um significa menos 
+GameServerScript.AI.NPC.TerrorKingLast.msg19: Você acha que ganhou? A matéria está mais longe! Eu retornarei! 
+GameServerScript.AI.NPC.TerrorKingSecond.msg1: eu mesmo ao terremoto!! <br/> por favor ajude Ay 
+GameServerScript.AI.NPC.TerrorKingSecond.msg2: O choque derruba sua arma! 
+GameServerScript.AI.NPC.TerrorKingSecond.msg3: Você aguenta ver alguns!! 
+GameServerScript.AI.NPC.TerrorKingSecond.msg4: dizer-lhe que tiro de crack! 
+GameServerScript.AI.NPC.TerrorKingSecond.msg5: te dá uma bola - você deve escolher Sim 
+GameServerScript.AI.NPC.TerrorKingSecond.msg6: Sua ignorância entre os grupos mais baixos de pessoas 
+GameServerScript.AI.NPC.TerrorKingSecond.msg7: ah ah torcido torcido torcido torcido <br/> ~ ~ ~ 
+GameServerScript.AI.NPC.TerrorKingSecond.msg8: Aleluia <br/> Luyaluya ~ ~ ~ 
+GameServerScript.AI.NPC.TerrorKingSecond.msg9: Sim, sim, <br/> ah, bom conforto! 
+GameServerScript.AI.NPC.TerrorKingSecond.msg10: Domine!! 
+GameServerScript.AI.NPC.TerrorKingSecond.msg11: esse sabor 
+GameServerScript.AI.NPC.TerrorKingSecond.msg12: Ah, você parece legal 
+GameServerScript.AI.NPC.TerrorKingSecond.msg13: Meu amigo estava com raiva 
+GameServerScript.AI.NPC.TerrorKingSecond.msg14: Ó Deus, dá-me forças! 
+GameServerScript.AI.NPC.TerrorKingSecond.msg15: Desesperado, olhe para minha parede protetora de cristal! 
+GameServerScript.AI.NPC.TerrorKingSecond.msg16: Mathias Não me controle! Oh 
+GameServerScript.AI.NPC.TerrorKingSecond.msg17: Este é o desafio do meu destino! 
+GameServerScript.AI.NPC.TerrorKingSecond.msg18: Não são!! Esta não é a minha vontade... 
+GameServerScript.AI.NPC.TerrorKingSecond.msg19: Oh ~ Por que você me atacou? <br/> o que estou fazendo? Oh 
+GameServerScript.AI.NPC.TerrorKingSecond.msg20: Ah, isso dói. Por que eu tenho que lutar!? Ah, eu devo lutar... 
+GameServerScript.AI.NPC.TerrorKingSecond.msg21: Finalmente me livrei da dor de cabeça de controlar o Mathias ah! 
+GameServerScript.AI.NPC.TerrorKingSecond.msg22: pequeno, eles me ensinaram, uma boa lição! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg1: Veja minhas habilidades! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg2: Esse é um truque legal, <br/> não quer aprender? 
+GameServerScript.AI.NPC.TerrorKingZhen.msg3: perdi!!! <br/> humilde poeira! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg4: Você vai pagar por isso! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg5: Você me deixaria fazer cócegas em você? 
+GameServerScript.AI.NPC.TerrorKingZhen.msg6: Eu não posso desperdiçar como se você vencesse isso! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg7: Oh, você toca bem, isso me machuca, <br/> ha ha ha ha! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg8: Tut tut, então os ataques! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg9: Eu vejo sua honra! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg10: ah, <br/> bombardeia-os com sabor forte! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg11: Recorri a esse truque para forçar você! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg12: você até a morte? 
+GameServerScript.AI.NPC.TerrorKingZhen.msg13: exílio extradimensional! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg14: A destruição é o seu único destino! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg15: muito vulnerável! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg16: Oh - você joga bem, isso me machuca! <br/> ah ha ha ha ha! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg17: Você só tem essa habilidade?!! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg18: Bem - um significa menos 
+GameServerScript.AI.NPC.TerrorKingZhen.msg19: Mesmo que eu morra, também serei acompanhado pelos infinitos desejos deste mundo para sempre! 
+GameServerScript.AI.NPC.TerrorKingZhen.msg20: Haha, eu tenho poder total!! 
+ExchangeMoneyToGoldHandler.nomoney: Você não tem cupons suficientes. 
+ExchangeMoneyToGoldHandler.success: {0} você receberá ouro. 
+GetGPreward: um desafio adversário forte e corajoso! Parabéns, você receberá 200 pontos de experiência bônus. 
+
+
+#2011/09/15
+ItemReclaimHandler.Success:Venda bem sucedida
+ItemReclaimHandler.NotSuccess:Venda falhada
+PVPGame.SendGameOVer.Msg1:Você recebe moedas {0} Gold e {1}
+
+GameServer.PhoneNumber.NONVerifyNotice:Número de telefone não verificado. Envie uma mensagem de texto ON DDTW {0} e envie para 8185 (1.000 VND/mensagem).
+GameServer.MoneyLock.NotAllowNotice:As moedas não podem ser inferiores às Key Coins pós-transação. A moeda chave atual é {0}. Veja detalhes sobre http://gunht.com ou entre em contato com GM na Fanpage.
+GameServer.MoneyLock.NoticeHold1:Atualmente você tem {0} CoinJogo pode usar <br/> para abrir caixas de presente no GunHT.Com<br/><br/>Detalhes de acesso http://gunht.com/doi-coin-jogo/.
+GameServer.VerifyAccount.Notice:Você não autenticou o SDT no sistema GunHT.Com.<br><br>Com uma conta não verificada, o número de telefone será limitado: <br>1. O envio de correspondência não pode incluir Moedas ou enviar itens com Coins.<br>2. Os itens não podem ser leiloados no sistema de leilão do jogo.<br>3. Não foi possível ativar o sistema VIP.<br><br>Para autenticar o SDT, envie uma mensagem de texto:<br><br>ON GUNHT {0} envie para 8185 (1000 VND/mensagem)<br>
+GameServer.BuyGiftBag.Success:Sacolas promocionais adquiridas com sucesso!
+GameServer.BuyGiftBag.Fail:Sua moeda não é suficiente.
+GameServer.LotteryOpenNoticeServer:Parabéns [{0}] abra {2} e receba {1}.
+GameServer.LotteryOpenNoticeServer1:Parabéns [{0}] abra {2} e receba {1}.
+
+BuyBadgeHandler.Success:Compre o selo com sucesso!
+BuyBadgeHandler.Fail:Falha na compra do selo!
+ConsortiaBussiness.BuyBadge.Msg2:Autoridade insuficiente!
+ConsortiaBussiness.Riches.Msg3:Os ativos não são suficientes!
+BuyBadge.BadgeNotFound:O sistema ainda não vendeu este título!
+Consortia.Msg1:Erro de dados do servidor.
+Consortia.Msg2:Esta habilidade ainda não é suportada.
+Consortia.Msg3:Habilidades de guilda atualizadas, com sucesso!
+Consortia.Msg4:Operação bem-sucedida.
+Consortia.Msg5:O nível da guilda não é suficiente.
+Consortia.Msg6:As condições não são atendidas, a operação falha.
+Consortia.Msg7:Sua guilda mudou para um novo emblema!
+Consortia.Msg8:Guilda não encontrada, operação falhou!
+Consortia.Msg9:Somente guildas de nível 3 ou superior podem convocar chefes.
+Consortia.Msg10:Erro de dados do servidor, operação falhou!
+Consortia.Msg11:Os ativos da guilda não são suficientes, a criação do chefe falha!
+Consortia.Msg12:Ativos insuficientes da Guilda, mais tempo para falhar!
+ConsortiaBufferUpGradeHandler.Success:Nível de habilidade da guilda aumentacom sucesso.
+ConsortiaBufferUpGradeHandler.Failed:Devido a um erro de sistema, o Guilda Skill Level Up falhou, tente novamente mais tarde.
+
+ConsortiaUpGradeHandler.Notice: Parabéns à Guilda <{0}> por atualizar com sucesso a Guilda para o nível {1}. 
+ConsortiaShopUpGradeHandler.Notice: Parabéns à Guilda <{0}> por atualizar com sucesso a Loja para o nível {1}. 
+ConsortiaSmithUpGradeHandler.Notice: Parabéns à Guilda <{0}> por atualizar com sucesso a forja para o nível {1}. 
+ConsortiaBufferUpGradeHandler.Notice:Parabéns à Guilda <{0}> por atualizar com sucesso a habilidade para o nível {1}. 
+
+PetHandler.Msg1:As moedas não são suficientes!
+PetHandler.Msg2:O nível não é suficiente, não é possível abrir.
+PetHandler.Msg3:O número de animais de estimação atingiu o limite!
+PetHandler.Msg4:Erro de dados do servidor.
+PetHandler.Msg5:O jogador [{0}] é tão incrível que consegue abrir ovos {1} {2}.
+PetHandler.Msg6:Você ganha estrelas {0} {1}
+PetHandler.Msg7:A recuperação falhou!
+PetHandler.Msg8:Recuperação bem sucedida!
+PetHandler.Msg9:Ocorre um erro, mude de canal e tente novamente.
+PetHandler.Msg10:O nível de felicidade aumentou mais que {0}
+PetHandler.Msg11:O nível de diversão atingiu seu nível máximo
+PetHandler.Msg12:Abençoe o deus das galinhas para ajudá-lo a salvar {0}xu.
+PetHandler.Msg13:A chave não é suficiente. A operação falhou.
+PetHandler.Msg14:As moedas não são suficientes. A operação falhou.
+PetHandler.Msg15:O número de animais de estimação atingiu o limite!
+PetHandler.Msg16:Este animal de estimação não foi encontrado!
+PetHandler.Msg17:O jogador [{0}] teve a sorte de capturar {1} {2}.
+PetHandler.Msg18:Esta habilidade está equipada!
+PetHandler.Msg19:Liberação do animal de estimação com sucesso!
+PetHandler.Msg20:Renomeie com sucesso!
+PetHandler.Msg21:O nível do animal de estimação é muito alto, não pode ser usado!
+PetHandler.Msg22:A saciedade é zero, não dá para brigar!
+PetHandler.Msg23:Função ainda não aberta.
+PetHandler.Msg24:Receba os benefícios do Beast Tamer Master!
+PetHandler.Msg25:A evolução atingiu o nível mais alto.
+PetHandler.Msg26:Animal de estimação neste local não existe
+AddPetEquip.WrongItem:Equipamento inadequado
+AddPetEquip.Success:Equipacom sucesso!
+AddPetEquip.Fail:Falha no equipamento!
+FeedPet.Success: {0} promovido a {1}!
+PetRisingStar.PetNotFound:Erro de sistema, tente novamente mais tarde.
+PetRisingStar.ItemNotFound:Matérias-primas não são adequadas
+PetRisingStar.UnSupport:O sistema ainda não suporta este animal de estimação.
+ItemTransferHandler.NoMoney:Sua quantia não é suficiente. 	
+ItemTransferHandler.NoGold:Seu ouro não é suficiente.    
+ItemTransferHandler.NoCondition: Não elegível para transferência.  
+ItemTransferHandler.Success:Transferência de atributo de item bem-sucedida.
+ItemAdvanceHandler.Msg1:Coloque pedras para subir de nível e equipamentos que precisam ser nivelados!
+ItemAdvanceHandler.Msg2:O nível atingiu o nível mais alto, não é possível subir de nível!
+ItemAdvanceHandler.Msg3:Coloque a pedra para subir de nível!
+ItemStrengthenHandler.congratulation2:Parabéns! [{0}] promoveu com sucesso {1} para {2}, habilidade excepcional.
+ItemStrengthenHandler.congratulation3:Parabéns-{3}-[{0}] promoveu com sucesso {1} ao nível {2}, habilidade excepcional.
+ItemStrengthenHandler.Content1:Não elegível para subir de nível de itens, mínimo necessário: [
+ItemStrengthenHandler.Content2:] pedra.
+WishBeadEquipHandler.Msg1:Erro de item.
+WishBeadEquipHandler.Msg2:As joias de bênção não são suficientes.
+UpdateLabyrinth.Exp:Você ganha experiência {0}
+UpdateLabyrinth.GoldLaby:, Labirinto Amarelo x
+Labyrinth.Msg1:As moedas não são suficientes!
+Labyrinth.Msg2:Automático não ativado!
+Labyrinth.Msg3:Abençoe o deus das galinhas para ajudá-lo a salvar {0}xu.
+Labyrinth.Msg4:Restabelecimento com sucesso!
+Labyrinth.Msg5:As redefinições de hoje acabaram!
+Labyrinth.Msg6:Operação bem sucedida!
+Player.Msg1:Não é possível usar habilidades.
+
+GameServer.BLTTAH1123.Msg1:Se você se atrever a entrar aqui, com certeza morrerá! Não haverá saída para vocês...
+GameServer.BLTTAH1123.Msg2:Cure-me, vou tirar você daqui!
+GameServer.BLTTT1124.Msg1:Correr? Para onde você vai correr?
+GameServer.BLTTT1124.Msg2:Irmão mais velho. Este é o sacrifício final!
+
+GameServer.DailyReceive.Success:Recebido diariamente com sucesso
+GameServer.DailyEggReceive.Success:Obtenha ovos com sucesso!
+GameServer.VIP.WeekIsReceived:Esta semana você conseguiu.
+GameServer.Today.IsChecked:Você já fez atendimento.
+GameServer.Today.CheckedSuccess:Atendimento realizacom sucesso!
+GameServer.PVP.ExpReceiveNotice:Você ganha experiência {0}.
+GameServer.QuickBuyGoldBox.Success:Você recebe ouro {0}.
+GameServer.ReceiveBoxTime.Wrong.Msg:A caixa de tempo não corresponde. Por favor, informe isso ao JogoMaster.
+GameServer.BoxTime.MailAward.Content:Você recebe um presente online de {0} minutos. Divirta-se jogando o jogo!
+GameServer.BoxTime.MailAward.Title:Presentes online para receber recompensas
+GameServer.BoxTime.ReceivedSuccess:Sucesso! Verifique seu e-mail para recebê-lo.
+GameServer.BoxTime.TodayReceived.Full:Recebi todas as caixas hoje. Volte amanhã
+GameServer.Player.FullExpConvertHonor:O nível máximo de experiência é convertido em mérito {0}
+
+FightServer.MergeRoom.Match.Success:Combinação de jogo grátis bem-sucedida.
+FightServer.MergeRoom.Guild.Success:Batalha combinada de guildas com sucesso
+FightServer.MergeRoom.EliteGame.Success:Combinacom sucesso com o torneio King of Chicken.
+GameServer.RenewItem.NotEnouch:Este item não expirou.
+GameServer.Recharge.Messeger.Success:Você acabou de depositar moedas {0} em sua conta.
+GameServer.EliteGame.Match.Success:Participe do torneio Chicken King e ganhe 10 pontos.
+GameServer.EliteGame.Match.Fail:Participe do torneio Chicken King e perca 10 pontos.
+GameServer.EliteGame.ChampionMatch.Win:Parabéns por vencer a partida na segunda rodada do torneio King of Chicken.
+GameServer.EliteGame.ChampionMatch.Lost:Minhas condolências e nos vemos no torneio Chicken King na próxima semana.
+GameServer.EliteGame.Match.Open.Notice:O Torneio Chicken King está prestes a começar em {0} minutos.
+GameServer.EliteGame.Match.Opened.Notice:O Torneio King Cock foi aberto. Cadastre-se agora para receber LEGEND-Fire Dragon e recompensas atraentes todas as semanas.
+GameServer.EliteGame.State1.Closed:A primeira rodada do torneio Chicken King terminou.
+GameServer.EliteGame.State1.Closing:A primeira rodada do torneio Chicken King terminará em {0} minutos.
+GameServer.EliteGame.State2.Opened:A rodada de qualificação do torneio King of Chicken foi aberta.
+GameServer.EliteGame.Msg1:A rodada de qualificação do torneio King of Chicken será aberta em {0} minutos.
+GameServer.EliteGame.Msg2:A rodada de qualificação do torneio King of Chicken foi encerrada. Jogadores que chegaram às quartas de final, aguardem o anúncio.
+GameServer.EliteGame.Msg3:A rodada de qualificação do torneio King of Chicken será encerrada em {0} minutos.
+GameServer.EliteGame.Msg4:As quartas de final do torneio Chicken King foram abertas.
+GameServer.EliteGame.Msg5:As quartas de final do torneio Chicken King serão abertas em {0} minutos.
+GameServer.EliteGame.Msg6:As quartas de final do torneio Chicken King terminaram. Jogadores que se classificaram para as semifinais, aguardem o anúncio.
+GameServer.EliteGame.Msg7:As quartas de final do torneio Chicken King terminarão em {0} minutos.
+GameServer.EliteGame.Msg8:A rodada semifinal do torneio Chicken King foi aberta.
+GameServer.EliteGame.Msg9:As semifinais do Torneio King of Chicken serão abertas em {0} minutos.
+GameServer.EliteGame.Msg10:As semifinais do torneio Chicken King terminaram. Jogadores que se classificaram para a rodada final, aguardem o anúncio.
+GameServer.EliteGame.Msg11:As semifinais do Torneio King of Chicken serão encerradas em {0} minutos.
+GameServer.EliteGame.Msg12:A rodada final do torneio Chicken King foi aberta.
+GameServer.EliteGame.Msg13:A Rodada Final do Torneio King of Chicken será aberta em {0} minutos.
+GameServer.EliteGame.Msg14:A rodada final do torneio Chicken King terminou. As recompensas serão dadas em alguns minutos.
+GameServer.EliteGame.Msg15:A Rodada Final do Torneio King of Chicken será encerrada em {0} minutos.
+GameServer.FirstRecharge.Msg1:Presenteie pela primeira vez recarregando o cartão. Divirta-se jogando o jogo!
+GameServer.FirstRecharge.Msg2:Presenteie pela primeira vez recarregando o cartão
+GameServer.FirstRecharge.Msg3:Obtenha com sucesso! Itens enviados por e-mail.
+GameServer.NoviceActivity.Msg1:Presente marcante {0} do evento {1}. Desejo que você se divirta jogando o jogo!
+GameServer.NoviceActivity.Msg2:Presentes do evento {0}
+GameServer.NoviceActivity.Msg3:Obtenha com sucesso! Itens enviados por e-mail.
+GameServer.NoviceActivity.Msg4:Gaste recompensas todos os dias
+GameServer.NoviceActivity.Msg5:Suba de nível e receba recompensas
+GameServer.NoviceActivity.Msg6:Recarregue recompensas todos os dias
+GameServer.NoviceActivity.Msg7:Melhore a oferta de presentes
+GameServer.Fustion.Msg1:Este item não pode ser fundido.
+GameServer.Fustion.msg2:Bolsa cheia de cartas de {0} refinada com sucesso
+GameServer.Fustion.Msg3:Refinancom sucesso
+GameServer.BagFull.msg1:Saco cheio de devoluções de correspondência
+GameServer.BagFull.Msg2:Itens do sistema de cartas ou correspondência de retorno de missão devido à bolsa estar cheia
+GameServer.VIPActive.Success:Ativação VIP bem-sucedida!
+GameServer.PropBag.Full:Não há espaço na bolsa de adereços!
+
+Jogador.Msg1a = Use essa habilidade com consciência.
+BuyBadgeHandler.Success = Emblema alteracom sucesso.
+GameRoom.Player.Exits.Msg1:Você escapou da sala
+GameRoom.Player.Exits.Msg2:[{0}] escapou da sala.
+GameRoom.MoneyReward.Msg:Ganhe a batalha! Moedas bônus {0}
+GameRoom.MoneyRewardLost.Msg:Perca a batalha! Obtenha moedas {0}
+GameRoom.MoneyRewardBlock.Msg:Se você não sofrer danos, não receberá moedas de bônus.
+GameServer.DefaultRank.Title:Membro Gunny
+
+GameServer.VIP.Msg1:Renovação VIP bem-sucedida!
+GameServer.VIP.Msg2:Você acabou de receber o mês VIP {1} de [{0}].
+GameServer.VIP.Msg3:Sua moeda não é suficiente
+GameServer.VIP.Msg4:Renovação VIP para {0} bem-sucedida!
+GameServer.VIP.Msg5:Ative VIP para {0} com sucesso!
+GameServer.VIP.Msg6:Este personagem não existe.
+GameServer.OpenHole.TooQuickly:Muito rápido e muito perigoso. Espere um minuto.
+GameServer.GetTimeBox.NoTime:Não há tempo suficiente para receber
+GameServer.ExitHotSprinHome.Msg:Escapou da sala de águas termais
+GameServer.FightBattle.NotReady.Msg:O servidor de batalha ainda não está pronto
+
+GameServer.InlayItem.Msg1:Este buraco foi incrustado com joias ou não pode ser incrustado.
+
+GameServer.PayBuff.ReLife.UseNotice:Quando em perigo, {0} usa o canudo salva-vidas para restaurar a saúde de {1}.
+GameServer.TexpHandler.LimitToday:Atingi meu limite de cultivo hoje
+
+UserBuyItemHandler.FailByPermission2:Não há mais disponíveis para receber gratuitamente hoje.
+GameServer.ReworkConsortiaNotAccess.Msg:Você não tem o direito de alterar o nome da associação.
+GameServer.ReworkConsortiaNotAccess.Msg2:Você ainda não se juntou à Guilda.
+
+GameServer.TimeBox.FightLibAward.Msg1: Não é possível receber recompensas!
+FightLab.caption:Pergunta sobre medição de tela - fácil
+FightLab.question: A distância atual da tela é
+FightLab.Simplecaption: Quiz de medição de Distância de tela-Nível primário
+FightLab.Normalcaption: Pergunta sobre medição de tela – normal
+FightLab.Hardcaption: Pergunta sobre medição de tela – difícil
+
+GameServer.ConsortiaTask.msg1:A missão da Guilda falhou. Tentem mais da próxima vez, pessoal!
+GameServer.ConsortiaTask.msg2:Complete missões de guilda. Muito bem pessoal, continuem assim na próxima vez!
+GameServer.ConsortiaTask.msg3:Você completa a missão da guilda {0}%, ganha experiência {1} e crédito {2}.
+GameServer.ConsortiaTask.msg4:O Guilda Master anunciou a Missão da Guilda, vamos unir forças para completá-la agora!
+GameServer.ConsortiaTask.msg5:Hoje você anunciou a Missão da Guilda.
+GameServer.ConsortiaTask.msg6:Missão declarada falhada, tente novamente mais tarde!
+GameServer.ConsortiaTask.msg7:Você não é o Mestre da Guilda!
+GameServer.ConsortiaTask.msg8:Os ativos da guilda não são suficientes.
+
+GameServer.ConsortiaFight.AlertSystem:|PVP da guilda| - Guilda<{0}> {1} derrotou Guilda<{2}> e recebeu muitas contribuições para a Guilda.
+GameServer.HighFightPower.Online.Notice:O jogador [{0}] classificado como {2} force {1} está online.
+GameServer.HighFightPower.Online.Msg1: Se precisar de tirar uma cópia, é só me enviar uma mensagem privada!!!
+GameServer.HighFightPower.Online.Msg2: Faça fila rapidamente para adorar o monge.
+GameServer.HighFightPower.Online.Msg3: Se precisar de alguma coisa, é só me enviar uma mensagem privada.
+GameServer.HighFightPower.Online.Msg4: Saia do caminho ou ele matará todos vocês.
+GameServer.HighFightPower.Online.Msg0: Precisa de ajuda é só me ligar.
+GameServer.LimitIPConnent.Msg:Você está online com muitas contas em um dispositivo.<br>Atualmente você não poderá receber moedas desta conta.<br> Se estiver jogando junto na loja NET, baixe o Launcher para poder jogar junto: <br><br>Baixar Launcher: http://bit.ly/gunxuaplay
+GameServer.HymenealGiftMail.Msg1:Presente de casamento
+GameServer.HymenealGiftMail.Msg2:Você recebe um presente ao comparecer a um casamento na pessoa {0}. Desejo que você se divirta jogando.
+GameServer.HymenealGiftMail.Msg3:Recompensas para os novos noivos. Os presentes só podem ser recebidos uma vez na vida.
+GameServer.FightLibAward.MailTitle:Recompensas de ginásio
+GameServer.FightLibAward.MailContent:Você recebe recompensas ao concluir o percurso na academia.
+GameServer.FightLibCompleteState.Msg:Parabéns [{0}] por completar o exercício <{1}>, suas habilidades melhoraram significativamente.
+GameServer.AcademyFireApp.Notice.Msg:O jogador [{0}] cancelou seu relacionamento de discipulado com você.
+GameServer.AcademyFireError.Msg:O relacionamento do discípulo não pode ser cancelado.
+GameServer.AcademyNotOnline.Msg:Este jogador não está online.
+GameServer.AcademyError.Msg1:Você não pode adorar um monge.
+GameServer.AcademyError.Msg2:Esta solicitação expirou.
+GameServer.AcademyError.Msg3:Você não pode aceitar discípulos.
+GameServer.Academy.Msg1:O jogador [{0}] concordou em fazer de você seu mestre.
+GameServer.Academy.Msg2:Você adorou o Mestre [{0}] com sucesso!
+GameServer.Academy.Msg3:O jogador [{0}] recusou sua solicitação.
+GameServer.Academy.Msg4:O jogador [{0}] concordou em aceitá-lo como discípulo.
+GameServer.Academy.Msg5:Você aceitou [{0}] como discípulo com sucesso!
+GameServer.AcademyFireErrorGold.Msg:Seu ouro não é suficiente.
+GameServer.AcademyErrorLimitTime.Msg:Você está limitado por ter abandonado anteriormente seu discípulo ou mestre. Por favor, tente novamente em {0}.
+GameServer.AcademyAppMail.Title:Recompensa de discípulo de subida de nível {0}
+GameServer.AcademyMasMail.Title:Recompense o discípulo {0} para o nível {1}
+GameServer.AcademyAppCompleteMail.Title:Prêmio de formatura de mestrado
+GameServer.AcademyMasCompleteMail.Title:Recompensas por se formar no Master {0}
+Request.IMListLoad.Category.Msg:Amigo
+GameServerScript.AI.Messions.GZS800.Msg1:Bem-vindo à prática
+GameServerScript.AI.Messions.GZS800.Msg2:Observe que durante o processo de treinamento <span class:'red'> não pode deixar o discípulo ou mestre morrer</ span>
+GameServerScript.AI.Messions.GZS800.Msg3:Se você não se proteger bem, terá que recomeçar.
+GameServerScript.AI.Messions.GZS800.Msg4:O mestre deve ensinar bem os seus discípulos. Tente o seu melhor!
+GameServer.CardReset.Msg1:Pontos de cartão apagados com sucesso
+GameServer.CardReset.Msg2:Cartões ou moedas não são suficientes.
+GameServer.CardReset.Msg3:Este cartão não pode ser apagado
+
+Game.Server.Packets.Client.TexpHandler.congratulation:Parabéns a [{0}] que cultivou com sucesso seu poder de combate a um novo nível.
+LotteryRandomSelectHandler.Notice:Parabéns a [{0}] que acabou de abrir o Baú da Fortuna e recebeu imediatamente: 
+
+GameServer.Room.Enter.Msg1:A sala começou a tocar!
+WishBeadHandler.congratulation:Parabéns! [{0}] banhou {1} com ouro com sucesso, alcançando novos patamares.
+ConsortiaTask.BlockBug.Msg:Atualmente, a Missão da Guilda está temporariamente bloqueada para corrigir erros.
+GameServer.LimitIPConnentLauncher.Msg:Você está online com muitas contas em um dispositivo.<br>Atualmente você não poderá receber moedas desta conta.
+ContinuationMarry.Msg.Notice:[{0}] realizou uma cerimônia de casamento, vamos participar da cerimônia para receber uma recompensa.
+AuctionAdd.Notice.Msg:[{0}] leilão {1} por moedas {2}, venha ao leilão para caçar agora.
+GameServer.FreeItem.Notice.Msg:[{0}] acaba de receber {1} gratuitamente em <Cửa hàng>, quantidade limitada, venha até a Loja para recebê-lo agora.
+GameServer.DailyEgg.Notice.Msg:Ei, [{0}] encontrou {1} em <Bảng tin Gunny>, tente pesquisar para ver se está lá.
+GameServer.NoviceActivity.Notice.Msg: Parabéns a [{0}] que acabou de receber a recompensa <{1}> no Presente de Abertura do servidor.
+GameServer.FirstRecharge.Notice.Msg:[{0}] acaba de receber o valioso <Quà nạp lần đầu>. Se quiser recebê-lo, experimente depositar um pouco para vivenciar.
+GameServer.LeftRotter.Notice.Msg:Parabéns a [{0}] da <Vòng quay may mắn> por receber uma promoção de moedas de depósito {1}%. Você também pode tentar ver se tem mais sorte.
+GameServer.LeftRotterMail.Title:Moedas promocionais do giro
+GameServer.LeftRotterMail.Content:Você recebe moedas promocionais {0} da Lucky Spin.
+
+GameServerScript.AI.NPC.SeventhSimpleNpc.msg1: piu ~ piu piu ~
+BigBugleHandler.Msg:Vá devagar.
+SpaRoom.ZeroKick: Você escapou da fonte termal.
+Game.Server.AppSystem.MasterGainHonour.content: Parabéns ao discípulo [{1}] aluno do mestre [{0}] que acabou de cumprir seu dever como discípulo!
+Game.Server.AppSystem.MasterConfirm: [{0}] aceitou se tornar um discípulo.
+
+Game.Server.AppSystem.ApprenticeConfirm: [{0}] aceitou se tornar um discípulo.
+Game.Server.AppSystem.BreakApprenticeShipMsg.Master: [{0}] cancelou o discípulo.
+Game.Server.AppSystem.BeApprentice.Frozen:Você acabou de deixar seu mestre e poderá adorá-lo em 24 horas.
+Game.Server.AppSystem.TakeApprenticeMail.Content: Você acabou de aceitar um discípulo com sucesso, vamos fazer missões juntos e passar pela masmorra para subir de nível e receber recompensas!
+Game.Server.AppSystem.TakeApprenticeMail.Title: Discípulos recebidos com sucesso!
+Game.Server.AppSystem.GraduateBox.Success: Recompensa de atualização de nível de discípulo recebida!
+Game.Server.AppSystem.TakeAppBox.Success: A recompensa para o discípulo subir de nível e o discípulo receber!
+Game.Server.AppSystem.ApprenticeLevelUp.mailTitle: Parabéns por alcançar o próximo nível!
+Game.Server.AppSystem.GraduateBoxForMaster.MailContert: Parabéns pela formatura do seu aluno!
+
+Game.Server.Managers.AcademyMgr.TitleGraduated:Bom carma
+ChangeSexHandlerHandler.Success:Mudar de gênero é um sucesso, por favor F5 Jogo!
+ChangeSexHandlerHandler.Fail:A mudança de gênero falhou! Tente novamente mais tarde ou notifique a ADM.
+texpSystem.texpCountToplimit:Você atingiu seu limite de cultivo hoje!
+ItemWishBeadEquipHandler.Success:|{0}| - Parabéns a [{1}] que acaba de banhar com sucesso o item {2}, elevando seu poder de combate a um novo nível.
+ItemComposeHandler.Success:|{0}| - Parabéns [{1}] acaba de se fundir com sucesso com {2}, elevando seu poder de combate a um novo nível.
+ItemInlay.Success:|{0}| - Parabéns a [{1}] que inseriu com sucesso o {2} no {3} e elevou seu poder de combate a um novo nível.
+TexpHandler.Success:|{0}| - Parabéns a [{1}] que acaba de atualizar e cultivar o atributo {2} e elevar com sucesso seu poder de combate a um novo nível.
+OpenFiveSixHoleHandler.Success:|{0}| - Parabéns [{1}] acabou de abrir um buraco em {3} para nivelar {2} e elevou seu poder de combate a um novo nível. 
+EnterRoomAction.Msg1:Não há salas de jogos!
+EnterRoomAction.Msg2:Sala em uso!
+EnterRoomAction.Msg3:Você entrou hoje!
+EnterRoomAction.Msg4:A sala está cheia！
+EnterRoomAction.Msg5:O nível não é suficiente!
+EnterRoomAction.Msg6:A senha está incorreta!
+
+FítRechargeGetAwarirstSuccessfull:Receba um bônus de primeiro depósito bem-sucedido!
+
+AttackEffect.Success:Esta rodada executa efeitos de ataque.
+DefenceEffect.Success:Esta rodada executa um efeito defensivo.
+ArmorPiercerEquipEffect.msg:Penetração de armadura
+AvoidDamageEffect.msg:Reduzir lesões
+MakeCriticalEffect.msg:Violência
+AssimilateDamageEffect.msg:Absorver
+AssimilateBloodEffect.msg:Chupando sangue
+SealEquipEffect.msg:Selo
+AddTurnEquipEffect.msg:Deus velocidade
+AddDanderEquipEffect.msg:Fúria
+ReflexDamageEquipEffect.Success:Reflexo
+ReduceStrengthEquipEffect.msg:Cansado
+ContinueReduceBloodEquipEffect.msg:Queimar
+LockDirectionEquipEffect.msg:Corrente
+AddBombEquipEffect.msg:Ataque conjunto
+ContinueReduceBaseDamageEquipEffect.msg:Enfraquecimento
+RecoverBloodEffect.msg:Recuperação
+AtomBombEquipEffect.msg:Nuclear
+NoHoleEquipEffect.msg:Resistência livre
+IceFronzeEquipEffect.msg:Soldagem de gelo
+FatalEffect.msg:Liderar
+ReduceDamageEffect.msg:Forte
+AddDamageEffect.msg:Lesão grave
+AddLuckyEffect.msg:Abençoar
+AddAttackEffect.msg:Ataque agressivo
+AddDefenceEffect.msg:Shifu
+SmallBugleHandler.Msg: Calma, meu amigo!!!
+FirstRechargeGetAward.Successfull:Receba com sucesso a recompensa do primeiro depósito.
+FirstRechargeGetAward.Title:Presente de primeiro depósito.
+FirstRechargeGetAward.Content:Obrigado pelo seu apoio.
+GameServer.GuildBattle.MailNotice.Title:Aviso de Combate à Guilda Ba
+GameServer.GuildBattle.MailNotice.Content:A Promoção da Guilda de hoje acontece no {0} {1}. As 8 melhores guildas com mais pessoas online durante o dia serão elegíveis para participar: {2}
+GameServer.GuildBattle.MailAward.Title:Recompensa de Pintura da Guilda
+GameServer.GuildBattle.MailAward.Content:Guilda que você classifica como recompensas {0} Competição de Guilda
+GameServer.GuildBattle.MailAwardPerson.Title:Recompensa pessoal para Tranh Ba Guilda
+GameServer.GuildBattle.MailAwardPerson.Content:Indivíduos no TOP 20 com maior pontuação individual na Guilda receberão recompensas adicionais.
+GameServer.GuildBattle.Error:Erro de sistema da Guilda Tranh Ba. Entre em contato com a GM para obter suporte.
+GameServer.GuildBattle.EnterGame.Error:Você não é elegível para ingressar na Guilda da Competição
+GameServer.GuildBattle.TieStatusEnding:Nenhum dano não pode receber pontos.
+GameServer.GuildBattle.RoomStillWaiting:O jogador está em modo de combate.
+HappyRecharge.Default:Se você vencer com sucesso, será deduzido 1 turno.
+HappyRecharge.SmallPrize:Você recebe: Bônus inesperado.
+HappyRecharge.MediumPrize:Você recebe: Bônus de sorte.
+HappyRecharge.Ticket:Você ganha: ingressos para garotas.
+HappyRecharge.FreePlay:Você ganha: 1 giro grátis.
+LatentEnergyHandler.Msg1:Item incorreto, operação falhou.
+LatentEnergyHandler.Msg2:Ative seu potencial com sucesso!
+LatentEnergyHandler.Msg3:Itens insuficientes.
+LatentEnergyHandler.Msg4:Atualização potencial bem-sucedida!
+GameRoomRoomSetupChange.Msg4:Amigo
+GameRoomRoomSetupChange.Msg5: Não há ingressos para participar.
+GameServer.EquipGhost.Msg1:Ainda não removi nenhum equipamento ou pedra estelar
+GameServer.EquipGhost.Msg2:Este item não pode aumentar estrelas
+GameServer.EquipGhost.Msg3:O item atingiu o nível mais alto
+GameServer.EquipGhost.Msg4:Encantos inadequados
+Wonderfulactivity.GetRewards.Success:Receba recompensas e itens enviados com sucesso para seu e-mail!
+GodCardExchange.Success: Resgate bem-sucedido, você receberá {0}x{1}.
+GodCardOperateCard.Success: Esmagacom sucesso, você recebe {0}.
+GodCardOperateCard.Success2:Mesclar os cartões com sucesso, você receberá {0}x{1}.
+GodCardOperateCard.Fail:A etiqueta não existe.
+GodCardExchange.End:O número de resgates expirou.
+
+
+ItemFusionHandler.Succeed1: Sucesso!!!
+ItemEquipGhostHandler.success:Parabéns ao jogador {0} que acaba de atualizar com sucesso o poder de combate do item {1} para um novo nível...
+WonderfulActivity.GetRewards.Success: Receba recompensa com sucesso.
+WonderfulActivity.GetRewards.TitleMail: Você recebe recompensas de atividades emocionantes!
+WonderfulActivity.GetRewards.ContentMail: Você recebe recompensas de atividades emocionantes!
+FirstRechargeGetAward.Successfull: Receba um presente de primeiro depósito bem-sucedido!
+FirstRechargeGetAward.ContentMail: Você recebe um bônus no seu primeiro depósito!
+FirstRechargeGetAward.TitleMail: Você recebe um bônus no seu primeiro depósito!
+GodCardExchange.BagFull: Cheio de baús! Deixe mais de 5 caixas em branco para receber recompensas!!!
+DivorceApplyHandler.Msg3: Divorciacom sucesso, você é solteiro!
+FirstRechargeGetAward.Title: Você recebe um bônus no seu primeiro depósito!
+FirstRechargeGetAward.Content: Bônus de primeiro depósito!
+PetPurificar.Translate3: Renascimento bem sucedido, prestes a conseguir SSS, lutando!!!
+ItemEquipGhost.Success:|{0}| - Parabéns [{1}] acaba de atualizar com sucesso seu equipamento {2} para {3}, elevando seu poder de combate a um novo nível!
+UserBuyItemHandler.boguScore: Não há pontos suficientes para resgatar, vá para Smoke Chicken.
+UserChangeItemPlaceHandler..full: Bolsa cheia！ Por favor, limpe sua bolsa!
+
+ActiveSystemHandler.Msg1:Quando o tempo acabar, você deverá pagar para continuar.
+ActiveSystemHandler.Msg2:Operação bem sucedida!
+ActiveSystemHandler.Msg3:Número de fantasmas, operação falhou.
+ActiveSystemHandler.Msg4:Receba recompensa com sucesso.
+ActiveSystemHandler.Msg5:Acumule 3 bonecos de neve para receber presentes
+ActiveSystemHandler.Msg6:O número de vezes para receber recompensas expirou.
+ActiveSystemHandler.Msg7:Não há bonecos de neve suficientes, a operação falha.
+ActiveSystemHandler.Msg8:Não elegível, a operação falha.
+ActiveSystemHandler.Msg9:Erro de dados do servidor.
+ActiveSystemHandler.Msg10:Falha no download dos dados. Por favor, tente novamente mais tarde.
+ActiveSystemHandler.Msg11:Você recebe {0} x{1}.
+ActiveSystemHandler.Msg12:Felizmente você pode ir para o próximo andar.
+ActiveSystemHandler.Msg13:Felizmente, você recebe 10 pontos acumulados adicionais.
+ActiveSystemHandler.Msg14:Felizmente, você recebe 30 pontos acumulados adicionais.
+ActiveSystemHandler.Msg15:Felizmente, você recebe 40 pontos acumulados adicionais.
+ActiveSystemHandler.Msg16:Felizmente, você recebe 5% adicionais de pontos acumulados.
+ActiveSystemHandler.Msg17:Felizmente, você recebe 10% adicionais de pontos acumulados.
+ActiveSystemHandler.Msg18:Pirâmide
+ActiveSystemHandler.Msg19:Felizmente, você receberá pontos acumulados {0} adicionais.
+ChangeSexHandlerHandler.Translate1: Recultivo bem-sucedido!
+
+UserGetTimeBoxHandler.mail:Você recebe recompensas de baús online para receber presentes!!!
+UserGetTimeBoxHandler.title:Recompensas de baú online
+GameServer.OpenUpArkNoticeServer:Parabéns a [{0}] que acabou de abrir o {1} e recebeu imediatamente o item raro: {2}x{3}.
+ChangeSexHandlerHandler.Translate2: Hoje usei todo o meu recultivo!
+WonderfulActivity.GetRewards.Error2: O item não está no formato correto!
+GamePlayer.Msg22:Recompensas por participar do Pirate Island durante {0}
+
+EquipBringUpHandler.Update.Success1:Treinamento bem-sucedido, receba experiência {0}
+EquipBringUpHandler.NotEnoughLevel: Anéis ou pulseiras devem ser nível 5 ou superior para serem nutridos
+EquipBringUpHandler.Update.Success2:Treinamento bem-sucedido, {0} atualizado para {1}!
+EquipBringUpHandler.Update.Fail:Promovendo o fracasso.
+EquipBringUpHandler.congratulation:Parabéns! [{0}] {1} promovicom sucesso, habilidade excepcional.
+EquipBringUpHandler.ItemNotFound: Item não encontrado. Por favor, tente novamente mais tarde.
+EquipBringUpHandler.DoNotSuport:O sistema não suporta este item

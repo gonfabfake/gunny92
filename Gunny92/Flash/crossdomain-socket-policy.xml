@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- PROPOSTA — socket-policy (referencia). NÃO substituir o crossdomain.xml HTTP.
+     O Road na 8400 é TCP cru e NÃO serve policy nativa (sem resposta a
+     <policy-file-request/>). Cliente Ruffle web usa a ponte WS 8401
+     (tools/socket-proxy.js) + allowNetworking do Ruffle, não o handshake
+     clássico de policy-file. Este arquivo é só a referência do que a
+     policy de socket deve autorizar, caso um dia um servidor de policy
+     dedicado seja colocado em porta HTTP/TCP separada. -->
+<cross-domain-policy>
+	<site-control permitted-cross-domain-policies="all" />
+	<allow-http-request-headers-from domain="*" headers="*" />
+	<allow-access-from domain="*" />
+	<allow-access-from domain="*" toPorts="8400,8401,9302,9308" />
+</cross-domain-policy>

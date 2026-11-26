@@ -1,0 +1,503 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!--Project was exported from assembly: E:\crack tool ddtank helper 9.0\ddtank helper-cleaned.exe-->
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A1D9E56C-044F-4287-B0B0-DF70E2D4D4FF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>ddtank helper</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <FileAlignment>512</FileAlignment>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.0</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Bussiness">
+      <HintPath>lib\Bussiness.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Data.v11.1">
+      <HintPath>lib\DevExpress.Data.v11.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.PivotGrid.v11.1.Core">
+      <HintPath>lib\DevExpress.PivotGrid.v11.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v11.1.Core">
+      <HintPath>lib\DevExpress.Printing.v11.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v11.1">
+      <HintPath>lib\DevExpress.Utils.v11.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v11.1">
+      <HintPath>lib\DevExpress.XtraBars.v11.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v11.1">
+      <HintPath>lib\DevExpress.XtraEditors.v11.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v11.1">
+      <HintPath>lib\DevExpress.XtraGrid.v11.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraLayout.v11.1">
+      <HintPath>lib\DevExpress.XtraLayout.v11.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraNavBar.v11.1">
+      <HintPath>lib\DevExpress.XtraNavBar.v11.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraPivotGrid.v11.1">
+      <HintPath>lib\DevExpress.XtraPivotGrid.v11.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraWizard.v11.1">
+      <HintPath>lib\DevExpress.XtraWizard.v11.1.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.configuration">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Configuration.Install">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Management">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="zlib.net">
+      <HintPath>lib\zlib.net.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="IniParser.cs" />
+    <Compile Include="NewCrypto.cs" />
+    <Compile Include="QuestList\Result.cs" />
+    <Compile Include="QuestList\ResultItem.cs" />
+    <Compile Include="QuestList\ResultItemItem_Condiction.cs" />
+    <Compile Include="QuestList\ResultItemItem_Good.cs" />
+    <Compile Include="QuestList\ResultRate.cs" />
+    <Compile Include="QuestList\NewDataSet.cs" />
+    <Compile Include="Pettemplate\Result.cs" />
+    <Compile Include="Pettemplate\ResultItem.cs" />
+    <Compile Include="PetSKillTemplate\Result.cs" />
+    <Compile Include="PetSKillTemplate\ResultItem.cs" />
+    <Compile Include="PetSkill\Result.cs" />
+    <Compile Include="PetSkill\ResultItem.cs" />
+    <Compile Include="PetElement\Result.cs" />
+    <Compile Include="PetElement\ResultItem.cs" />
+    <Compile Include="NPC\Result.cs" />
+    <Compile Include="NPC\ResultItem.cs" />
+    <Compile Include="NPC\NewDataSet.cs" />
+    <Compile Include="MAP\Result.cs" />
+    <Compile Include="MAP\ResultItem.cs" />
+    <Compile Include="MAP\NewDataSet.cs" />
+    <Compile Include="IntemInfo\Result.cs" />
+    <Compile Include="ItemInfo\Result.cs" />
+    <Compile Include="ItemInfo\ResultItemTemplateItem.cs" />
+    <Compile Include="ItemInfo\NewDataSet.cs" />
+    <Compile Include="RipGunny\EquipType.cs" />
+    <Compile Include="Nhok\Lib\Utils\Crypt.cs" />
+    <Compile Include="Nhok\Lib\Utils\Tools.cs" />
+    <Compile Include="Nhok\YMSG\SocketClient.cs" />
+    <Compile Include="Nhok\YMSG\Utils.cs" />
+    <Compile Include="Nhok\YMSG\Web.cs" />
+    <Compile Include="Nhok\YMSG\YMSGClass.cs" />
+    <Compile Include="Nhok\YMSG\YMSGClient.cs" />
+    <Compile Include="BombConfig\Result.cs" />
+    <Compile Include="BombConfig\ResultItem.cs" />
+    <Compile Include="BombConfig\NewDataSet.cs" />
+    <Compile Include="Balllist\Result.cs" />
+    <Compile Include="Balllist\ResultItem.cs" />
+    <Compile Include="Balllist\NewDataSet.cs" />
+    <Compile Include="ddtank_helper\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmActive.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmActiveII.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmDrop_Condiction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmQuest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmQuest_Condiction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmQuest_Goods.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmShop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmShop_Goods.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmGame_Map.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmMission_Info.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmNPC_Info.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmPve_Info.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmServer_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Active_Award_Data30.cs" />
+    <Compile Include="ddtank_helper\Active_Award_Info30.cs" />
+    <Compile Include="ddtank_helper\Active_Data30.cs" />
+    <Compile Include="ddtank_helper\Active_DataII.cs" />
+    <Compile Include="ddtank_helper\Active_Info30.cs" />
+    <Compile Include="ddtank_helper\Active_Info.cs" />
+    <Compile Include="ddtank_helper\Active_Number_Data30.cs" />
+    <Compile Include="ddtank_helper\Active_Number_Info30.cs" />
+    <Compile Include="ddtank_helper\BallConfig_Data.cs" />
+    <Compile Include="ddtank_helper\BallConfig_Info.cs" />
+    <Compile Include="ddtank_helper\Ball_Data.cs" />
+    <Compile Include="ddtank_helper\Ball_Info.cs" />
+    <Compile Include="ddtank_helper\Check.cs" />
+    <Compile Include="ddtank_helper\DDTankUtils.cs" />
+    <Compile Include="ddtank_helper\Drop_Condiction_Data.cs" />
+    <Compile Include="ddtank_helper\Drop_Condiction_Info.cs" />
+    <Compile Include="ddtank_helper\Drop_Item_Data.cs" />
+    <Compile Include="ddtank_helper\Drop_Item_Info.cs" />
+    <Compile Include="ddtank_helper\Game_Map_Data.cs" />
+    <Compile Include="ddtank_helper\Game_Map_Info.cs" />
+    <Compile Include="ddtank_helper\ham.cs" />
+    <Compile Include="ddtank_helper\Mission_Info_Data.cs" />
+    <Compile Include="ddtank_helper\Mission_Info_Info.cs" />
+    <Compile Include="ddtank_helper\NPC_Info_Data.cs" />
+    <Compile Include="ddtank_helper\NPC_Info_Info.cs" />
+    <Compile Include="ddtank_helper\PathMgr.cs" />
+    <Compile Include="ddtank_helper\Pet_Skill_Element_Info_Data.cs" />
+    <Compile Include="ddtank_helper\Pet_Skill_Element_Info_Info.cs" />
+    <Compile Include="ddtank_helper\Pet_Skill_Info_Data.cs" />
+    <Compile Include="ddtank_helper\Pet_Skill_Info_Info.cs" />
+    <Compile Include="ddtank_helper\Pet_Skill_Template_Info_Data.cs" />
+    <Compile Include="ddtank_helper\Pet_Skill_Template_Info_Info.cs" />
+    <Compile Include="ddtank_helper\Pet_Template_Info_Data.cs" />
+    <Compile Include="ddtank_helper\Pet_Template_Info_Info.cs" />
+    <Compile Include="ddtank_helper\Pve_Info_Data.cs" />
+    <Compile Include="ddtank_helper\Pve_Info_Info.cs" />
+    <Compile Include="ddtank_helper\Quest_Condiction_Data.cs" />
+    <Compile Include="ddtank_helper\Quest_Condiction_Info.cs" />
+    <Compile Include="ddtank_helper\Quest_Data.cs" />
+    <Compile Include="ddtank_helper\Quest_Goods_Data.cs" />
+    <Compile Include="ddtank_helper\Quest_Goods_Info.cs" />
+    <Compile Include="ddtank_helper\Quest_Info.cs" />
+    <Compile Include="ddtank_helper\Rune_Template_Data.cs" />
+    <Compile Include="ddtank_helper\Rune_Template_Info.cs" />
+    <Compile Include="ddtank_helper\Server_List_Data.cs" />
+    <Compile Include="ddtank_helper\Server_List_Info.cs" />
+    <Compile Include="ddtank_helper\ShopGoodsShowList_Data.cs" />
+    <Compile Include="ddtank_helper\ShopGoodsShowList_Info.cs" />
+    <Compile Include="ddtank_helper\Shop_Data.cs" />
+    <Compile Include="ddtank_helper\Shop_Goods_Categorys_Data.cs" />
+    <Compile Include="ddtank_helper\Shop_Goods_Categorys_Info.cs" />
+    <Compile Include="ddtank_helper\Shop_Goods_Data.cs" />
+    <Compile Include="ddtank_helper\Shop_Goods_Data30.cs" />
+    <Compile Include="ddtank_helper\Shop_Goods_Info.cs" />
+    <Compile Include="ddtank_helper\Shop_Goods_Info30.cs" />
+    <Compile Include="ddtank_helper\Shop_Info.cs" />
+    <Compile Include="ddtank_helper\shop_item_Data.cs" />
+    <Compile Include="ddtank_helper\shop_item_Info.cs" />
+    <Compile Include="ddtank_helper\Spin_Item_Data.cs" />
+    <Compile Include="ddtank_helper\Spin_Item_Info.cs" />
+    <Compile Include="ddtank_helper\Sys_Users_Detail_Data.cs" />
+    <Compile Include="ddtank_helper\Sys_Users_Detail_Info.cs" />
+    <Compile Include="ddtank_helper\Sys_Users_Goods_Data.cs" />
+    <Compile Include="ddtank_helper\Sys_Users_Goods_Info.cs" />
+    <Compile Include="ddtank_helper\Sys_Users_Pet_Data.cs" />
+    <Compile Include="ddtank_helper\Sys_Users_Pet_Info.cs" />
+    <Compile Include="ddtank_helper\Yahoo_Data.cs" />
+    <Compile Include="ddtank_helper\Yahoo_Info.cs" />
+    <Compile Include="ddtank_helper\Program.cs" />
+    <Compile Include="ddtank_helper\FixUser_Goods.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmSys_Users_Detail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmSys_Users_Goods.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\FrmWs_user.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\User_Goods.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Ws_user_Data.cs" />
+    <Compile Include="ddtank_helper\Ws_user_Info.cs" />
+    <Compile Include="ddtank_helper\Utils.cs" />
+    <Compile Include="ddtank_helper\ctr\UserControl1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Info\about.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Info\Active.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Info\Info.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Info\trangthai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\ActiveFrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\additemPVE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\AddQuestGoods.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\download.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\DropItemPve.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\Gi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\editshop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\FrmActive_Award.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\frmListCode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\MadeCode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\Pve.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\Quest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Item\Quest_Condiction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Khac\FrmSpin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Khac\FrmWebShop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Khac\GameMap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Khac\imgmap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Khac\MissionInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Khac\NPCfm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Khac\PVEInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Khac\ServerList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Khac\setpoint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Khac\Yahoo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Language\eng.cs" />
+    <Compile Include="ddtank_helper\Language\vi.cs" />
+    <Compile Include="ddtank_helper\Lib\nhantin.cs" />
+    <Compile Include="ddtank_helper\Notice\GS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Notice\Top.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Notice\ToServer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\WebService\ICenterService.cs" />
+    <Compile Include="ddtank_helper\WebService\ICenterServiceChannel.cs" />
+    <Compile Include="ddtank_helper\WebService\CenterServiceClient.cs" />
+    <Compile Include="ddtank_helper\User\FixPET.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\User\FrmSendMail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\User\Frm_Ws_User.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\User\FormUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\User\UserPet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ddtank_helper\Properties\Resources.cs" />
+    <Compile Include="ddtank_helper\Properties\Settings.cs" />
+    <Compile Include="ddtankconnect\ConnectDataBase.cs" />
+    <Compile Include="RuneTemplate\Result.cs" />
+    <Compile Include="RuneTemplate\ResultRuneTemplateRune.cs" />
+    <Compile Include="RuneTemplate\NewDataSet.cs" />
+    <Compile Include="ShopShow\Result.cs" />
+    <Compile Include="ShopShow\ResultStoreItem.cs" />
+    <Compile Include="ShopShow\NewDataSet.cs" />
+    <Compile Include="ShopItem\Result.cs" />
+    <Compile Include="ShopItem\ResultItem.cs" />
+    <Compile Include="bt\Tile.cs" />
+    <Compile Include="GunnyAdmin\Goods\FrmSendGoods.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ddtank helper\exe.licenses" />
+    <EmbeddedResource Include="ddtank_helper\ctr\UserControl1.resx" />
+    <EmbeddedResource Include="ddtank_helper\FixUser_Goods.resx" />
+    <EmbeddedResource Include="ddtank_helper\Form1.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmActive.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmActiveII.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmDrop_Condiction.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmGame_Map.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmMission_Info.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmNPC_Info.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmPve_Info.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmQuest.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmQuest_Condiction.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmQuest_Goods.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmServer_List.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmShop.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmShop_Goods.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmSys_Users_Detail.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmSys_Users_Goods.resx" />
+    <EmbeddedResource Include="ddtank_helper\FrmWs_user.resx" />
+    <EmbeddedResource Include="ddtank_helper\Info\about.resx" />
+    <EmbeddedResource Include="ddtank_helper\Info\Active.resx" />
+    <EmbeddedResource Include="ddtank_helper\Info\Info.resx" />
+    <EmbeddedResource Include="ddtank_helper\Info\trangthai.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\ActiveFrm.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\additemPVE.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\AddQuestGoods.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\download.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\DropItemPve.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\editshop.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\FrmActive_Award.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\frmListCode.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\Gi.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\MadeCode.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\Pve.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\Quest.resx" />
+    <EmbeddedResource Include="ddtank_helper\Item\Quest_Condiction.resx" />
+    <EmbeddedResource Include="ddtank_helper\Khac\FrmSpin.resx" />
+    <EmbeddedResource Include="ddtank_helper\Khac\FrmWebShop.resx" />
+    <EmbeddedResource Include="ddtank_helper\Khac\GameMap.resx" />
+    <EmbeddedResource Include="ddtank_helper\Khac\imgmap.resx" />
+    <EmbeddedResource Include="ddtank_helper\Khac\MissionInfo.resx" />
+    <EmbeddedResource Include="ddtank_helper\Khac\NPCfm.resx" />
+    <EmbeddedResource Include="ddtank_helper\Khac\PVEInfo.resx" />
+    <EmbeddedResource Include="ddtank_helper\Khac\ServerList.resx" />
+    <EmbeddedResource Include="ddtank_helper\Khac\setpoint.resx" />
+    <EmbeddedResource Include="ddtank_helper\Khac\Yahoo.resx" />
+    <EmbeddedResource Include="ddtank_helper\Language\eng.resx" />
+    <EmbeddedResource Include="ddtank_helper\Language\vi.resx" />
+    <EmbeddedResource Include="ddtank_helper\Notice\GS.resx" />
+    <EmbeddedResource Include="ddtank_helper\Notice\Top.resx" />
+    <EmbeddedResource Include="ddtank_helper\Notice\ToServer.resx" />
+    <EmbeddedResource Include="ddtank_helper\Properties\Resources.resx" />
+    <EmbeddedResource Include="ddtank_helper\User\FixPET.resx" />
+    <EmbeddedResource Include="ddtank_helper\User\FormUser.resx" />
+    <EmbeddedResource Include="ddtank_helper\User\Frm_Ws_User.resx" />
+    <EmbeddedResource Include="ddtank_helper\User\FrmSendMail.resx" />
+    <EmbeddedResource Include="ddtank_helper\User\UserPet.resx" />
+    <EmbeddedResource Include="ddtank_helper\User_Goods.resx" />
+    <EmbeddedResource Include="GunnyAdmin\Goods\FrmSendGoods.resx" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Properties\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

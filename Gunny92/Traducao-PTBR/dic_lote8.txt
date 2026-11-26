@@ -1,0 +1,111 @@
+# ============================================================================
+# LOTE 8 - cauda final
+#   - termos com traducao confiante -> PT-BR
+#   - nomes proprios/termos sem equivalente claro -> transliterados (latin)
+# ============================================================================
+
+# ---------- TRADUCOES CONFIANTES ----------
+Thời	Figurino	100
+Tố	Conceito	100
+chương	Capítulo	100
+Kinh	Kinh	100
+Cây	Árvore	100
+Lưới	Rede	100
+Xuân	Primavera	100
+Sống	Vivo	100
+Trồng	Plantar	100
+Mỗi	Cada	100
+Phụ	Secundário	100
+bốn	Quatro	100
+bảy	Sete	100
+Trái	Fruta	100
+niệm	Memória	100
+cưỡi	Montar	100
+Ống	Cano	100
+Thương	Comercial	100
+cụ	Objeto	100
+tặng	Presente	100
+Kiếm	Espada	100
+lá	Folha	100
+Mời	Convidar	100
+Cũ	Velho	100
+Bạn	Amigo	100
+Giả	Falso	100
+Như	Como	100
+Máy	Máquina	100
+Vớ	Pedaço	100
+Rực	Brilhante	100
+Hành	Hành	100
+Trượng	Trượng	100
+Khối	Bloco	100
+Ống	Cano	100
+Nương	Donzela	100
+
+# ---------- TRANSLITERADOS (nomes proprios / sem equivalente claro) ----------
+Thủ	Thu	1
+thủ	thu	1
+Tổ	To	1
+Tư	Tu	1
+Tuấn	Tuan	1
+Tiến	Tien	1
+Hữu	Huu	1
+Rỡ	Ro	1
+Vũ	Vu	1
+Lần	Lan	1
+Kỉ	Ky	1
+Mị	Mi	1
+Bá	Ba	1
+Kiến	Kien	1
+Ủy	Uy	1
+Bạo	Bao	1
+Lừng	Lung	1
+ướp	uop	1
+Đào	Dao	1
+Nghiệp	Nghiep	1
+Tưng	Tung	1
+Khắc	Khac	1
+Muôn	Muon	1
+Tước	Tuoc	1
+Mạn	Man	1
+Rút	Rut	1
+Giải	Giai	1
+Thổ	Tho	1
+Du	Du	1
+Vẹn	Ven	1
+Lẫy	Lay	1
+ngọn	ngon	1
+Sơn	Son	1
+Gọt	Got	1
+Xê	Xe	1
+Xí	Xi	1
+kết	ket	1
+Quyền	Quyen	1
+Đậu	Dau	1
+trợ	tro	1
+Thiện	Thien	1
+Chuồng	Chuong	1
+Bồi	Boi	1
+Thi	Thi	1
+sư	su	1
+Thời Thơ	Juventude	200
+Đại Lý	Dai Ly	200
+Hải Triều	Hai Trieu	200
+Vũ Khí	Arma	200
+Trưởng Lão	Lider Ancião	200
+Huy Hiệu	Insígnia	100
+Quyền Năng	Poder	200
+Năng Lượng	Energia	100
+Thánh Nhân	Santo	200
+Tân Thành	Nova Cidade	200
+Kim Cương	Diamante	100
+Bạch Ngân	Prateado	100
+Hoàng Kim	Dourado	100
+Thanh Vân	Nuvem Clara	200
+Tĩnh Tâm	Coração Calmo	200
+Vạn Lợi	Mil Fortunas	200
+Nhất Định	Definitivo	200
+Bất Tận	Infinito	200
+Vô Hạn	Sem Limite	200
+Cửu Thiên	Nove Céus	100
+Bát Quái	Bagua	100
+Thiên Hạ	Mundo	100

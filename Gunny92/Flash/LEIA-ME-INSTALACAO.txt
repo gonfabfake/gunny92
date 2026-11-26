@@ -1,0 +1,33 @@
+STREETANK — PACOTE DE ABERTURA V3
+================================
+
+ARQUIVOS PARA INSTALAR (6):
+DDT_Loading.swf
+DDT_Loading1.swf
+Loading.swf
+shape.swf
+shapelite.swf
+audio.swf
+
+O QUE FOI ALTERADO:
+DDT_Loading.swf e DDT_Loading1.swf: telas de fundo, painel e imagens de logo com arte fantasy/chibi do StreeTank.
+Loading.swf: imagem de painel com texto em português, sem porcentagem falsa.
+shape.swf, shapelite.swf e audio.swf: cópias idênticas dos originais, porque possuem recursos e sons usados por outros SWFs. Alterá-los sem mapear seus vínculos poderia quebrar o jogo.
+
+PRESERVAÇÃO:
+Estrutura da timeline, IDs de imagem, tags não gráficas e todos os blocos ActionScript (DoABC) foram preservados byte a byte.
+
+LIMITAÇÃO IDENTIFICADA NA CAPTURA DE TELA:
+O círculo azul de progresso e a frase vietnamita são sobrepostos pelo próprio cliente e NÃO fazem parte dos fundos de imagem. A troca das artes não corrige essas duas partes por si só. Para substituí-las, é necessário localizar e modificar o MovieClip/TextField/ActionScript responsável por esses elementos e testar no Ruffle. NÃO foi alterada a lógica do progresso para evitar quebra do carregamento. A barra transparente incluída no pacote é um recurso visual pronto para integração, NÃO substitui automaticamente a barra dinâmica.
+
+INSTALAÇÃO SEGURA:
+1. Faça backup dos arquivos existentes.
+2. Localize os seis SWFs originais nas pastas do site/jogo usando os nomes exatos (não presuma a pasta).
+3. Substitua apenas os correspondentes no diretório de teste.
+4. Limpe o cache do navegador e atualize a página (Ctrl+Shift+R).
+5. Verifique progresso real, login, conexão e chegada ao hall.
+6. Se houver regressão, restaure os originais.
+
+O ZIP inclui PNGs de arte e a barra separada. Esses PNGs são opcionais e não exigidos para executar os SWFs.
+
+VALIDAÇÃO: SWF descompactado e remontado com tags íntegros, preservação verificada de todos os scripts. Não foi possível validar o cliente completo em um servidor Ruffle conectado.

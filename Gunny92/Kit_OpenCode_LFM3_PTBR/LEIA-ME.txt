@@ -1,0 +1,16 @@
+KIT OPENCode + LFM3 LOCAL - WINDOWS
+
+1. Se o servidor instalado pelo kit anterior estiver ligado na porta 8080, nao inicie outro.
+2. Caso esteja desligado, execute INICIAR_SERVIDOR.cmd (modelo no caminho de Desktop do kit anterior).
+3. Execute TESTAR_API.cmd e confirme que mostra uma resposta.
+4. Execute CONFIGURAR_OPENCODE.cmd.
+5. No OpenCode, digite /models e selecione LFM3 Local via llama.cpp.
+
+Se o modelo apresentar resposta em branco, procure resolver esse problema da API primeiro. O OpenCode nao pode corrigir um modelo que nao gera texto.
+A instalacao preserva os demais provedores. Cria backup antes de editar arquivos existentes.
+Se ja houver AGENTS.md, acrescenta regras para portugues BR sem excluir as demais.
+
+O servidor esta limitado ao endereco 127.0.0.1 para impedir acesso externo sem autorizacao.
+A GTX 750 Ti antiga pode nao ser compativel com os builds mais recentes; usa CPU por padrao.
+
+Documentacao: https://opencode.ai/docs/providers/

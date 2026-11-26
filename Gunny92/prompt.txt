@@ -1,0 +1,1362 @@
+# PROMPT — SISTEMA DE BOTS AUTÔNOMOS PARA INSTÂNCIAS PVE DO DDTANK
+
+Quero que você analise e implemente, de forma funcional e integrada à source existente, um sistema de bots aliados para ajudar jogadores a completar instâncias PVE no meu servidor DDTank.
+
+O sistema deverá permitir que o jogador chame bots por meio de comandos de texto dentro do próprio jogo. Os bots devem ocupar automaticamente as vagas disponíveis na sala, entrar na batalha, atacar os monstros e utilizar habilidades de suporte com autonomia.
+
+A implementação deve ser realizada diretamente na arquitetura atual do projeto, respeitando os sistemas já existentes de sala, batalha, mapas, instâncias, personagens, habilidades, buffs, equipamentos, turnos e comunicação entre cliente e servidor.
+
+## 1. OBJETIVO PRINCIPAL
+
+Criar bots aliados controlados pelo servidor que consigam:
+
+* Entrar em salas de instância PVE.
+* Ocupar somente as vagas disponíveis.
+* Jogar automaticamente durante todos os turnos.
+* Identificar e atacar os monstros.
+* Calcular corretamente ângulo, força, vento, gravidade e trajetória.
+* Evitar tiros aleatórios ou propositalmente errados.
+* Usar habilidades ofensivas e defensivas.
+* Curar aliados quando necessário.
+* Proteger aliados com gelo, domo ou habilidades equivalentes.
+* Reagir à morte do jogador ou de outro aliado.
+* Utilizar habilidades de força, suporte ou ressurreição quando disponíveis.
+* Seguir os atributos do jogador que chamou os bots.
+* Encerrar ou sair da sala corretamente ao final da instância.
+
+Os bots deverão funcionar exclusivamente em modos PVE e instâncias. Não deverão ser disponibilizados em PVP, arena competitiva, guerra de guilda, torneio ou qualquer modo contra jogadores reais.
+
+---
+
+# 2. PRIMEIRA ETAPA: ANÁLISE DA SOURCE
+
+Antes de alterar qualquer arquivo, faça uma análise completa da source e identifique:
+
+1. Onde são processadas as mensagens do chat.
+2. Onde ficam os comandos administrativos ou comandos de jogador.
+3. Como as salas de instância são criadas.
+4. Qual classe representa uma sala ou batalha.
+5. Qual classe representa o jogador dentro da batalha.
+6. Como personagens são adicionados à sala.
+7. Como começa uma instância.
+8. Como os turnos são distribuídos.
+9. Onde são calculados:
+
+   * ângulo;
+   * força;
+   * vento;
+   * gravidade;
+   * colisão;
+   * trajetória do projétil;
+   * dano;
+   * efeitos de habilidades.
+10. Como os monstros são identificados.
+11. Como o servidor diferencia jogador, monstro e NPC.
+12. Como as habilidades são carregadas e utilizadas.
+13. Como buffs e debuffs são aplicados.
+14. Como são tratadas morte, ressurreição e final da batalha.
+15. Como são calculados os atributos e o poder de combate do jogador.
+16. Como o servidor envia as ações para o cliente Flash.
+
+Não faça mudanças antes de compreender o fluxo completo.
+
+Crie inicialmente um relatório técnico contendo:
+
+* Arquivos envolvidos.
+* Classes envolvidas.
+* Métodos envolvidos.
+* Pacotes enviados entre servidor e cliente.
+* Pontos seguros para integração.
+* Riscos de incompatibilidade.
+* Plano de implementação em etapas.
+
+---
+
+# 3. COMANDOS DE TEXTO DENTRO DO JOGO
+
+Implemente inicialmente os seguintes comandos:
+
+```text
+/bots
+```
+
+Preenche automaticamente todas as vagas disponíveis da sala com bots.
+
+Exemplo:
+
+* Sala suporta 4 jogadores.
+* Existe 1 jogador real.
+* O comando `/bots` adiciona 3 bots.
+
+Também implemente:
+
+```text
+/bots 1
+/bots 2
+/bots 3
+```
+
+Esses comandos adicionam a quantidade informada, respeitando o limite de vagas.
+
+Comando para remover:
+
+```text
+/bots remover
+```
+
+Remove todos os bots da sala que foram chamados pelo jogador.
+
+Comando de status:
+
+```text
+/bots status
+```
+
+Mostra:
+
+* quantidade de bots ativos;
+* vagas disponíveis;
+* nome dos bots;
+* nível dos bots;
+* poder de combate;
+* modo de IA atual.
+
+Comando de ajuda:
+
+```text
+/bots ajuda
+```
+
+Mostra os comandos disponíveis.
+
+## Respostas esperadas no chat
+
+Exemplos:
+
+```text
+[BOTS] 3 bots foram adicionados à sala.
+```
+
+```text
+[BOTS] A sala não possui vagas disponíveis.
+```
+
+```text
+[BOTS] Este comando só pode ser utilizado em instâncias PVE.
+```
+
+```text
+[BOTS] Apenas o líder da sala pode adicionar ou remover bots.
+```
+
+```text
+[BOTS] Não foi possível adicionar 3 bots. Apenas 2 vagas estão disponíveis.
+```
+
+```text
+[BOTS] Todos os bots foram removidos da sala.
+```
+
+## Regras dos comandos
+
+* Somente o líder da sala pode adicionar ou remover bots.
+* O comando deve funcionar apenas antes do início da partida.
+* Opcionalmente, permita adicionar bots durante a preparação da sala.
+* Não permitir bots em PVP.
+* Não permitir ultrapassar o limite máximo da sala.
+* Não permitir duplicação de bots por spam de comandos.
+* Colocar um pequeno intervalo entre comandos.
+* Registrar todos os comandos em log.
+
+---
+
+# 4. CRIAÇÃO DOS BOTS
+
+Crie uma entidade específica para bots aliados.
+
+Sugestão de estrutura, adaptando aos padrões da source:
+
+```text
+InstanceBot
+BotPlayer
+PvEBotPlayer
+BotController
+BotBrain
+BotCombatController
+```
+
+O bot não deve ser tratado como um jogador real conectado por socket.
+
+Ele deve ser uma entidade controlada internamente pelo servidor.
+
+Cada bot deverá possuir:
+
+* ID interno único.
+* Nome.
+* Aparência.
+* Sexo ou modelo visual.
+* Nível.
+* Atributos.
+* Equipamentos visuais.
+* Poder de combate.
+* Vida máxima.
+* Vida atual.
+* Ataque.
+* Defesa.
+* Agilidade.
+* Sorte.
+* Dano.
+* Armadura.
+* Resistências.
+* Habilidades disponíveis.
+* Estado atual da IA.
+* Referência ao jogador que o chamou.
+* Referência à sala.
+* Referência à batalha.
+* Registro dos aliados.
+* Registro dos inimigos.
+* Controle de turno.
+* Controle de habilidades em recarga.
+
+Utilize IDs reservados ou IDs virtuais para impedir conflito com personagens reais do banco de dados.
+
+Os bots não deverão:
+
+* ser gravados como contas reais;
+* receber recompensas;
+* consumir itens reais;
+* aparecer no ranking;
+* ser salvos como personagens;
+* gerar dados inválidos no banco;
+* receber correio;
+* entrar em guildas;
+* permanecer online depois da batalha.
+
+---
+
+# 5. ATRIBUTOS DOS BOTS
+
+Os atributos dos bots deverão seguir os atributos do jogador que chamou os bots.
+
+O sistema deve copiar ou calcular os atributos efetivos do jogador no momento da criação dos bots.
+
+Considere:
+
+* nível;
+* ataque;
+* defesa;
+* agilidade;
+* sorte;
+* dano;
+* armadura;
+* vida máxima;
+* resistência;
+* poder de combate;
+* bônus de equipamentos;
+* bônus de fortalecimento;
+* bônus de pérolas;
+* bônus de cartas;
+* bônus de VIP;
+* bônus de mascote;
+* bônus temporários relevantes para combate.
+
+Não copie dados privados, inventário ou itens permanentes. Copie somente os valores finais necessários para a batalha.
+
+## Regra padrão
+
+Cada bot deverá possuir aproximadamente 100% dos atributos efetivos do jogador que o chamou.
+
+Exemplo:
+
+```text
+BotAtaque = AtaqueEfetivoDoJogador
+BotDefesa = DefesaEfetivaDoJogador
+BotAgilidade = AgilidadeEfetivaDoJogador
+BotSorte = SorteEfetivaDoJogador
+BotVidaMaxima = VidaMaximaEfetivaDoJogador
+BotDano = DanoEfetivoDoJogador
+BotArmadura = ArmaduraEfetivaDoJogador
+```
+
+Adicione configuração externa para permitir alteração futura:
+
+```json
+{
+  "BotsEnabled": true,
+  "BotAttributeMultiplier": 1.0,
+  "BotHealthMultiplier": 1.0,
+  "BotDamageMultiplier": 1.0,
+  "BotDefenseMultiplier": 1.0,
+  "MaximumBotsPerRoom": 3
+}
+```
+
+O multiplicador deve ser aplicado somente aos bots.
+
+Não altere os atributos do jogador real.
+
+---
+
+# 6. NOMES E IDENTIFICAÇÃO VISUAL
+
+Os bots deverão possuir nomes facilmente identificáveis.
+
+Exemplos:
+
+```text
+[BOT] Guardião
+[BOT] Curandeiro
+[BOT] Atirador
+[BOT] Protetor
+```
+
+Caso existam três bots, distribua funções:
+
+1. Bot Atacante.
+2. Bot Suporte.
+3. Bot Defensor.
+
+Visualmente, eles podem utilizar uma cópia da aparência do jogador ou aparências predefinidas.
+
+Adicione uma identificação visual ou prefixo para que o jogador saiba que aquele personagem é um bot.
+
+---
+
+# 7. SISTEMA DE PAPÉIS
+
+Cada bot deverá receber um papel prioritário.
+
+## 7.1 Bot Atacante
+
+Prioridades:
+
+1. Atacar o monstro mais perigoso.
+2. Atacar chefes.
+3. Finalizar inimigos com pouca vida.
+4. Usar habilidades de dano.
+5. Evitar desperdiçar habilidade em inimigos quase mortos.
+6. Manter distância segura quando necessário.
+
+## 7.2 Bot Suporte
+
+Prioridades:
+
+1. Curar aliados.
+2. Aplicar força ou aumento de dano.
+3. Remover efeitos negativos.
+4. Usar gelo ou controle.
+5. Proteger o jogador real.
+6. Atacar quando nenhum suporte for necessário.
+
+## 7.3 Bot Defensor
+
+Prioridades:
+
+1. Proteger o jogador real.
+2. Utilizar domo, escudo ou habilidade defensiva.
+3. Usar gelo contra inimigos perigosos.
+4. Reduzir o dano recebido pelo grupo.
+5. Atacar quando o grupo estiver seguro.
+
+Os nomes e papéis não podem alterar a lógica básica da sala.
+
+---
+
+# 8. INTELIGÊNCIA ARTIFICIAL DOS BOTS
+
+Implemente uma máquina de estados ou árvore de decisão.
+
+Sugestão de estados:
+
+```text
+Waiting
+AnalyzingBattle
+SelectingAction
+SelectingTarget
+CalculatingShot
+UsingSupportSkill
+UsingAttackSkill
+ExecutingShot
+WaitingAnimation
+Dead
+Finished
+```
+
+A cada turno, o bot deverá analisar:
+
+* vida atual do bot;
+* vida dos aliados;
+* vida do jogador que chamou os bots;
+* quantidade de aliados vivos;
+* quantidade de inimigos;
+* tipo de inimigo;
+* distância dos inimigos;
+* posição no mapa;
+* obstáculos;
+* vento;
+* gravidade;
+* ângulo permitido;
+* força necessária;
+* habilidades disponíveis;
+* efeitos ativos;
+* recargas;
+* possibilidade de cura;
+* possibilidade de proteção;
+* risco de morte;
+* estágio da instância;
+* presença de chefe;
+* mecânicas especiais da fase.
+
+O bot deve decidir a ação por prioridade, e não de maneira aleatória.
+
+---
+
+# 9. PRIORIDADE GERAL DAS AÇÕES
+
+Utilize uma lógica semelhante a esta:
+
+```text
+1. Verificar se o bot está vivo.
+2. Verificar se a batalha terminou.
+3. Verificar se existe uma mecânica obrigatória da instância.
+4. Verificar se o jogador real está morto.
+5. Verificar se algum aliado precisa de ressurreição.
+6. Verificar se o jogador real está em risco crítico.
+7. Verificar se algum aliado precisa de cura.
+8. Verificar se o grupo precisa de proteção.
+9. Verificar se algum inimigo precisa ser congelado.
+10. Verificar se deve aplicar força ou buff.
+11. Selecionar o melhor alvo.
+12. Calcular o melhor tiro.
+13. Executar ataque.
+```
+
+---
+
+# 10. SISTEMA DE CURA
+
+Os bots devem identificar quando utilizar cura.
+
+Regras iniciais:
+
+* Vida abaixo de 70%: considerar cura.
+* Vida abaixo de 50%: prioridade alta.
+* Vida abaixo de 30%: prioridade crítica.
+* Jogador real tem prioridade sobre bots.
+* Não utilizar cura se a habilidade não estiver disponível.
+* Não desperdiçar cura quando o aliado estiver próximo da vida máxima.
+* Não curar personagem morto, exceto se a habilidade for de ressurreição.
+* Escolher o aliado que mais precisa.
+* Considerar o dano provável do próximo turno inimigo.
+
+Exemplo de prioridade:
+
+```text
+Jogador real com menos de 30% de vida:
+usar cura imediatamente.
+
+Bot aliado com menos de 20% de vida:
+curar se o jogador real estiver seguro.
+
+Todos acima de 70%:
+não usar cura.
+```
+
+Localize na source os IDs reais das habilidades, itens ou efeitos de cura. Não invente IDs fixos sem confirmar no projeto.
+
+---
+
+# 11. USO DE GELO
+
+O bot deverá utilizar gelo quando:
+
+* existir um inimigo muito perigoso;
+* um chefe estiver preparando ataque forte;
+* o grupo estiver com pouca vida;
+* for necessário ganhar um turno;
+* o jogador real estiver sob risco de morrer;
+* houver muitos inimigos ativos;
+* o gelo fizer parte da mecânica da instância;
+* congelar o alvo aumentar a chance de sobrevivência.
+
+O bot não deverá usar gelo quando:
+
+* o alvo já estiver congelado;
+* o alvo for imune;
+* o efeito não funcionar naquele chefe;
+* o inimigo estiver com vida muito baixa;
+* outro bot já estiver programado para congelar o mesmo alvo;
+* a habilidade estiver em recarga.
+
+---
+
+# 12. USO DE DOMO, ESCUDO OU PROTEÇÃO
+
+Identifique na source qual habilidade corresponde ao “dom”, “domo”, escudo ou proteção mencionada pelo sistema.
+
+Não presuma o ID. Procure pelo nome, efeito, categoria ou código da habilidade.
+
+O bot deverá usar proteção quando:
+
+* o jogador real estiver abaixo de 50% de vida;
+* existir ataque forte previsto;
+* houver chefe na fase;
+* o grupo estiver exposto;
+* o jogador estiver impossibilitado de agir;
+* a proteção conseguir evitar uma morte;
+* a instância exigir resistência durante determinado turno.
+
+Não acumular o mesmo efeito quando ele já estiver ativo, exceto se a source permitir renovação útil.
+
+---
+
+# 13. FORÇA E BUFFS
+
+Quando o jogador real ou um aliado importante morrer, os bots vivos deverão analisar o uso de habilidades de força, aumento de dano, defesa ou suporte.
+
+Comportamento esperado:
+
+* Se existir habilidade de ressurreição, priorizar ressurreição do jogador real.
+* Se não existir ressurreição, aplicar força nos aliados vivos.
+* Aumentar agressividade contra o inimigo responsável pela morte.
+* Utilizar proteção caso o grupo esteja próximo da derrota.
+* Não desperdiçar força quando o efeito já estiver ativo.
+* Não usar força em bot que morrerá imediatamente se houver opção melhor.
+* Priorizar o jogador real quando ele estiver vivo.
+
+Localize os IDs e regras reais das habilidades de força e suporte na source.
+
+---
+
+# 14. MORTE DO JOGADOR
+
+Quando o jogador que chamou os bots morrer:
+
+1. Os bots não devem travar.
+2. Os bots devem continuar jogando.
+3. Devem verificar possibilidade de ressurreição.
+4. Devem proteger os aliados vivos.
+5. Devem aumentar a prioridade de sobrevivência.
+6. Devem continuar atacando os monstros.
+7. Devem tentar concluir a instância.
+8. Não devem encerrar a batalha apenas porque o jogador morreu, desde que as regras originais da instância permitam continuar.
+
+Caso a instância seja encerrada automaticamente quando todos os jogadores reais morrem, respeite a regra existente e documente a limitação.
+
+---
+
+# 15. CÁLCULO DE TIRO SEM ERRO
+
+Os bots não deverão utilizar uma lógica visual, OCR ou simulação de teclado.
+
+O cálculo deve ocorrer diretamente no servidor, usando os dados internos da batalha.
+
+O servidor já conhece:
+
+* posição do bot;
+* posição do alvo;
+* geometria do mapa;
+* ângulos disponíveis;
+* força permitida;
+* vento;
+* gravidade;
+* parâmetros do projétil;
+* obstáculos;
+* colisões;
+* posição prevista do impacto.
+
+Utilize essas informações para calcular uma trajetória válida.
+
+## Requisito principal
+
+O bot deverá procurar uma combinação de:
+
+```text
+ângulo + força + direção
+```
+
+que resulte em impacto válido no alvo.
+
+## Método recomendado
+
+1. Definir o alvo.
+2. Obter a posição central ou ponto vulnerável do alvo.
+3. Gerar combinações possíveis de ângulo e força.
+4. Simular a trajetória usando a mesma fórmula do servidor.
+5. Testar colisões com mapa e objetos.
+6. Descartar trajetórias bloqueadas.
+7. Escolher a trajetória com maior probabilidade de dano.
+8. Executar o tiro utilizando os mesmos métodos de combate dos jogadores.
+
+Exemplo conceitual:
+
+```csharp
+ShotSolution? FindBestShot(BotPlayer bot, Living target, BattleContext context)
+{
+    ShotSolution? bestSolution = null;
+    double bestScore = double.MinValue;
+
+    foreach (int direction in GetAllowedDirections())
+    {
+        foreach (int angle in GetAllowedAngles(bot, direction))
+        {
+            foreach (int force in GetAllowedForces())
+            {
+                TrajectoryResult result = SimulateShot(
+                    bot,
+                    target,
+                    direction,
+                    angle,
+                    force,
+                    context.Wind,
+                    context.Gravity
+                );
+
+                if (!result.IsValid)
+                    continue;
+
+                double score = EvaluateTrajectory(result, target);
+
+                if (score > bestScore)
+                {
+                    bestScore = score;
+                    bestSolution = new ShotSolution(direction, angle, force);
+                }
+            }
+        }
+    }
+
+    return bestSolution;
+}
+```
+
+Adapte o código às classes reais da source.
+
+## Precisão
+
+O bot deverá utilizar uma solução determinística validada pelo servidor.
+
+Não adicionar erro artificial.
+
+Se o alvo não puder ser atingido diretamente por causa do mapa:
+
+* testar tiro alto;
+* testar tiro por cima de obstáculos;
+* testar ricochete, caso o jogo suporte;
+* testar explosão próxima;
+* selecionar outro alvo atingível;
+* utilizar habilidade de suporte em vez de desperdiçar o turno.
+
+O bot não deve lançar um tiro sabidamente inválido.
+
+Mesmo assim, trate situações em que a própria mecânica do jogo possa alterar o resultado, como:
+
+* movimento inesperado;
+* destruição de terreno;
+* teletransporte;
+* mudança de vento;
+* animações;
+* imunidade;
+* invulnerabilidade;
+* alterações de posição durante o turno.
+
+Registre essas situações em log.
+
+---
+
+# 16. SELEÇÃO DE ALVOS
+
+Crie um sistema de pontuação de alvos.
+
+Exemplo:
+
+```text
+Chefe: +100 pontos
+Inimigo capaz de matar um aliado: +80
+Inimigo com pouca vida: +60
+Inimigo próximo: +30
+Inimigo vulnerável: +40
+Inimigo congelado: -20
+Inimigo invulnerável: -1000
+Inimigo fora de alcance: -500
+```
+
+O bot deve escolher o alvo com maior pontuação válida.
+
+Prioridades:
+
+1. Mecânica obrigatória da instância.
+2. Chefe vulnerável.
+3. Inimigo que representa risco imediato.
+4. Inimigo que pode ser eliminado no turno.
+5. Inimigo de suporte.
+6. Inimigo comum mais próximo ou atingível.
+
+---
+
+# 17. EVITAR DANO NOS ALIADOS
+
+Se a batalha possui dano aliado, o bot deverá evitar disparos que atinjam o jogador ou outros bots.
+
+A simulação da trajetória deve analisar:
+
+* raio da explosão;
+* posição dos aliados;
+* dano estimado em aliados;
+* destruição do terreno;
+* risco de derrubar um aliado;
+* risco de lançar aliado para fora do mapa.
+
+O bot somente poderá aceitar dano aliado quando:
+
+* não houver outra opção;
+* o dano causado ao inimigo for necessário para concluir a fase;
+* o dano no aliado não causar morte;
+* existir uma regra especial da instância.
+
+Essa exceção deve ser configurável.
+
+---
+
+# 18. POSICIONAMENTO
+
+Caso a source permita movimentação antes do tiro, o bot deverá:
+
+* afastar-se de bordas perigosas;
+* evitar ficar agrupado com todos os aliados;
+* aproximar-se para usar cura;
+* afastar-se de áreas de dano;
+* buscar uma posição com trajetória livre;
+* não bloquear o jogador;
+* evitar terrenos prestes a cair;
+* posicionar-se de acordo com seu papel.
+
+O bot defensor deve ficar em posição capaz de proteger o grupo.
+
+O bot de suporte deve manter alcance das habilidades.
+
+O bot atacante deve buscar linha de tiro segura.
+
+---
+
+# 19. MECÂNICAS ESPECIAIS DAS INSTÂNCIAS
+
+Crie uma interface ou arquitetura extensível para comportamentos específicos de cada instância.
+
+Exemplo:
+
+```text
+IInstanceBotStrategy
+```
+
+Métodos sugeridos:
+
+```csharp
+bool CanHandle(GameRoom room);
+BotDecision GetSpecialDecision(BotContext context);
+Living SelectPriorityTarget(BotContext context);
+bool ShouldUseSpecialSkill(BotContext context);
+```
+
+Crie estratégias por ID de instância ou mapa.
+
+Exemplo:
+
+```text
+DefaultInstanceBotStrategy
+BossInstanceBotStrategy
+SpecialMechanicBotStrategy
+```
+
+Isso permitirá adicionar comportamentos específicos sem alterar toda a IA.
+
+Quando uma instância não possuir estratégia especial, utilize a estratégia padrão.
+
+---
+
+# 20. SINCRONIZAÇÃO COM O CLIENTE
+
+Os clientes devem enxergar normalmente:
+
+* entrada dos bots na sala;
+* nome;
+* aparência;
+* nível;
+* atributos visíveis;
+* posição;
+* animações;
+* mudança de turno;
+* uso de habilidades;
+* tiro;
+* dano;
+* cura;
+* buffs;
+* morte;
+* saída da sala.
+
+Reutilize os pacotes já existentes para jogadores, sempre que possível.
+
+Não crie pacotes novos desnecessariamente.
+
+Caso seja necessário criar novos pacotes, documente:
+
+* opcode;
+* direção;
+* estrutura;
+* campos;
+* versão do cliente compatível;
+* alteração necessária no Flash.
+
+Priorize uma solução que funcione sem modificar o cliente Flash.
+
+---
+
+# 21. CONTROLE DE TURNO
+
+O bot deve agir automaticamente quando receber o turno.
+
+Fluxo:
+
+```text
+Início do turno
+→ analisar batalha
+→ selecionar ação
+→ selecionar habilidade
+→ selecionar alvo
+→ calcular trajetória
+→ validar ação
+→ executar
+→ finalizar turno
+```
+
+Evite que o bot:
+
+* jogue fora do turno;
+* execute duas ações;
+* trave a partida;
+* deixe o cronômetro acabar;
+* envie pacotes duplicados;
+* cause corrida entre threads;
+* continue executando depois de morrer;
+* execute ação depois de a batalha terminar.
+
+Adicione um atraso configurável apenas para tornar a animação natural:
+
+```json
+{
+  "BotMinimumActionDelayMilliseconds": 700,
+  "BotMaximumActionDelayMilliseconds": 1500
+}
+```
+
+O atraso não deve ser usado para cálculo. É apenas uma pausa visual antes da ação.
+
+---
+
+# 22. CONCORRÊNCIA E SEGURANÇA
+
+A lógica do bot deve executar na mesma fila, thread ou contexto seguro utilizado pelas ações de batalha.
+
+Evite:
+
+* race conditions;
+* deadlocks;
+* acesso simultâneo à coleção de jogadores;
+* modificação da sala durante iteração;
+* bots duplicados;
+* turnos duplicados;
+* uso de objetos já destruídos;
+* referências nulas depois da batalha;
+* timers que continuam ativos depois da sala fechar.
+
+Todos os timers, tarefas ou eventos dos bots deverão ser cancelados no final da batalha.
+
+---
+
+# 23. CONFIGURAÇÕES
+
+Crie um arquivo de configuração ou seção na configuração atual:
+
+```json
+{
+  "InstanceBots": {
+    "Enabled": true,
+    "AllowOnlyRoomLeader": true,
+    "AllowDuringBattle": false,
+    "AllowedGameModes": [
+      "PVE",
+      "Instance"
+    ],
+    "MaximumBotsPerRoom": 3,
+    "BotAttributeMultiplier": 1.0,
+    "BotHealthMultiplier": 1.0,
+    "BotDamageMultiplier": 1.0,
+    "BotDefenseMultiplier": 1.0,
+    "FriendlyFireProtection": true,
+    "AutoHealThreshold": 0.70,
+    "CriticalHealThreshold": 0.30,
+    "ProtectPlayerThreshold": 0.50,
+    "EnableIceSkill": true,
+    "EnableShieldSkill": true,
+    "EnableHealSkill": true,
+    "EnableStrengthSkill": true,
+    "EnableResurrectionSkill": true,
+    "ContinueAfterOwnerDeath": true,
+    "MinimumActionDelayMilliseconds": 700,
+    "MaximumActionDelayMilliseconds": 1500,
+    "EnableDetailedLogs": true
+  }
+}
+```
+
+Adapte ao padrão de configuração utilizado pela source.
+
+---
+
+# 24. LOGS
+
+Crie logs claros e detalhados.
+
+Exemplos:
+
+```text
+[BOT SYSTEM] Player Fabricio requested 3 bots.
+[BOT SYSTEM] Room 254 has 3 available slots.
+[BOT SYSTEM] Bot [BOT] Guardião created successfully.
+[BOT SYSTEM] Bot attributes copied from player ID 15.
+[BOT AI] Turn started for bot ID -1001.
+[BOT AI] Player health: 28%. Heal selected.
+[BOT AI] Target selected: Boss ID 41.
+[BOT AIM] Valid trajectory found: angle=62, force=74, direction=right.
+[BOT AI] Ice skill ignored because target is already frozen.
+[BOT AI] Player died. Resurrection evaluation started.
+[BOT SYSTEM] Battle finished. Disposing 3 bots.
+```
+
+Também registrar erros:
+
+```text
+[BOT ERROR] No valid trajectory was found.
+[BOT ERROR] Skill ID could not be resolved.
+[BOT ERROR] Bot turn execution timed out.
+[BOT ERROR] Bot was not removed after room closure.
+```
+
+Criar arquivo separado, por exemplo:
+
+```text
+Logs/Bots/bots-AAAA-MM-DD.log
+```
+
+Não registrar senhas, tokens, dados sensíveis ou informações desnecessárias da conta.
+
+---
+
+# 25. TRATAMENTO DE FALHAS
+
+Caso o bot não consiga executar a ação principal:
+
+1. Tentar outra trajetória.
+2. Tentar outro alvo.
+3. Tentar uma habilidade de suporte.
+4. Tentar movimentação segura.
+5. Finalizar o turno corretamente.
+
+Nunca deixar a batalha travada.
+
+Implemente timeout interno para decisões do bot.
+
+Exemplo:
+
+```text
+BotDecisionTimeoutMilliseconds = 3000
+```
+
+Caso o tempo limite seja atingido:
+
+* cancelar o cálculo;
+* registrar o erro;
+* executar ação segura;
+* finalizar o turno.
+
+---
+
+# 26. BANCO DE DADOS
+
+Evite criar registros permanentes para os bots.
+
+Se for indispensável utilizar dados do banco, crie tabelas específicas, sem misturar com usuários reais.
+
+Preferência:
+
+* bots criados em memória;
+* atributos calculados em memória;
+* configuração carregada de arquivo;
+* nenhuma conta falsa;
+* nenhum inventário permanente;
+* nenhum salvamento após batalha.
+
+Opcionalmente, criar tabela somente para configurações e estatísticas:
+
+```text
+PvEBotSettings
+PvEBotBattleLog
+```
+
+Não salvar dados a cada turno de maneira que prejudique o desempenho.
+
+---
+
+# 27. DESEMPENHO
+
+A busca de trajetória pode consumir processamento.
+
+Implemente otimizações:
+
+* limitar ângulos válidos;
+* utilizar passos progressivos;
+* testar primeiro combinações mais prováveis;
+* interromper ao encontrar solução perfeita;
+* armazenar resultados temporários;
+* reutilizar a física existente;
+* não simular combinações impossíveis;
+* limitar o tempo máximo de cálculo;
+* evitar loops infinitos.
+
+Sugestão:
+
+1. Busca rápida com passos maiores.
+2. Refinamento ao redor da melhor solução.
+3. Validação final usando a física real do servidor.
+
+---
+
+# 28. REGRAS DE COMPATIBILIDADE
+
+Não remover ou reescrever funcionalidades existentes sem necessidade.
+
+Não alterar:
+
+* fortalecimento;
+* pérolas;
+* cartas;
+* VIP;
+* guilda;
+* fazenda;
+* inventário;
+* login;
+* ranking;
+* recompensas;
+* salvamento dos personagens;
+* comunicação existente entre servidores.
+
+Caso seja necessário modificar um método existente, preservar o comportamento original para jogadores reais.
+
+Utilize verificações como:
+
+```csharp
+if (player.IsBot)
+{
+    // comportamento do bot
+}
+else
+{
+    // comportamento original
+}
+```
+
+Não espalhar verificações sem organização. Centralizar a lógica sempre que possível.
+
+---
+
+# 29. FASES DE IMPLEMENTAÇÃO
+
+Implemente em etapas.
+
+## Fase 1 — Comando e criação
+
+* Interpretar `/bots`.
+* Validar sala.
+* Calcular vagas.
+* Criar bots.
+* Adicionar bots à sala.
+* Exibir bots no cliente.
+* Remover bots.
+
+## Fase 2 — Entrada na batalha
+
+* Levar bots para a instância.
+* Criar entidades de combate.
+* Distribuir posições.
+* Integrar turnos.
+
+## Fase 3 — Ataque básico
+
+* Selecionar monstros.
+* Calcular trajetória.
+* Atirar.
+* Finalizar turno corretamente.
+
+## Fase 4 — Habilidades de suporte
+
+* Cura.
+* Gelo.
+* Domo ou escudo.
+* Força.
+* Ressurreição.
+* Buffs e debuffs.
+
+## Fase 5 — IA avançada
+
+* Papéis.
+* Priorização.
+* Mecânicas especiais.
+* Proteção contra dano aliado.
+* Reação à morte.
+
+## Fase 6 — Testes e otimização
+
+* Testar várias instâncias.
+* Testar chefes.
+* Testar mapas com obstáculos.
+* Testar jogador morto.
+* Testar bots mortos.
+* Testar sala fechada.
+* Testar desconexão.
+* Testar comandos repetidos.
+* Medir consumo de CPU.
+
+Não avance para uma fase enquanto a anterior não estiver funcional.
+
+---
+
+# 30. TESTES OBRIGATÓRIOS
+
+Crie testes ou roteiro de testes para os seguintes casos:
+
+### Teste 1
+
+Sala com 1 jogador e 3 vagas.
+
+Comando:
+
+```text
+/bots
+```
+
+Resultado esperado:
+
+* três bots adicionados;
+* sala preenchida;
+* nenhum bot duplicado.
+
+### Teste 2
+
+Sala com apenas uma vaga.
+
+Comando:
+
+```text
+/bots 3
+```
+
+Resultado esperado:
+
+* adicionar no máximo um bot;
+* informar que havia somente uma vaga.
+
+### Teste 3
+
+Comando em PVP.
+
+Resultado esperado:
+
+* comando recusado.
+
+### Teste 4
+
+Jogador que não é líder utiliza o comando.
+
+Resultado esperado:
+
+* comando recusado.
+
+### Teste 5
+
+Instância iniciada com bots.
+
+Resultado esperado:
+
+* todos aparecem;
+* turnos funcionam;
+* monstros são atacados.
+
+### Teste 6
+
+Jogador abaixo de 30% de vida.
+
+Resultado esperado:
+
+* bot de suporte prioriza cura.
+
+### Teste 7
+
+Chefe preparando ataque forte.
+
+Resultado esperado:
+
+* bot considera gelo ou proteção.
+
+### Teste 8
+
+Jogador morre.
+
+Resultado esperado:
+
+* bots continuam;
+* procuram ressurreição;
+* utilizam força ou proteção quando apropriado.
+
+### Teste 9
+
+Alvo atrás de obstáculo.
+
+Resultado esperado:
+
+* bot procura trajetória alternativa;
+* não desperdiça tiro inválido.
+
+### Teste 10
+
+Fim da instância.
+
+Resultado esperado:
+
+* bots são descartados;
+* timers encerrados;
+* nenhuma conta falsa salva;
+* nenhuma recompensa entregue aos bots.
+
+### Teste 11
+
+Jogador fecha a sala.
+
+Resultado esperado:
+
+* bots removidos;
+* nenhuma exceção;
+* nenhuma referência presa em memória.
+
+### Teste 12
+
+Servidor com várias salas contendo bots.
+
+Resultado esperado:
+
+* cada bot controla apenas sua sala;
+* não mistura alvos;
+* não mistura turnos;
+* não causa alto consumo de CPU.
+
+---
+
+# 31. CRITÉRIOS DE ACEITAÇÃO
+
+A funcionalidade será considerada concluída somente quando:
+
+* `/bots` preencher corretamente as vagas.
+* `/bots quantidade` respeitar o limite da sala.
+* `/bots remover` remover os bots.
+* Somente o líder puder controlar os bots.
+* Bots funcionarem somente em PVE.
+* Bots entrarem visualmente na sala.
+* Bots entrarem na batalha.
+* Bots receberem turnos.
+* Bots atacarem monstros.
+* Bots utilizarem cálculo real de trajetória.
+* Bots evitarem tiros inválidos.
+* Bots curarem aliados de maneira inteligente.
+* Bots utilizarem gelo quando necessário.
+* Bots utilizarem domo ou proteção quando necessário.
+* Bots utilizarem força ou buffs quando necessário.
+* Bots reagirem à morte do jogador.
+* Atributos dos bots seguirem os atributos do jogador.
+* Bots não receberem recompensas.
+* Bots não criarem contas permanentes.
+* Bots não quebrarem o sistema existente.
+* A batalha não travar.
+* Todos os eventos e timers serem descartados.
+* Logs permitirem identificar qualquer erro.
+
+---
+
+# 32. ENTREGA DO TRABALHO
+
+Ao finalizar cada fase, informe:
+
+1. Arquivos criados.
+2. Arquivos modificados.
+3. Métodos adicionados.
+4. Métodos alterados.
+5. Motivo de cada alteração.
+6. Como testar.
+7. Resultado dos testes.
+8. Logs relevantes.
+9. Limitações conhecidas.
+10. Próxima etapa recomendada.
+
+Forneça também:
+
+* código completo;
+* arquivos completos quando necessário;
+* scripts SQL somente se forem indispensáveis;
+* arquivo de configuração;
+* instruções de compilação;
+* instruções de instalação;
+* instruções para desfazer as alterações;
+* backup dos arquivos originais antes de modificá-los.
+
+Não entregue somente exemplos ou pseudocódigo.
+
+Implemente a funcionalidade de verdade na source fornecida.
+
+Não marque como concluído enquanto o comando, a entrada na sala, o combate, a pontaria e as habilidades de suporte não estiverem funcionando em teste real.
+
+---
+
+# 33. REGRA FINAL DE EXECUÇÃO
+
+Comece pela análise da source.
+
+Depois implemente primeiro:
+
+```text
+/bots
+/bots quantidade
+/bots remover
+/bots status
+/bots ajuda
+```
+
+Em seguida faça um bot básico:
+
+* entra na sala;
+* entra na instância;
+* recebe o turno;
+* identifica um monstro;
+* calcula um tiro válido;
+* ataca;
+* finaliza o turno.
+
+Somente depois adicione:
+
+* cura;
+* gelo;
+* dom;
+* força;
+* papéis de atacante, suporte e defensor;
+* estratégias específicas por instância.
+
+Sempre reutilize os sistemas reais de física, batalha e habilidades presentes na source.
+
+Não simule cliques e não controle o cliente externamente. Toda a inteligência dos bots deve ser processada pelo servidor.

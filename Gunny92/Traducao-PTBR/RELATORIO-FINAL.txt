@@ -1,0 +1,21 @@
+TABELA                     LINHAS  VN/TR  %PT-BR
+--------------------------------------------------------
+Shop_Goods                  12919    281  97,8%
+Pet_Template_Info             190      0  100%
+Cloth_Property_Template        71      0  100%
+NPC_Info                     1033      0  100%
+Game_Map                      452      0  100%
+Achievement                   281      0  100%
+Mission_Info                  231      0  100%
+Quest                         179      0  100%
+Shop_Type                      75      0  100%
+New_Title                     449      0  100%
+Consortia_Badge                10      0  100%
+God_Card                       32      0  100%
+Card_Info                      15      0  100%
+DailyLeagueLevel               14      0  100%
+Pet_Skill_Info               1461      0  100%
+Fair_Battle_Reward_Temp        16      0  100%
+Pve_Info                       44      0  100%
+--------------------------------------------------------
+TOTAL                       17472    281  98,4%

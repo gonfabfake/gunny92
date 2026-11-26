@@ -1,0 +1,443 @@
+package eliteGame.view
+{
+   import bagAndInfo.info.PlayerInfoViewControl;
+   import com.pickgliss.events.FrameEvent;
+   import com.pickgliss.ui.ComponentFactory;
+   import com.pickgliss.ui.controls.Frame;
+   import com.pickgliss.ui.controls.SelectedButtonGroup;
+   import com.pickgliss.ui.controls.SelectedCheckButton;
+   import com.pickgliss.utils.ObjectUtils;
+   import ddt.data.player.PlayerInfo;
+   import ddt.events.PlayerPropertyEvent;
+   import ddt.manager.LanguageMgr;
+   import ddt.manager.PlayerManager;
+   import ddt.manager.SocketManager;
+   import ddt.manager.SoundManager;
+   import ddt.view.PlayerPortraitView;
+   import eliteGame.EliteGameController;
+   import eliteGame.EliteGameEvent;
+   import eliteGame.EliteGameModel;
+   import eliteGame.info.EliteGameTopSixteenInfo;
+   import flash.display.Bitmap;
+   import flash.events.Event;
+   import flash.events.TextEvent;
+   import road7th.data.DictionaryData;
+
+   public class EliteGamePaarungFrame extends Frame
+   {
+      private var _tilteBmp:Bitmap;
+      private var _bg:Bitmap;
+      private var _championBg:Bitmap;
+      private var _tip1:Bitmap;
+      private var _tip2:Bitmap;
+      private var _tip3:Bitmap;
+      private var _tip4:Bitmap;
+
+      private var _btnGroup:SelectedButtonGroup;
+      private var _buttons:Array;
+      private var _visualRange:int = -1;
+
+      private var _isPress:Array;
+
+      private var _texts:Object;
+      private var _topSixteen:Vector.<EliteGameTopSixteenInfo>;
+      private var _paarungRound:DictionaryData;
+      private var _protrait:PlayerPortraitView;
+      private var _playerInfo:PlayerInfo;
+
+      public function EliteGamePaarungFrame()
+      {
+         super();
+         this.initView();
+      }
+
+      private function initView() : void
+      {
+         titleText = LanguageMgr.GetTranslation("eliteGame.readyFrame.title");
+         this._tilteBmp = ComponentFactory.Instance.creatBitmap("EliteGame.pauungview.title");
+         this._bg = ComponentFactory.Instance.creatBitmap("EliteGame.pauungview.BG");
+         this._championBg = ComponentFactory.Instance.creatBitmap("EliteGame.pauungview.championBG");
+         this._tip1 = ComponentFactory.Instance.creatBitmap("EliteGame.pauungview.16");
+         this._tip2 = ComponentFactory.Instance.creatBitmap("EliteGame.pauungview.8");
+         this._tip3 = ComponentFactory.Instance.creatBitmap("EliteGame.pauungview.4");
+         this._tip4 = ComponentFactory.Instance.creatBitmap("EliteGame.pauungview.2");
+         addToContent(this._tilteBmp);
+         addToContent(this._bg);
+         addToContent(this._championBg);
+         addToContent(this._tip1);
+         addToContent(this._tip2);
+         addToContent(this._tip3);
+         addToContent(this._tip4);
+
+         this._texts = new Object();
+         this.createText(1,16);
+         this.createText(2,8);
+         this.createText(3,4);
+         this.createText(4,2);
+         this.createText(5,1);
+
+         this._btnGroup = new SelectedButtonGroup();
+         this._buttons = [];
+         this._isPress = [false, false, false, false, false];
+
+          var btn:SelectedCheckButton = null;
+          // 0:20-30, 1:31-40, 2:41-50, 3:51-60, 4:61-70
+         var styleNames:Array = [
+            "eliteGame.between20_30Btn",
+            "eliteGame.between31_40Btn",
+            "eliteGame.between41_50Btn",
+            "eliteGame.between51_60Btn",
+            "eliteGame.between61_70Btn"
+         ];
+          var fallbackStyles:Array = [
+            "eliteGame.between30_40Btn",
+            "eliteGame.between30_40Btn",
+            "eliteGame.between41_50Btn",
+            "eliteGame.between41_50Btn",
+             "eliteGame.between41_50Btn"
+          ];
+          var labels:Array = [
+             "Níveis 20 a 30",
+             "Níveis 31 a 40",
+             "Níveis 41 a 50",
+             "Níveis 51 a 60",
+             "Níveis 61 a 70"
+          ];
+         for(var i:int = 0; i < 5; i++)
+         {
+            try
+            {
+               btn = ComponentFactory.Instance.creatComponentByStylename(styleNames[i]);
+            }
+            catch(e:Error)
+            {
+               btn = null;
+            }
+            if(btn == null)
+            {
+               try
+               {
+                  btn = ComponentFactory.Instance.creatComponentByStylename(fallbackStyles[i]);
+               }
+               catch(e2:Error)
+               {
+                  btn = null;
+               }
+            }
+            if(btn != null)
+            {
+                btn.text = labels[i];
+                this._buttons.push({btn: btn, cat: i});
+                this._btnGroup.addSelectItem(btn);
+                addToContent(btn);
+             }
+          }
+
+          // Distribui os cinco botões em slots iguais, usando as dimensões reais
+          // da janela e sem sobrescrever a posição por coordenadas fixas.
+          var layoutWidth:Number = this._bg != null && this._bg.width > 0 ? this._bg.width : this.width;
+          var layoutHeight:Number = this._bg != null && this._bg.height > 0 ? this._bg.height : this.height;
+          var layoutLeft:Number = this._bg != null ? this._bg.x : 0;
+          var layoutTop:Number = this._bg != null ? this._bg.y : 0;
+          var maxButtonWidth:Number = 0;
+          var maxButtonHeight:Number = 0;
+          for each(var buttonData:Object in this._buttons)
+          {
+             maxButtonWidth = Math.max(maxButtonWidth, buttonData.btn.width);
+             maxButtonHeight = Math.max(maxButtonHeight, buttonData.btn.height);
+          }
+          var buttonGap:Number = this._buttons.length > 1
+             ? Math.max(0, (layoutWidth - (maxButtonWidth * this._buttons.length)) / (this._buttons.length + 1))
+             : 0;
+          var buttonY:Number = Math.max(0, (layoutHeight - maxButtonHeight) / 2);
+          for(var buttonIndex:int = 0; buttonIndex < this._buttons.length; buttonIndex++)
+          {
+             var button:SelectedCheckButton = this._buttons[buttonIndex].btn;
+             button.x = layoutLeft + buttonGap + buttonIndex * (maxButtonWidth + buttonGap)
+                + (maxButtonWidth - button.width) / 2;
+             button.y = layoutTop + buttonY + (maxButtonHeight - button.height) / 2;
+          }
+
+         this._visualRange = EliteGameController.Instance.getCategoryIndexForGrade(PlayerManager.Instance.Self == null ? -1 : PlayerManager.Instance.Self.Grade);
+
+         if(this._buttons.length > 0)
+         {
+            // seleciona a categoria do jogador se existir, senão a primeira
+            var sel:int = 0;
+            for(var j:int = 0; j < this._buttons.length; j++)
+            {
+               if(this._buttons[j].cat == this._visualRange)
+               {
+                  sel = j;
+                  break;
+               }
+            }
+            this._btnGroup.selectIndex = sel;
+         }
+
+         EliteGameController.Instance.addEventListener(EliteGameEvent.TOP_SIXTEEN_READY,this.__dataReady);
+         this._btnGroup.addEventListener(Event.CHANGE,this.__changeHandler);
+         addEventListener(FrameEvent.RESPONSE,this.__responsehandler);
+
+         if(this._buttons.length > 0)
+         {
+            this.loadCurrentCategory();
+         }
+      }
+
+      private function createText(param1:int, param2:int) : void
+      {
+         var _loc3_:EliteGamePaarungText = null;
+         this._texts[param1] = new Vector.<EliteGamePaarungText>();
+         for(var i:int = 1; i <= param2; i++)
+         {
+            _loc3_ = ComponentFactory.Instance.creatComponentByStylename("eliteGame.paarungView." + param1 + "." + i);
+            if(_loc3_ != null)
+            {
+               _loc3_.addEventListener(TextEvent.LINK,this.__onTextClicked);
+               _loc3_.mouseEnabled = true;
+               addToContent(_loc3_);
+               this._texts[param1].push(_loc3_);
+            }
+         }
+      }
+
+      protected function __onTextClicked(param1:TextEvent) : void
+      {
+         var _loc2_:EliteGamePaarungText = param1.currentTarget as EliteGamePaarungText;
+         SoundManager.instance.play("008");
+         if(_loc2_.playerId > 0)
+         {
+            PlayerInfoViewControl.viewByID(_loc2_.playerId);
+            PlayerInfoViewControl.isOpenFromBag = false;
+         }
+      }
+
+      protected function __responsehandler(param1:FrameEvent) : void
+      {
+         SoundManager.instance.play("008");
+         switch(param1.responseCode)
+         {
+            case FrameEvent.ESC_CLICK:
+            case FrameEvent.CLOSE_CLICK:
+               this.dispose();
+         }
+      }
+
+      protected function __changeHandler(param1:Event) : void
+      {
+         SoundManager.instance.play("008");
+         this.loadCurrentCategory();
+      }
+
+      private function getSelectedCat():int
+      {
+         if(this._buttons.length == 0) return this._visualRange;
+         var idx:int = this._btnGroup.selectIndex;
+         if(idx >= 0 && idx < this._buttons.length) return this._buttons[idx].cat;
+         return this._visualRange;
+      }
+
+      private function loadCurrentCategory() : void
+      {
+         var cat:int = this.getSelectedCat();
+         if(cat < 0) return;
+         // carrega detalhe se ainda não carregado
+         if(cat == 0 && !this._isPress[0]) { SocketManager.Instance.out.sendGetPaarungDetail(1); this._isPress[0] = true; }
+         if(cat == 1 && !this._isPress[1]) { SocketManager.Instance.out.sendGetPaarungDetail(2); this._isPress[1] = true; }
+         if(cat == 2 && !this._isPress[2]) { SocketManager.Instance.out.sendGetPaarungDetail(3); this._isPress[2] = true; }
+         if(cat == 3 && !this._isPress[3]) { SocketManager.Instance.out.sendGetPaarungDetail(4); this._isPress[3] = true; }
+         if(cat == 4 && !this._isPress[4]) { SocketManager.Instance.out.sendGetPaarungDetail(5); this._isPress[4] = true; }
+         this.setDataByCat(cat);
+      }
+
+      private function setDataByCat(cat:int):void
+      {
+         var model:EliteGameModel = EliteGameController.Instance.Model;
+         if(cat == 0) this.setData(model.topSixteen20_30, model.paarungRound20_30);
+         else if(cat == 1) this.setData(model.topSixteen31_40, model.paarungRound31_40);
+         else if(cat == 2) this.setData(model.topSixteen41_50, model.paarungRound41_50);
+         else if(cat == 3) this.setData(model.topSixteen51_60, model.paarungRound51_60);
+         else if(cat == 4) this.setData(model.topSixteen61_70, model.paarungRound61_70);
+         else this.setData(null, null);
+      }
+
+      protected function __dataReady(param1:EliteGameEvent) : void
+      {
+         this.setDataByCat(this.getSelectedCat());
+      }
+
+      public function setData(param1:Vector.<EliteGameTopSixteenInfo>, param2:DictionaryData) : void
+      {
+         var _loc3_:* = null;
+         this._topSixteen = param1;
+         this._paarungRound = param2;
+         if(Boolean(this._protrait))
+         {
+            this._protrait.visible = false;
+         }
+         this.emptyText();
+         if(Boolean(this._paarungRound))
+         {
+            for(_loc3_ in this._paarungRound)
+            {
+               this.addText(String(_loc3_), this._paarungRound[_loc3_] as Vector.<int>);
+            }
+         }
+      }
+
+      private function emptyText() : void
+      {
+         var _loc1_:* = null;
+         var _loc2_:int = 0;
+         for(_loc1_ in this._texts)
+         {
+            var vec:Vector.<EliteGamePaarungText> = this._texts[_loc1_] as Vector.<EliteGamePaarungText>;
+            if(vec != null)
+            {
+               for(_loc2_ = 0; _loc2_ < vec.length; _loc2_++)
+               {
+                  if(vec[_loc2_] != null) vec[_loc2_].text = "";
+               }
+            }
+         }
+      }
+
+      private function clearTexts() : void
+      {
+         var _loc1_:* = null;
+         var _loc2_:int = 0;
+         if(this._texts == null) return;
+         for(_loc1_ in this._texts)
+         {
+            var vec:Vector.<EliteGamePaarungText> = this._texts[_loc1_] as Vector.<EliteGamePaarungText>;
+            if(vec != null)
+            {
+               for(_loc2_ = 0; _loc2_ < vec.length; _loc2_++)
+               {
+                  if(vec[_loc2_] != null) ObjectUtils.disposeObject(vec[_loc2_]);
+               }
+            }
+            this._texts[_loc1_] = null;
+         }
+         this._texts = null;
+      }
+
+      private function addText(param1:String, param2:Vector.<int>) : void
+      {
+         var _loc3_:int = 0;
+         var _loc4_:int = 0;
+         if(param1 == "5")
+         {
+            if(this._protrait == null)
+            {
+               this._protrait = ComponentFactory.Instance.creatCustomObject("eliteGame.GiftBannerPortrait",["right"]);
+               addToContent(this._protrait);
+            }
+            this._protrait.visible = true;
+            if(param2.length > 0 && this._topSixteen != null)
+            {
+               this._playerInfo = PlayerManager.Instance.findPlayer(param2[0]);
+               if(this._playerInfo != null && this._playerInfo.Style == null)
+               {
+                  SocketManager.Instance.out.sendItemEquip(param2[0],false);
+                  this._playerInfo.addEventListener(PlayerPropertyEvent.PROPERTY_CHANGE,this.__infoHandler);
+               }
+               else if(this._playerInfo != null)
+               {
+                  this._protrait.info = this._playerInfo;
+               }
+               var name5:String = this.getNameWithId(param2[0]);
+               if(this._texts["5"] != null && this._texts["5"].length > 0)
+               {
+                  this._texts["5"][0].htmlText = "<a href=\"event:\">" + name5 + "</a>";
+                  this._texts["5"][0].playerId = param2[0];
+               }
+            }
+         }
+         else
+         {
+            _loc3_ = 0;
+            while(_loc3_ < param2.length)
+            {
+               _loc4_ = 0;
+               var vec:Vector.<EliteGamePaarungText> = this._texts[param1] as Vector.<EliteGamePaarungText>;
+               if(vec != null)
+               {
+                  while(_loc4_ < vec.length)
+                  {
+                     if(vec[_loc4_] != null && vec[_loc4_].canAccept(this.getRankWithId(param2[_loc3_])))
+                     {
+                        vec[_loc4_].htmlText = "<a href=\"event:\">" + this.getNameWithId(param2[_loc3_]) + "</a>";
+                        vec[_loc4_].playerId = param2[_loc3_];
+                        break;
+                     }
+                     _loc4_++;
+                  }
+               }
+               _loc3_++;
+            }
+         }
+      }
+
+      protected function __infoHandler(param1:PlayerPropertyEvent) : void
+      {
+         if(this._playerInfo != null) this._playerInfo.removeEventListener(PlayerPropertyEvent.PROPERTY_CHANGE,this.__infoHandler);
+         if(this._protrait != null && this._playerInfo != null) this._protrait.info = this._playerInfo;
+      }
+
+      private function getRankWithId(param1:int) : int
+      {
+         if(this._topSixteen == null) return 0;
+         for(var i:int = 0; i < this._topSixteen.length; i++)
+         {
+            if(this._topSixteen[i] != null && param1 == this._topSixteen[i].id) return this._topSixteen[i].rank;
+         }
+         return 0;
+      }
+
+      private function getNameWithId(param1:int) : String
+      {
+         if(this._topSixteen == null) return "";
+         for(var i:int = 0; i < this._topSixteen.length; i++)
+         {
+            if(this._topSixteen[i] != null && param1 == this._topSixteen[i].id) return this._topSixteen[i].name;
+         }
+         return "";
+      }
+
+      override public function dispose() : void
+      {
+         EliteGameController.Instance.removeEventListener(EliteGameEvent.TOP_SIXTEEN_READY,this.__dataReady);
+         if(this._btnGroup != null) this._btnGroup.removeEventListener(Event.CHANGE,this.__changeHandler);
+         removeEventListener(FrameEvent.RESPONSE,this.__responsehandler);
+         if(Boolean(this._tilteBmp)) ObjectUtils.disposeObject(this._tilteBmp);
+         this._tilteBmp = null;
+         if(Boolean(this._bg)) ObjectUtils.disposeObject(this._bg);
+         this._bg = null;
+         if(Boolean(this._championBg)) ObjectUtils.disposeObject(this._championBg);
+         this._championBg = null;
+         if(Boolean(this._tip1)) ObjectUtils.disposeObject(this._tip1);
+         this._tip1 = null;
+         if(Boolean(this._tip2)) ObjectUtils.disposeObject(this._tip2);
+         this._tip2 = null;
+         if(Boolean(this._tip3)) ObjectUtils.disposeObject(this._tip3);
+         this._tip3 = null;
+         if(Boolean(this._tip4)) ObjectUtils.disposeObject(this._tip4);
+         this._tip4 = null;
+         if(this._buttons != null)
+         {
+            for(var i:int = 0; i < this._buttons.length; i++)
+            {
+               if(this._buttons[i] != null && this._buttons[i].btn != null) ObjectUtils.disposeObject(this._buttons[i].btn);
+            }
+         }
+         this._buttons = null;
+         this.clearTexts();
+         this._texts = null;
+         this._topSixteen = null;
+         this._paarungRound = null;
+         super.dispose();
+      }
+   }
+}

@@ -1,0 +1,1812 @@
+{
+  "UsersData": {
+    "DN14": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [
+          {
+            "giftID": "DN14-1",
+            "times": 1,
+            "allGiftGetTimes": 0,
+            "lastTimeGet": "2026-11-21T12:04:32.0157441-03:00",
+            "TotalCount": 1
+          },
+          {
+            "giftID": "DN14-2",
+            "times": 1,
+            "allGiftGetTimes": 0,
+            "lastTimeGet": "2026-11-22T14:45:13.8621699-03:00",
+            "TotalCount": 1
+          },
+          {
+            "giftID": "DN14-3",
+            "times": 0,
+            "allGiftGetTimes": 0,
+            "lastTimeGet": "2026-11-23T11:07:07.589573-03:00",
+            "TotalCount": 1
+          },
+          {
+            "giftID": "DN14-15",
+            "times": 0,
+            "allGiftGetTimes": 0,
+            "lastTimeGet": "2026-11-23T11:07:07.589573-03:00",
+            "TotalCount": 2
+          },
+          {
+            "giftID": "DN14-4",
+            "times": 0,
+            "allGiftGetTimes": 0,
+            "lastTimeGet": "2026-11-24T00:02:43.2406577-03:00",
+            "TotalCount": 1
+          },
+          {
+            "giftID": "DN14-5",
+            "times": 0,
+            "allGiftGetTimes": 0,
+            "lastTimeGet": "2026-11-25T10:10:44.1687385-03:00",
+            "TotalCount": 1
+          },
+          {
+            "giftID": "DN14-6",
+            "times": 0,
+            "allGiftGetTimes": 0,
+            "lastTimeGet": "2026-11-26T08:09:42.6155506-03:00",
+            "TotalCount": 1
+          }
+        ],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 2
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 2
+          },
+          "2": {
+            "StatusID": 2,
+            "StatusValue": 1
+          },
+          "3": {
+            "StatusID": 3,
+            "StatusValue": 1
+          },
+          "4": {
+            "StatusID": 4,
+            "StatusValue": 1
+          },
+          "5": {
+            "StatusID": 5,
+            "StatusValue": 1
+          },
+          "6": {
+            "StatusID": 6,
+            "StatusValue": 0
+          },
+          "7": {
+            "StatusID": 7,
+            "StatusValue": 0
+          },
+          "8": {
+            "StatusID": 8,
+            "StatusValue": 0
+          },
+          "9": {
+            "StatusID": 9,
+            "StatusValue": 0
+          },
+          "10": {
+            "StatusID": 10,
+            "StatusValue": 0
+          },
+          "11": {
+            "StatusID": 11,
+            "StatusValue": 0
+          },
+          "12": {
+            "StatusID": 12,
+            "StatusValue": 0
+          },
+          "13": {
+            "StatusID": 13,
+            "StatusValue": 0
+          },
+          "14": {
+            "StatusID": 14,
+            "StatusValue": 1
+          },
+          "15": {
+            "StatusID": 15,
+            "StatusValue": 0
+          },
+          "16": {
+            "StatusID": 16,
+            "StatusValue": 0
+          },
+          "17": {
+            "StatusID": 17,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 0
+          },
+          "2": {
+            "StatusID": 2,
+            "StatusValue": 0
+          },
+          "3": {
+            "StatusID": 3,
+            "StatusValue": 0
+          },
+          "4": {
+            "StatusID": 4,
+            "StatusValue": 0
+          },
+          "5": {
+            "StatusID": 5,
+            "StatusValue": 0
+          },
+          "6": {
+            "StatusID": 6,
+            "StatusValue": 0
+          },
+          "7": {
+            "StatusID": 7,
+            "StatusValue": 0
+          },
+          "8": {
+            "StatusID": 8,
+            "StatusValue": 0
+          },
+          "9": {
+            "StatusID": 9,
+            "StatusValue": 0
+          },
+          "10": {
+            "StatusID": 10,
+            "StatusValue": 0
+          },
+          "11": {
+            "StatusID": 11,
+            "StatusValue": 0
+          },
+          "12": {
+            "StatusID": 12,
+            "StatusValue": 0
+          },
+          "13": {
+            "StatusID": 13,
+            "StatusValue": 0
+          },
+          "14": {
+            "StatusID": 14,
+            "StatusValue": 0
+          },
+          "15": {
+            "StatusID": 15,
+            "StatusValue": 0
+          },
+          "16": {
+            "StatusID": 16,
+            "StatusValue": 0
+          },
+          "17": {
+            "StatusID": 17,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 236,
+        "UserName": "fabricio1943@gmail.com",
+        "NickName": "usinhaaa",
+        "VipLevel": 2,
+        "GiftsReceivedList": [
+          {
+            "giftID": "DN14-1",
+            "times": 0,
+            "allGiftGetTimes": 0,
+            "lastTimeGet": "2026-11-22T21:01:14.5016954-03:00",
+            "TotalCount": 1
+          }
+        ],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 1
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 0
+          },
+          "2": {
+            "StatusID": 2,
+            "StatusValue": 0
+          },
+          "3": {
+            "StatusID": 3,
+            "StatusValue": 0
+          },
+          "4": {
+            "StatusID": 4,
+            "StatusValue": 0
+          },
+          "5": {
+            "StatusID": 5,
+            "StatusValue": 0
+          },
+          "6": {
+            "StatusID": 6,
+            "StatusValue": 0
+          },
+          "7": {
+            "StatusID": 7,
+            "StatusValue": 0
+          },
+          "8": {
+            "StatusID": 8,
+            "StatusValue": 0
+          },
+          "9": {
+            "StatusID": 9,
+            "StatusValue": 0
+          },
+          "10": {
+            "StatusID": 10,
+            "StatusValue": 0
+          },
+          "11": {
+            "StatusID": 11,
+            "StatusValue": 0
+          },
+          "12": {
+            "StatusID": 12,
+            "StatusValue": 0
+          },
+          "13": {
+            "StatusID": 13,
+            "StatusValue": 0
+          },
+          "14": {
+            "StatusID": 14,
+            "StatusValue": 0
+          },
+          "15": {
+            "StatusID": 15,
+            "StatusValue": 0
+          },
+          "16": {
+            "StatusID": 16,
+            "StatusValue": 0
+          },
+          "17": {
+            "StatusID": 17,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 0
+          },
+          "2": {
+            "StatusID": 2,
+            "StatusValue": 0
+          },
+          "3": {
+            "StatusID": 3,
+            "StatusValue": 0
+          },
+          "4": {
+            "StatusID": 4,
+            "StatusValue": 0
+          },
+          "5": {
+            "StatusID": 5,
+            "StatusValue": 0
+          },
+          "6": {
+            "StatusID": 6,
+            "StatusValue": 0
+          },
+          "7": {
+            "StatusID": 7,
+            "StatusValue": 0
+          },
+          "8": {
+            "StatusID": 8,
+            "StatusValue": 0
+          },
+          "9": {
+            "StatusID": 9,
+            "StatusValue": 0
+          },
+          "10": {
+            "StatusID": 10,
+            "StatusValue": 0
+          },
+          "11": {
+            "StatusID": 11,
+            "StatusValue": 0
+          },
+          "12": {
+            "StatusID": 12,
+            "StatusValue": 0
+          },
+          "13": {
+            "StatusID": 13,
+            "StatusValue": 0
+          },
+          "14": {
+            "StatusID": 14,
+            "StatusValue": 0
+          },
+          "15": {
+            "StatusID": 15,
+            "StatusValue": 0
+          },
+          "16": {
+            "StatusID": 16,
+            "StatusValue": 0
+          },
+          "17": {
+            "StatusID": 17,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 0
+          },
+          "2": {
+            "StatusID": 2,
+            "StatusValue": 0
+          },
+          "3": {
+            "StatusID": 3,
+            "StatusValue": 0
+          },
+          "4": {
+            "StatusID": 4,
+            "StatusValue": 0
+          },
+          "5": {
+            "StatusID": 5,
+            "StatusValue": 0
+          },
+          "6": {
+            "StatusID": 6,
+            "StatusValue": 0
+          },
+          "7": {
+            "StatusID": 7,
+            "StatusValue": 0
+          },
+          "8": {
+            "StatusID": 8,
+            "StatusValue": 0
+          },
+          "9": {
+            "StatusID": 9,
+            "StatusValue": 0
+          },
+          "10": {
+            "StatusID": 10,
+            "StatusValue": 0
+          },
+          "11": {
+            "StatusID": 11,
+            "StatusValue": 0
+          },
+          "12": {
+            "StatusID": 12,
+            "StatusValue": 0
+          },
+          "13": {
+            "StatusID": 13,
+            "StatusValue": 0
+          },
+          "14": {
+            "StatusID": 14,
+            "StatusValue": 0
+          },
+          "15": {
+            "StatusID": 15,
+            "StatusValue": 0
+          },
+          "16": {
+            "StatusID": 16,
+            "StatusValue": 0
+          },
+          "17": {
+            "StatusID": 17,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      }
+    ],
+    "doigiacong": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "doiqua2-9": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "doivatpham1": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "doivatpham2": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "doivatpham3": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "nangcapvk1": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "nangcapvk2": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "Nap-Dau-Tuan": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      }
+    ],
+    "samset1": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "samset2": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "tanvuong-online": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 2947
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 1
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 6
+      }
+    ],
+    "Tieu-Dau-Tuan": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 157945
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      }
+    ],
+    "Toan-Dan-VIP": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 9
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 1
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 1
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 1
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 1
+          }
+        },
+        "Value": 0
+      }
+    ],
+    "TOP-Cap-Do-2": [
+      {
+        "UserID": -600000,
+        "UserName": "bot_test_-600000",
+        "NickName": "[BOT] TesteA",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 10
+      },
+      {
+        "UserID": -600001,
+        "UserName": "bot_test_-600001",
+        "NickName": "[BOT] TesteB",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 10
+      },
+      {
+        "UserID": -600002,
+        "UserName": "bot_test_-600002",
+        "NickName": "[BOT] TesteC",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 10
+      },
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 41002
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 25899
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 25906
+      }
+    ],
+    "Top-Hap-Dan-2": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "TOP-Luc-Chien": [
+      {
+        "UserID": -600000,
+        "UserName": "bot_test_-600000",
+        "NickName": "[BOT] TesteA",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 9895
+      },
+      {
+        "UserID": -600001,
+        "UserName": "bot_test_-600001",
+        "NickName": "[BOT] TesteB",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 9895
+      },
+      {
+        "UserID": -600002,
+        "UserName": "bot_test_-600002",
+        "NickName": "[BOT] TesteC",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 9895
+      },
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 36628734
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 2263
+      },
+      {
+        "UserID": 236,
+        "UserName": "fabricio1943@gmail.com",
+        "NickName": "usinhaaa",
+        "VipLevel": 2,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 3218
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 1605
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 2263
+      }
+    ],
+    "topwinguild": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "TVEXP1": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 103452433
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 25899
+      },
+      {
+        "UserID": 236,
+        "UserName": "fabricio1943@gmail.com",
+        "NickName": "usinhaaa",
+        "VipLevel": 2,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 1800250
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 100000
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 25906
+      }
+    ],
+    "TVLC1": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 36628734
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 2263
+      },
+      {
+        "UserID": 236,
+        "UserName": "fabricio1943@gmail.com",
+        "NickName": "usinhaaa",
+        "VipLevel": 2,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 3218
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 1605
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 1377
+      }
+    ],
+    "Vua-Cuong-Hoa": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 12
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      }
+    ],
+    "Vua-Luc-Chien": [
+      {
+        "UserID": -600000,
+        "UserName": "bot_test_-600000",
+        "NickName": "[BOT] TesteA",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 9895
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": -600001,
+        "UserName": "bot_test_-600001",
+        "NickName": "[BOT] TesteB",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 9895
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": -600002,
+        "UserName": "bot_test_-600002",
+        "NickName": "[BOT] TesteC",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 9895
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 36628734
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 2263
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 236,
+        "UserName": "fabricio1943@gmail.com",
+        "NickName": "usinhaaa",
+        "VipLevel": 2,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 3218
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 1605
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 1377
+          }
+        },
+        "Value": 0
+      }
+    ],
+    "Vua-Nap-Xu": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "Vua-Tang-Cap": [
+      {
+        "UserID": -600000,
+        "UserName": "bot_test_-600000",
+        "NickName": "[BOT] TesteA",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 1
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": -600001,
+        "UserName": "bot_test_-600001",
+        "NickName": "[BOT] TesteB",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 1
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": -600002,
+        "UserName": "bot_test_-600002",
+        "NickName": "[BOT] TesteC",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 1
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 53
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 10
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 236,
+        "UserName": "fabricio1943@gmail.com",
+        "NickName": "usinhaaa",
+        "VipLevel": 2,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 26
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 13
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 10
+          }
+        },
+        "Value": 0
+      }
+    ],
+    "Vua-Tien-Hoa": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      }
+    ],
+    "Vua-Tieu-Xu": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 157945
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ],
+    "vuotpb-rah": [
+      {
+        "UserID": 228,
+        "UserName": "gonfabfake@gmail.com",
+        "NickName": "Usaimbot",
+        "VipLevel": 9,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1241,
+        "UserName": "elsuenno@gmail.com",
+        "NickName": "elsuenno",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 1242,
+        "UserName": "testuser",
+        "NickName": "testuser",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      },
+      {
+        "UserID": 2241,
+        "UserName": "joaopedrodepaiva@live.com",
+        "NickName": "JoaoPBR",
+        "VipLevel": 0,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 0
+      }
+    ]
+  },
+  "ListActIDAwardsSended": []
+}

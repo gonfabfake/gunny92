@@ -1,0 +1,191 @@
+# ============================================================================
+# LOTE 3 - padroes recorrentes: arena, baus,ervisedes, pets, titled cards
+# ============================================================================
+
+# ---------- ARENA GALO LSV / RANKS ----------
+Lôi Đài Gà LSV	Arena Galo LSV	200
+Quà Hạng 1 Lôi Đài Gà LSV	Presente Rank 1 Arena Galo LSV	200
+Quà Hạng 2 Lôi Đài Gà LSV	Presente Rank 2 Arena Galo LSV	200
+Quà Hạng 3 Lôi Đài Gà LSV	Presente Rank 3 Arena Galo LSV	200
+Quà Hạng 4-10 Lôi Đài Gà LSV	Presente Rank 4-10 Arena Galo LSV	200
+Quà Hạng 11-20 Lôi Đài Gà LSV	Presente Rank 11-20 Arena Galo LSV	200
+Quà Hạng 21-50 Lôi Đài Gà LSV	Presente Rank 21-50 Arena Galo LSV	200
+Quà Hạng 51-100 Lôi Đài Gà LSV	Presente Rank 51-100 Arena Galo LSV	200
+Quà Hạng 101-200 Lôi Đài Gà LSV	Presente Rank 101-200 Arena Galo LSV	200
+Quà Hạng 201-500 Lôi Đài Gà LSV	Presente Rank 201-500 Arena Galo LSV	200
+Quà Hạng 501-1000 Lôi Đài Gà LSV	Presente Rank 501-1000 Arena Galo LSV	200
+Quà Đạt TOP 1 Lôi Đài Gà LSV	Presente Top 1 Arena Galo LSV	200
+Quà Đạt TOP 10 Lôi Đài Gà LSV	Presente Top 10 Arena Galo LSV	200
+Quà Đạt TOP 50 Lôi Đài Gà LSV	Presente Top 50 Arena Galo LSV	200
+Quà Đạt TOP 100 Lôi Đài Gà LSV	Presente Top 100 Arena Galo LSV	200
+Quà Đạt TOP 150 Lôi Đài Gà LSV	Presente Top 150 Arena Galo LSV	200
+Quà Đạt TOP 200 Lôi Đài Gã LSV	Presente Top 200 Arena Galo LSV	200
+Quà Đạt TOP 300 Lôi Đài Gà LSV	Presente Top 300 Arena Galo LSV	200
+Quà Đạt TOP 400 Lôi Đài Gà LSV	Presente Top 400 Arena Galo LSV	200
+Quà Đạt TOP 500 Lôi Đài Gà LSV	Presente Top 500 Arena Galo LSV	200
+Quà Đạt TOP 600 Lôi Đài Gà LSV	Presente Top 600 Arena Galo LSV	200
+Quà Đạt TOP 800 Lôi Đài Gà LSV	Presente Top 800 Arena Galo LSV	200
+Quà Đạt TOP 1000 Lôi Đài Gà LSV	Presente Top 1000 Arena Galo LSV	200
+Quà Đạt TOP 1500 Lôi Đài Gà LSV	Presente Top 1500 Arena Galo LSV	200
+Quà Đạt TOP 2000 Lôi Đài Gà LSV	Presente Top 2000 Arena Galo LSV	200
+Quà Đạt TOP 3000 Lôi Đài Gà LSV	Presente Top 3000 Arena Galo LSV	200
+Quà Đạt TOP 4000 Lôi Đài Gà LSV	Presente Top 4000 Arena Galo LSV	200
+Quà Đạt TOP 5000 Lôi Đài Gà LSV	Presente Top 5000 Arena Galo LSV	200
+Lôi Đài	Arena	100
+
+# ---------- BAUS DE EXPEDICAO / NIVEIS ----------
+Baú Thám Hiểm Hạng 1	Baú Expedição Rank 1	200
+Baú Thám Hiểm Hạng 2	Baú Expedição Rank 2	200
+Baú Thám Hiểm Hạng 3	Baú Expedição Rank 3	200
+Baú Thám Hiểm Hạng 4	Baú Expedição Rank 4	200
+Baú Thám Hiểm Hạng 5	Baú Expedição Rank 5	200
+Baú Thám Hiểm Hạng 6	Baú Expedição Rank 6	200
+Baú Thám Hiểm Hạng 7	Baú Expedição Rank 7	200
+Baú Thám Hiểm Hạng 8	Baú Expedição Rank 8	200
+Baú Thám Hiểm Hạng 9	Baú Expedição Rank 9	200
+Baú Thám Hiểm Hạng 10	Baú Expedição Rank 10	200
+Baú Thám Hiểm	Baú Expedição	100
+Baú Lớn Lv1-10	Baú Grande Nv1-10	200
+Baú Lớn Lv10-30	Baú Grande Nv10-30	200
+Baú Lớn Lv31-50	Baú Grande Nv31-50	200
+Baú Lớn Lv51-80	Baú Grande Nv51-80	200
+Baú Lớn Lv81-100	Baú Grande Nv81-100	200
+Baú Quái Nhỏ Lv1-10	Baú Monstro Pequeno Nv1-10	200
+Baú Quái Nhỏ Lv10-30	Baú Monstro Pequeno Nv10-30	200
+Baú Quái Nhỏ Lv31-50	Baú Monstro Pequeno Nv31-50	200
+Baú Quái Nhỏ Lv51-80	Baú Monstro Pequeno Nv51-80	200
+Baú Quái Nhỏ Lv81-100	Baú Monstro Pequeno Nv81-100	200
+Baú Quái Nhỏ	Baú Monstro Pequeno	100
+Baú Mạo Hiểm Gỗ	Baú Aventura Madeira	200
+Baú Mạo Hiểm Lam	Baú Aventura Azul	200
+Baú Mạo Hiểm Lục	Baú Aventura Verde	200
+Baú Mạo Hiểm Vàng	Baú Aventura Dourada	200
+Baú Hạng 2 Đấu Đỉnh Cao	Baú Rank 2 Arena de Elite	200
+Baú Hạng 3 Đấu Đỉnh Cao	Baú Rank 3 Arena de Elite	200
+Baú Hạng 4-10 Đấu Đỉnh Cao	Baú Rank 4-10 Arena de Elite	200
+Đấu Đỉnh Cao	Arena de Elite	100
+Quái Nhỏ	Monstro Pequeno	100
+Mạo Hiểm	Aventura	100
+Thám Hiểm	Expedição	100
+
+# ---------- BAUS DE ANIVERSARIO (faixas) ----------
+Baú Aniversário Hạng 11-50	Baú de Aniversário Rank 11-50	200
+Baú Aniversário Hạng 51-150	Baú de Aniversário Rank 51-150	200
+Baú Aniversário Hạng 151-500	Baú de Aniversário Rank 151-500	200
+Baú Aniversário Hạng 501-1000	Baú de Aniversário Rank 501-1000	200
+
+# ---------- BAUS DE HEROI / PONTOS ----------
+Baú Anh Hùng 21-50 Điểm	Baú do Herói 21-50 Pontos	200
+Baú Anh Hùng 51-99 Điểm	Baú do Herói 51-99 Pontos	200
+Baú Thường 21-50 Điểm	Baú Comum 21-50 Pontos	200
+Baú Thường 51-99 Điểm	Baú Comum 51-99 Pontos	200
+Baú Khó 21-50 Điểm	Baú Difícil 21-50 Pontos	200
+Baú Khó 51-99 Điểm	Baú Difícil 51-99 Pontos	200
+Quà Tích Lũy 150000 Điểm	Presente Acumulado 150000 Pontos	200
+Quà Tích Lũy 50000 Điểm	Presente Acumulado 50000 Pontos	200
+Tích Lũy	Acumulado	1
+Điểm	Pontos	1
+
+# ---------- PRESENTES DIVERSOS ----------
+Quà An Ủi	Presente de Conforto	200
+Quà Bộ Lạc	Presente do Elenco	200
+Quà Hộ Thân	Presente de Parentesco	200
+Quà Khắc Ấn	Presente do Selo Gravado	200
+Quà Động Vật Nhỏ	Presente de Bichinho	200
+Quà Thưởng Nguyệt Hạng 4	Prêmio do Rank da Lua 4	200
+An Ủi	Conforto	100
+Bộ Lạc	Elenco	1
+Hộ Thân	Parentesco	1
+Khắc Ấn	Selo Gravado	100
+Động Vật Nhỏ	Bichinho	100
+Phong Ấn	Selo	100
+
+# ---------- GRATIDAO / ANO NOVO ----------
+Tấm lòng biết ơn 1	Gratidão 1	200
+Tấm lòng biết ơn 2	Gratidão 2	200
+Túi quà mừng năm mới 2	Saco de Presente Comemoração do Ano Novo 2	200
+Túi quà mừng năm mới 3	Saco de Presente Comemoração do Ano Novo 3	200
+Túi nguyên liệu Trung Thu	Saco de Material do Festival da Lua	200
+mừng năm mới	Comemoração do Ano Novo	100
+Trung Thu	Festival da Lua	100
+lòng biết ơn	Gratidão	100
+
+# ---------- FIGURINO / CONJUNTOS ----------
+Bộ Thời Trang Chiến Binh Mùa Đông	Conjunto Figurino Soldado de Inverno	200
+Bộ Thời Trang Giáng Sinh Lấp Lánh	Conjunto Figurino Natal Brilhante	200
+Bộ thẻ Đại Sư Vũ Khí - Vàng	Conjunto de Cartões Grande Mestre - Arma Dourada	200
+Thời Trang VIP 9	Figurino VIP 9	200
+Bộ	Conjunto	100
+
+# ---------- CARTÕES / TITULOS ----------
+Thẻ danh hiệu Nữ Vương	Cartão de Título Rainha	200
+Thẻ Phụ Kiện Siêu Xe H2R	Cartão de Acessório Supercarro H2R	200
+Thẻ	Cartão	1
+danh hiệu	Título	100
+Siêu Xe	Supercarro	100
+
+# ---------- PETS / DESPERTAR ----------
+Baú Thú Cưng Hiếm - 4 Sao	Baú de Besta Rara - 4 Estrelas	200
+Baú Thú Cưng Hiếm - 5 Sao	Baú de Besta Rara - 5 Estrelas	200
+Baú Trang Bị Despertar Gà Con	Baú de Equipamento Despertar Pintinho	200
+Baú Trang Bị Despertar Gà Con Hung Dữ	Baú de Equipamento Despertar Pintinho Feroz	200
+Baú Trang Bị Mầm Xanh	Baú de Equipamento do Broto Verde	200
+Baú Trang Bị Phượng Hoàng Lửa	Baú de Equipamento do Fênix de Fogo	200
+Baú TB Despertar Chuột Thợ Mỏ	Baú TB Despertar Rato Minerador	200
+Baú TB Despertar Đấu Sĩ	Baú TB Despertar Gladiador	200
+Baú TB Despertar Đấu Sĩ Hiếm	Baú TB Despertar Gladiador Raro	200
+Baú TB Mầm Xanh Lấp Lánh	Baú TB Broto Verde Brilhante	200
+Baú Biến Hình PET	Baú de Transformação de PET	200
+Baú Despertar Rồng Băng Giá	Baú Despertar Dragão Glacial	200
+Baú Fragmento thuyền rồng	Baú Fragmento do Barco do Dragão	200
+Baú Kỹ Năng Hộ Mệnh (Aleatório)	Baú de Habilidade do Destino (Aleatório)	200
+Baú Kỹ Năng Hộ Mệnh-Cao (Aleatório)	Baú de Habilidade do Destino Avançado (Aleatório)	200
+Baú Sư Phụ Cao Cấp	Baú de Mestre Avançado	200
+Baú Sư Phụ Sơ Cấp	Baú de Mestre Básico	200
+Baú Phụ Kiện Thú	Baú de Acessório de Besta	200
+Baú Trợ Uy Cá Nhân Lv1	Baú Auxiliar Nv1	200
+Gà Con	Pintinho	100
+Gà Con Hung Dữ	Pintinho Feroz	100
+Chuột Thợ Mỏ	Rato Minerador	100
+Mầm Xanh	Broto Verde	1
+Hộ Mệnh	Destino	100
+Kỹ Năng	Habilidade	100
+Biến Hình	Transformação	1
+Phụ Kiện	Acessório	1
+Đấu Sĩ	Gladiador	1
+Rồng Băng Giá	Dragão Glacial	100
+Thuyền Rồng	Barco do Dragão	100
+Phượng Hoàng Lửa	Fênix de Fogo	100
+
+# ---------- ITENS SOLTOS ----------
+Anel chữ P+7	Anel com Letra P+7	200
+Anel chữ P+8	Anel com Letra P+8	200
+Khẩu Trang	Máscara	200
+Kẹo Mút	Pirulito	200
+Kỳ Lân	Qilin	200
+Hỏa Ngưu	Touro de Fogo	200
+Lục Vỹ Hồ	Lago dos Seis Dragões	200
+Lồng đèn trung thu	Lanterna do Festival da Lua	200
+Đà Điểu	Ema	200
+Tự Kiêu	Arrogante	200
+Vua Bóng Tối	Rei das Trevas	200
+Vớ Noel	Pedaço de Natal	200
+Trứng Màu	Ovo Colorido	200
+Nón Tuần Lộc	Boné Tuấn Lộc	200
+Phiếu Đổi T1	Cupom de Troca T1	200
+Nỏ thần	Arco Divino	100
+Anh Hùng Giải Phóng	Herói da Libertação	200
+Anh Hùng Lao Động	Herói do Trabalho	200
+2022 Ta Là Số Một	2022 Sou o Número Um	200
+Fragmento cao	Fragmento Avançado	100
+Fragmento sơ	Fragmento Básico	100
+Anh Hùng	Herói	1
+Mùa Đông	Inverno	1
+Giáng Sinh	Natal	1
+Chiến Binh	Soldado	1
+Đại Sư	Grande Mestre	1
+Cá Nhân	Homem Peixe	1
+Nón	Boné	1
+Fragmento	Fragmento	1
+Túi nguyên liệu	Saco de Material	100
+nguyên liệu	Material	1

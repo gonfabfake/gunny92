@@ -1,0 +1,298 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!--Project was exported from assembly: D:\DDT36\decompiled\bin\GM.Service.dll-->
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C932B61A-C2EC-4595-A975-DC6AB1B857A1}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AssemblyName>GM.Service</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <ApplicationVersion>1.0.0.0</ApplicationVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework">
+      <HintPath>lib\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="Helpers">
+      <HintPath>lib\Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Identity.Core">
+      <HintPath>lib\Microsoft.AspNet.Identity.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Identity.EntityFramework">
+      <HintPath>lib\Microsoft.AspNet.Identity.EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Identity.Owin">
+      <HintPath>lib\Microsoft.AspNet.Identity.Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.SignalR.Core">
+      <HintPath>lib\Microsoft.AspNet.SignalR.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Owin">
+      <HintPath>lib\Microsoft.Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Cors">
+      <HintPath>lib\Microsoft.Owin.Cors.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Host.SystemWeb">
+      <HintPath>lib\Microsoft.Owin.Host.SystemWeb.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security">
+      <HintPath>lib\Microsoft.Owin.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Cookies">
+      <HintPath>lib\Microsoft.Owin.Security.Cookies.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Facebook">
+      <HintPath>lib\Microsoft.Owin.Security.Facebook.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Google">
+      <HintPath>lib\Microsoft.Owin.Security.Google.dll</HintPath>
+    </Reference>
+    <Reference Include="MvcPaging">
+      <HintPath>lib\MvcPaging.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>lib\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Owin">
+      <HintPath>lib\Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Owin.Security.Providers">
+      <HintPath>lib\Owin.Security.Providers.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http.Formatting">
+      <HintPath>lib\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Http">
+      <HintPath>lib\System.Web.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http.WebHost">
+      <HintPath>lib\System.Web.Http.WebHost.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc">
+      <HintPath>lib\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization">
+      <HintPath>lib\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages">
+      <HintPath>lib\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class0.cs" />
+    <Compile Include="Class2.cs" />
+    <Compile Include="Class3.cs" />
+    <Compile Include="Tank\Data\DeserializeForm.cs" />
+    <Compile Include="GM\Service\BundleConfig.cs" />
+    <Compile Include="GM\Service\FilterConfig.cs" />
+    <Compile Include="GM\Service\EmailService.cs" />
+    <Compile Include="GM\Service\SmsService.cs" />
+    <Compile Include="GM\Service\ApplicationUserManager.cs" />
+    <Compile Include="GM\Service\ApplicationSignInManager.cs" />
+    <Compile Include="GM\Service\RouteConfig.cs" />
+    <Compile Include="GM\Service\Startup.cs" />
+    <Compile Include="GM\Service\WebApiConfig.cs" />
+    <Compile Include="GM\Service\CacheMgr.cs" />
+    <Compile Include="GM\Service\ChatHub.cs" />
+    <Compile Include="GM\Service\RemoteHub.cs" />
+    <Compile Include="GM\Service\UserType.cs" />
+    <Compile Include="GM\Service\ClientMgr.cs" />
+    <Compile Include="GM\Service\ClientModel.cs" />
+    <Compile Include="GM\Service\MvcApplication.cs" />
+    <Compile Include="GM\Service\eCodeView.cs" />
+    <Compile Include="GM\Service\TableTool.cs" />
+    <Compile Include="GM\Service\StaticFunction.cs" />
+    <Compile Include="GM\Service\ViewImports.cs" />
+    <Compile Include="GM\Service\Models\AvatarViewModel.cs" />
+    <Compile Include="GM\Service\Models\AvatarBuilder.cs" />
+    <Compile Include="GM\Service\Models\CombineModel.cs" />
+    <Compile Include="GM\Service\Models\GameViewModel.cs" />
+    <Compile Include="GM\Service\Models\ShopShowModel.cs" />
+    <Compile Include="GM\Service\Models\ItemBoxModel.cs" />
+    <Compile Include="GM\Service\Models\SeletedItemModel.cs" />
+    <Compile Include="GM\Service\Models\AllQuestionsModelView.cs" />
+    <Compile Include="GM\Service\Models\BallConfigModelView.cs" />
+    <Compile Include="GM\Service\Models\BallModelView.cs" />
+    <Compile Include="GM\Service\Models\ButtonConfigModelView.cs" />
+    <Compile Include="GM\Service\Models\CardAchievementModelView.cs" />
+    <Compile Include="GM\Service\Models\CardGrooveUpdateModelView.cs" />
+    <Compile Include="GM\Service\Models\ChargeSpendRewardTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\ClothGroupTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\ClothPropertyTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\ConsortiaBadgeConfigModelView.cs" />
+    <Compile Include="GM\Service\Models\ConsortiaBossConfigModelView.cs" />
+    <Compile Include="GM\Service\Models\ConsortiaBufferTempModelView.cs" />
+    <Compile Include="GM\Service\Models\DailyAwardModelView.cs" />
+    <Compile Include="GM\Service\Models\DailyLeagueModelView.cs" />
+    <Compile Include="GM\Service\Models\DiceGameAwardModelView.cs" />
+    <Compile Include="GM\Service\Models\EveryDayActivePointTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\EveryDayActiveProgressModelView.cs" />
+    <Compile Include="GM\Service\Models\EveryDayActiveRewardTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\ExerciseModelView.cs" />
+    <Compile Include="GM\Service\Models\FairBattleRewardModelView.cs" />
+    <Compile Include="GM\Service\Models\FusionModelView.cs" />
+    <Compile Include="GM\Service\Models\GoldEquipTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\GoodsCollectModelView.cs" />
+    <Compile Include="GM\Service\Models\GuardCoreLevelTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\GuardCoreTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\HomeTempPracticeModelView.cs" />
+    <Compile Include="GM\Service\Models\LevelModelView.cs" />
+    <Compile Include="GM\Service\Models\LightriddleQuestModelView.cs" />
+    <Compile Include="GM\Service\Models\LoadUserBoxModelView.cs" />
+    <Compile Include="GM\Service\Models\LoginAwardItemTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\LoveLevelModelView.cs" />
+    <Compile Include="GM\Service\Models\MagicFusionDataModelView.cs" />
+    <Compile Include="GM\Service\Models\MagicItemTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\MapModelView.cs" />
+    <Compile Include="GM\Service\Models\MapServerModelView.cs" />
+    <Compile Include="GM\Service\Models\MaxLevelTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\MissionEnergyModelView.cs" />
+    <Compile Include="GM\Service\Models\MountDrawTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\MountSkillElementTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\MountSkillGetTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\MountSkillTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\MountTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\NewTitleModelView.cs" />
+    <Compile Include="GM\Service\Models\NpcModelView.cs" />
+    <Compile Include="GM\Service\Models\PetFightPropertyModelView.cs" />
+    <Compile Include="GM\Service\Models\PetFormDataModelView.cs" />
+    <Compile Include="GM\Service\Models\PetMoePropertyModelView.cs" />
+    <Compile Include="GM\Service\Models\PetSkillElementModelView.cs" />
+    <Compile Include="GM\Service\Models\PetSkillModelView.cs" />
+    <Compile Include="GM\Service\Models\PetSkillTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\PetTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\FightSpiritTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\NotifyType.cs" />
+    <Compile Include="GM\Service\Models\InfoType.cs" />
+    <Compile Include="GM\Service\Models\ThemeType.cs" />
+    <Compile Include="GM\Service\Models\ThemedDefaultName.cs" />
+    <Compile Include="GM\Service\Models\RequestResultModel.cs" />
+    <Compile Include="GM\Service\Models\CaptchaValidViewModel.cs" />
+    <Compile Include="GM\Service\Models\ExternalLoginConfirmationViewModel.cs" />
+    <Compile Include="GM\Service\Models\ExternalLoginListViewModel.cs" />
+    <Compile Include="GM\Service\Models\SendCodeViewModel.cs" />
+    <Compile Include="GM\Service\Models\VerifyCodeViewModel.cs" />
+    <Compile Include="GM\Service\Models\ForgotViewModel.cs" />
+    <Compile Include="GM\Service\Models\LoginViewModel.cs" />
+    <Compile Include="GM\Service\Models\RegisterViewModel.cs" />
+    <Compile Include="GM\Service\Models\ResetPasswordViewModel.cs" />
+    <Compile Include="GM\Service\Models\ForgotPasswordViewModel.cs" />
+    <Compile Include="GM\Service\Models\ApplicationUser.cs" />
+    <Compile Include="GM\Service\Models\ApplicationDbContext.cs" />
+    <Compile Include="GM\Service\Models\IndexViewModel.cs" />
+    <Compile Include="GM\Service\Models\ManageLoginsViewModel.cs" />
+    <Compile Include="GM\Service\Models\FactorViewModel.cs" />
+    <Compile Include="GM\Service\Models\SetPasswordViewModel.cs" />
+    <Compile Include="GM\Service\Models\ChangePasswordViewModel.cs" />
+    <Compile Include="GM\Service\Models\AddPhoneNumberViewModel.cs" />
+    <Compile Include="GM\Service\Models\VerifyPhoneNumberViewModel.cs" />
+    <Compile Include="GM\Service\Models\ConfigureTwoFactorViewModel.cs" />
+    <Compile Include="GM\Service\Models\TableModel.cs" />
+    <Compile Include="GM\Service\Models\PveModelView.cs" />
+    <Compile Include="GM\Service\Models\QuestModelView.cs" />
+    <Compile Include="GM\Service\Models\RankTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\RuneAdvanceTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\ServerPropertyModelView.cs" />
+    <Compile Include="GM\Service\Models\SetsBuildTempModelView.cs" />
+    <Compile Include="GM\Service\Models\ShopGoodsCategorysModelView.cs" />
+    <Compile Include="GM\Service\Models\ShopGoodsShowListModelView.cs" />
+    <Compile Include="GM\Service\Models\ShopItemModelView.cs" />
+    <Compile Include="GM\Service\Models\StrengThenExpModelView.cs" />
+    <Compile Include="GM\Service\Models\StrengthenGoodsModelView.cs" />
+    <Compile Include="GM\Service\Models\SuitPartEquipModelView.cs" />
+    <Compile Include="GM\Service\Models\SuitTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\TotemHonorTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\TreeTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\VipStoreModelView.cs" />
+    <Compile Include="GM\Service\Models\XmlManager.cs" />
+    <Compile Include="GM\Service\Models\RuneTemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\TemplateModelView.cs" />
+    <Compile Include="GM\Service\Models\TopAwardModel.cs" />
+    <Compile Include="GM\Service\Models\XmlViewModel.cs" />
+    <Compile Include="GM\Service\Models\XmlModel\ActivitySystemItemsModelView.cs" />
+    <Compile Include="GM\Service\Models\GroupModels\DailyLeagueGroupModel.cs" />
+    <Compile Include="GM\Service\Models\GroupModels\QuestGroupModel.cs" />
+    <Compile Include="GM\Service\Controllers\ApiServiceController.cs" />
+    <Compile Include="GM\Service\Controllers\GetSingleDataController.cs" />
+    <Compile Include="GM\Service\Controllers\RipFlashController.cs" />
+    <Compile Include="GM\Service\Controllers\WizardController.cs" />
+    <Compile Include="GM\Service\Controllers\GControl0.cs" />
+    <Compile Include="GM\Service\Controllers\AccountController.cs" />
+    <Compile Include="GM\Service\Controllers\ActivesController.cs" />
+    <Compile Include="GM\Service\Controllers\AwardController.cs" />
+    <Compile Include="GM\Service\Controllers\BaseController.cs" />
+    <Compile Include="GM\Service\Controllers\CartController.cs" />
+    <Compile Include="GM\Service\Controllers\CompressFilter.cs" />
+    <Compile Include="GM\Service\Controllers\CacheFilterAttribute.cs" />
+    <Compile Include="GM\Service\Controllers\ConvertController.cs" />
+    <Compile Include="GM\Service\Controllers\GamesController.cs" />
+    <Compile Include="GM\Service\Controllers\HandlerController.cs" />
+    <Compile Include="GM\Service\Controllers\HomeController.cs" />
+    <Compile Include="GM\Service\Controllers\ManageController.cs" />
+    <Compile Include="GM\Service\Controllers\RolesAuthorizeAttribute.cs" />
+    <Compile Include="GM\Service\Controllers\ModelAuthorizeAttribute.cs" />
+    <Compile Include="GM\Service\Controllers\RolesModelAuthorizeAttribute.cs" />
+    <Compile Include="GM\Service\Controllers\RolesAjaxAuthorizeAttribute.cs" />
+    <Compile Include="GM\Service\Controllers\RolesJsonAuthorizeAttribute.cs" />
+    <Compile Include="GM\Service\Controllers\ServiceController.cs" />
+    <Compile Include="GM\Service\Controllers\SettingsController.cs" />
+    <Compile Include="GM\Service\Controllers\StoreController.cs" />
+    <Compile Include="GM\Service\Controllers\UsersController.cs" />
+    <Compile Include="GM\Service\Controllers\XMLController.cs" />
+    <Compile Include="GM\Service\Controllers\AllEventsController.cs" />
+    <Compile Include="AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="aR3nbf8dQp2feLmk31\lSfgApatkdxsVcGcrktoFd.resx" />
+    <EmbeddedResource Include="aR3nbf8dQp2feLmk31\SplashForm.resx" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SqlDataProvider\SqlDataProvider.csproj">
+      <Project>{1e39a629-96da-4460-90af-ea597987ba7f}</Project>
+      <Name>SqlDataProvider</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Tank.Data\Tank.Data.csproj">
+      <Project>{58555f5a-29a5-40e1-ab1e-3d34c26ff40b}</Project>
+      <Name>Tank.Data</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>copy /Y "$(TargetDir)$(ProjectName).dll" "$(SolutionDir)output\bin\$(ProjectName).dll"</PostBuildEvent>
+  </PropertyGroup>
+</Project>

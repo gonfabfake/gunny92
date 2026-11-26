@@ -1,0 +1,4 @@
+﻿Backup pré-edição criado em 2026-11-23 23:29:14
+Arquivo: src/hallIcon/view/HallRightIconView.as
+SHA-256: 1E22C693138AB33D25C98025228301BAE1380EEA6F0361AD575E9D4870CA7FC3
+Motivo: corrigir offset interno de bounds transformados.

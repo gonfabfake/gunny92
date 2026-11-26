@@ -1,0 +1,221 @@
+# ============================================================================
+# LOTE 4 - vocabulario de maior frequencia nos nomes restantes
+# ============================================================================
+
+# ---------- PALAVRAS-CHAVE (frequencia alta) ----------
+Túi quà	Saco de Presente	200
+Túi	Saco	100
+Quà	Presente	100
+thẻ	Cartão	100
+Lv	Nv	100
+Hạng	Rank	100
+cao	Avançado	100
+sơ	Básico	100
+Ngọc	Jade	100
+ngọc	Jade	100
+Thần	Divino	100
+thần	Divino	100
+Bộ	Conjunto	100
+Baú	Baú	100
+Cấp	Nível	100
+cấp	Nível	100
+Xu	Moeda	100
+Nam	Masculino	100
+Nữ	Feminino	100
+Sao	Estrela	100
+Điểm	Ponto	100
+Trang Bị	Equipamento	100
+Thời Trang	Figurino	100
+Vũ Khí	Arma	100
+Phụ Kiện	Acessório	100
+Phượng	Fênix	100
+Chiến	Batalha	100
+Chiến Thần	Guerreiro Divino	100
+Thắng	Vitória	1
+Mừng	Comemoração	1
+Rồng	Dragão	1
+Thiên	Céu	1
+Despertar	Despertar	1
+Phù	Talismã	1
+Lớn	Grande	1
+Nhỏ	Pequeno	1
+Hắc	Negro	1
+Đá	Pedra	1
+Đỏ	Vermelho	1
+Vàng	Ouro	1
+Bạc	Prata	1
+Đồng	Bronze	1
+Xanh	Azul	1
+Trắng	Branco	1
+Lửa	Fogo	1
+Tuyết	Neve	1
+Cỏ	Grama	1
+Hoa	Flor	1
+Hồng	Rubi	1
+Gà	Galo	1
+Vũ khí	Arma	100
+Áo	Roupa	1
+Nón	Boné	1
+Mũ	Boné	100
+Trang	Figurino	100
+Danh	Título	1
+danh hiệu	Título	100
+Đấu	Lutar	100
+Đấu Đỉnh Cao	Arena de Elite	100
+Đỉnh	Pico	1
+Mạnh	Forte	1
+Dũng Cảm	Coragem	100
+Dũng	Coragem	1
+Cảm	Sentimento	1
+Vĩnh Hằng	Eterno	100
+Vĩnh	Eterno	1
+Hằng	Constante	1
+Siêu	Super	1
+Supremo	Supremo	1
+Tuyệt	Supremo	1
+Hoàn Hảo	Perfeito	100
+Perfeito	Perfeito	1
+Excelente	Excelente	1
+Bom	Bom	1
+Túi Quà	Saco de Presente	200
+
+# ---------- PHRASES COMPOSTAS ----------
+Trợ Uy	Auxiliar	200
+Trợ lực	Auxiliar	200
+Nông Trại	Fazenda	200
+Đăng Nhập	Login	200
+Cung Viện	Posto Avançado	200
+Chiến Binh	Soldado	200
+Hiệp Sĩ	Cavaleiro	200
+Đệ Tử	Discípulo	100
+Sư Phụ	Mestre	100
+Hoàng Kim Thần Long	Bastão de Dragão Divino Dourado	200
+Hoàng Long	Dragão Imperador	100
+Quang Hiệp Quang Bình	Dificuldade Muito Alta	200
+Thách Đấu	Desafio	200
+Nhiệm Vụ	Missão	100
+Lời Nhắc	Lembrete	100
+Hỗ Trợ	Apoio	100
+Kỹ Năng	Habilidade	100
+Cấp Bậc	Rank	100
+Bậc	Nível	1
+Thanh Tùy	Escolha	200
+Vòng Quay	Roleta	100
+Quay số	Sorteio	100
+May mắn	Sorte	100
+Mảnh ghép	Pedaço	200
+Mảnh	Pedaço	100
+Ghép	Combinar	100
+Tăng cấp	Melhorar	100
+Cường hóa	Fortalecer	100
+Nâng cấp	Melhorar	100
+Luyện	Refinar	1
+Bảo	Brilho	1
+Bảo hiểm	Seguro	100
+Tích Lũy	Acumulado	100
+Lũy	Acumulado	1
+Đạt	Alcançar	1
+Nạp	Recarga	1
+Nạp Tiền	Recarga	100
+Đầu	Primeiro	1
+Ngày	Dia	1
+Năm	Ano	1
+Tuần	Semana	1
+Thứ Tự	Ordem	100
+Tháng	Mês	1
+Mới	Novo	1
+Tân	Novo	1
+Giữa	Meio	1
+Trung	Centro	1
+Vô hạn	Infinito	200
+Vô	Void	1
+Hạn vô	Sem Fim	100
+Cực	Extremo	1
+Cực hạn	Ilimitado	100
+Siêu cấp	Superior	100
+Thần thú	Fera Divina	100
+Thánh	Sagrado	1
+Tượng	Estátua	1
+Tượng Gunny	Estátua Gunny	100
+Lễ	Ler	1
+Lễ hội	Festival	1
+Hội	Solenidade	1
+Kỷ niệm	Comemoração	1
+Tưởng niệm	Memória	1
+Kỷ niệm server	Aniversário do Servidor	200
+Đặc biệt	Especial	100
+Đặc	Especial	1
+Biệt	Apelido	1
+Phẩm	Grau	1
+Phẩm chất	Qualidade	200
+Năng lượng	Energia	200
+Năng	Energia	1
+Sức mạnh	Força	200
+Sức	Força	1
+Tuổi	Idade	1
+Cấp độ	Nível	100
+Mức	Nível	1
+BXH	Ranking	200
+Top	Top	1
+Xếp hạng	Ranking	100
+Xếp	Habilidade	1
+Cống	Doar	1
+Đóng góp	Doar	100
+Ném	Jogar	1
+Hầm	Cripta	100
+Nước	Água	1
+Mỏ	Minas	1
+Thợ	Operário	1
+Thám	Espião	1
+Hiểm	Perigo	1
+Trại	Posto	1
+Quốc	País	1
+Khu vực	Área	100
+Khu	Área	1
+Tuyển	Selecionar	1
+Trại Đại Chiến	Posto de Guerra	200
+Đổi	Trocar	100
+Chuyển đổi	Trocar	100
+Sách	Livro	1
+Sách vở	Livro	100
+Tập	Treinamento	1
+Bướm	Borboleta	1
+Trứng	Ovo	1
+Giáng Sinh	Natal	100
+Giánh	Roupa	1
+Đơn	Simples	1
+Đoạn	Seção	1
+Câu	Frase	1
+Tích	Acumulado	1
+Uy	Prestígio	1
+Ấn	Selo	1
+Vệ	Defesa	1
+Hộ vệ	Proteção	200
+Tuyệt chế	Feito	1
+Chế tạo	Forja	100
+Rèn	Forja	1
+Cổ	Antigo	1
+Moderno	Moderno	1
+Tiến hóa	Evolução	100
+Biến dị	Mutação	100
+Đột biến	Mutação	100
+Bổ	Adicional	1
+Săn	Sacar	1
+Bắn	Atirar	1
+Trúng	Acertar	1
+Trượt	Deslizar	1
+Đỗ	Concluir	1
+Hoàn thành	Concluir	100
+Nhiệm	Missão	1
+Vượt	Passar	1
+Vượt ải	Passar Fase	100
+Ải	Fase	1
+Chinh phục	Conquistar	100
+Chinh	Conquistar	1
+Phục	Sujeitar	1
+Đại chiến	Guerra	200
+Chiến trường	Campo de Batalha	100
+Trận	Batalha	100
+Đấu trường	Arena	100
+Bảng	Bandeja	1
+Đấu đỉnh	Arena de Elite	100

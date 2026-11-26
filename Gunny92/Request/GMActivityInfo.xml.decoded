@@ -1,0 +1,1508 @@
+<Result value="true" message="Success!">
+  <ActiveInfo>
+    <Activity activityId="DN14" activityName="Login 14 dias" activityType="31" activityChildType="0" getWay="0" desc="Faça login e acumule dias de login para receber recompensas. Presentes incríveis." rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="1" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="DN14-1" activityId="DN14" rewardMark="0" giftbagOrder="0" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-1" conditionIndex="1" conditionValue="1" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-1" templateId="11024" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-2" activityId="DN14" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-2" conditionIndex="1" conditionValue="2" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-2" templateId="11905" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-3" activityId="DN14" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-3" conditionIndex="1" conditionValue="3" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-3" templateId="40003" count="6" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-4" activityId="DN14" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-4" conditionIndex="1" conditionValue="4" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-4" templateId="11512" count="5" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-5" activityId="DN14" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-5" conditionIndex="1" conditionValue="5" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-5" templateId="11035" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-6" activityId="DN14" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-6" conditionIndex="1" conditionValue="6" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-6" templateId="334102" count="50" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-7" activityId="DN14" rewardMark="0" giftbagOrder="6" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-7" conditionIndex="1" conditionValue="7" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-7" templateId="11163" count="50" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-8" activityId="DN14" rewardMark="0" giftbagOrder="7" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-8" conditionIndex="1" conditionValue="8" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-8" templateId="201567" count="50" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-9" activityId="DN14" rewardMark="0" giftbagOrder="8" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-9" conditionIndex="1" conditionValue="9" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-9" templateId="30005" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-10" activityId="DN14" rewardMark="0" giftbagOrder="9" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-10" conditionIndex="1" conditionValue="10" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-10" templateId="31005" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-11" activityId="DN14" rewardMark="0" giftbagOrder="10" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-11" conditionIndex="1" conditionValue="11" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-11" templateId="32005" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-12" activityId="DN14" rewardMark="0" giftbagOrder="11" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-12" conditionIndex="1" conditionValue="12" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-12" templateId="100100" count="100" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-13" activityId="DN14" rewardMark="0" giftbagOrder="12" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-13" conditionIndex="1" conditionValue="13" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-13" templateId="11906" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-14" activityId="DN14" rewardMark="0" giftbagOrder="13" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-14" conditionIndex="1" conditionValue="14" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-14" templateId="16029" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-15" activityId="DN14" rewardMark="0" giftbagOrder="14" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-15" conditionIndex="2" conditionValue="3" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-15" templateId="11629" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="DN14-15" templateId="11905" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="DN14-15" templateId="332113" count="16" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-17" activityId="DN14" rewardMark="0" giftbagOrder="15" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-17" conditionIndex="2" conditionValue="7" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-17" templateId="11512" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="DN14-17" templateId="16014" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="DN14-17" templateId="46082" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-18" activityId="DN14" rewardMark="0" giftbagOrder="16" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-18" conditionIndex="2" conditionValue="10" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-18" templateId="11150" count="5" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="DN14-18" templateId="11187" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="DN14-18" templateId="12656" count="50" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="DN14-19" activityId="DN14" rewardMark="0" giftbagOrder="17" />
+      <ActiveCondition>
+        <Condition giftbagId="DN14-19" conditionIndex="2" conditionValue="14" remain1="0" remain2="0" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="DN14-19" templateId="14010" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="DN14-19" templateId="50101" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="DN14-19" templateId="112107" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="doigiacong" activityName="Trocar Item Processado" activityType="2" activityChildType="0" getWay="0" desc="Colete itens para trocar por itens raros" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="4" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="doigiacong-2" activityId="doigiacong" rewardMark="0" giftbagOrder="2" />
+      <ActiveReward>
+        <Reward giftId="doigiacong-2" templateId="11170" count="100" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doigiacong-2" templateId="11171" count="25" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="doigiacong-3" activityId="doigiacong" rewardMark="0" giftbagOrder="3" />
+      <ActiveReward>
+        <Reward giftId="doigiacong-3" templateId="11171" count="100" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doigiacong-3" templateId="11172" count="25" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="doigiacong-4" activityId="doigiacong" rewardMark="0" giftbagOrder="4" />
+      <ActiveReward>
+        <Reward giftId="doigiacong-4" templateId="11172" count="100" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doigiacong-4" templateId="11173" count="25" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="doigiacong-1" activityId="doigiacong" rewardMark="0" giftbagOrder="1" />
+      <ActiveReward>
+        <Reward giftId="doigiacong-1" templateId="11169" count="100" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doigiacong-1" templateId="11170" count="25" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="doiqua2-9" activityName="Trocar Presente 20-11" activityType="2" activityChildType="0" getWay="0" desc="Colete itens para trocar por itens raros" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="4" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="doiqua2-9-1" activityId="doiqua2-9" rewardMark="0" giftbagOrder="1" />
+      <ActiveReward>
+        <Reward giftId="doiqua2-9-1" templateId="8617" count="2" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doiqua2-9-1" templateId="9628" count="2" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doiqua2-9-1" templateId="11848" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doiqua2-9-1" templateId="11849" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doiqua2-9-1" templateId="13885" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="10" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doiqua2-9-1" templateId="50505" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="30" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doiqua2-9-1" templateId="201493" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doiqua2-9-1" templateId="35250101" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="doivatpham1" activityName="Trocar Item I" activityType="2" activityChildType="0" getWay="0" desc="Colete itens para trocar por itens raros" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="4" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="doivatpham1-1" activityId="doivatpham1" rewardMark="0" giftbagOrder="1" />
+      <ActiveReward>
+        <Reward giftId="doivatpham1-1" templateId="11024" count="200" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham1-1" templateId="11163" count="200" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="doivatpham1-2" activityId="doivatpham1" rewardMark="0" giftbagOrder="2" />
+      <ActiveReward>
+        <Reward giftId="doivatpham1-2" templateId="11024" count="200" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham1-2" templateId="11917" count="150" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="doivatpham1-3" activityId="doivatpham1" rewardMark="0" giftbagOrder="3" />
+      <ActiveReward>
+        <Reward giftId="doivatpham1-3" templateId="11024" count="200" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham1-3" templateId="201567" count="100" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="doivatpham2" activityName="Trocar Item II" activityType="2" activityChildType="0" getWay="0" desc="Colete itens para trocar por itens raros" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="4" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="doivatpham2-1" activityId="doivatpham2" rewardMark="0" giftbagOrder="1" />
+      <ActiveReward>
+        <Reward giftId="doivatpham2-1" templateId="11030" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-1" templateId="11031" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-1" templateId="11032" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-1" templateId="11033" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-1" templateId="11163" count="30" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="doivatpham2-2" activityId="doivatpham2" rewardMark="0" giftbagOrder="2" />
+      <ActiveReward>
+        <Reward giftId="doivatpham2-2" templateId="11030" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-2" templateId="11031" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-2" templateId="11032" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-2" templateId="11033" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-2" templateId="11917" count="20" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="doivatpham2-3" activityId="doivatpham2" rewardMark="0" giftbagOrder="3" />
+      <ActiveReward>
+        <Reward giftId="doivatpham2-3" templateId="11030" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-3" templateId="11031" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-3" templateId="11032" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-3" templateId="11033" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-3" templateId="201567" count="15" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="doivatpham2-4" activityId="doivatpham2" rewardMark="0" giftbagOrder="4" />
+      <ActiveReward>
+        <Reward giftId="doivatpham2-4" templateId="11030" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-4" templateId="11031" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-4" templateId="11032" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-4" templateId="11033" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham2-4" templateId="100100" count="30" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="doivatpham3" activityName="Mutação de Item" activityType="2" activityChildType="0" getWay="0" desc="Colete itens para trocar por itens raros" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="4" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="doivatpham3-1" activityId="doivatpham3" rewardMark="0" giftbagOrder="1" />
+      <ActiveReward>
+        <Reward giftId="doivatpham3-1" templateId="4355" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham3-1" templateId="11452" count="6" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="doivatpham3-2" activityId="doivatpham3" rewardMark="0" giftbagOrder="2" />
+      <ActiveReward>
+        <Reward giftId="doivatpham3-2" templateId="4455" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="doivatpham3-2" templateId="11452" count="6" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="nangcapvk1" activityName="Aprimorar Arma III" activityType="2" activityChildType="0" getWay="0" desc="Colete itens para trocar por itens raros" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="4" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="nangcapvk1-1" activityId="nangcapvk1" rewardMark="0" giftbagOrder="1" />
+      <ActiveReward>
+        <Reward giftId="nangcapvk1-1" templateId="7018" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="nangcapvk1-1" templateId="7047" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="nangcapvk1-1" templateId="123311" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="nangcapvk1-2" activityId="nangcapvk1" rewardMark="0" giftbagOrder="2" />
+      <ActiveReward>
+        <Reward giftId="nangcapvk1-2" templateId="7047" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="nangcapvk1-2" templateId="7053" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="nangcapvk1-2" templateId="123311" count="8" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="nangcapvk1-3" activityId="nangcapvk1" rewardMark="0" giftbagOrder="3" />
+      <ActiveReward>
+        <Reward giftId="nangcapvk1-3" templateId="7053" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="nangcapvk1-3" templateId="7209" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="nangcapvk1-3" templateId="123311" count="4" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="nangcapvk2" activityName="Aprimorar Arma IV" activityType="2" activityChildType="0" getWay="0" desc="Colete itens para trocar por itens raros" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="4" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="nangcapvk2-1" activityId="nangcapvk2" rewardMark="0" giftbagOrder="1" />
+      <ActiveReward>
+        <Reward giftId="nangcapvk2-1" templateId="7098" count="4" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="nangcapvk2-1" templateId="7204" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="nangcapvk2-1" templateId="123311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="nangcapvk2-2" activityId="nangcapvk2" rewardMark="0" giftbagOrder="2" />
+      <ActiveReward>
+        <Reward giftId="nangcapvk2-2" templateId="7067" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="nangcapvk2-2" templateId="7204" count="4" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="nangcapvk2-2" templateId="123311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="Nap-Dau-Tuan" activityName="Recarga Acumulada Semanal" activityType="0" activityChildType="6" getWay="0" desc="Acumule {0} Moedas de recarga para receber recompensa" rewardDesc="0" beginTime="2023-10-28 00:00:00" beginShowTime="2023-10-28 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="ndt-1" activityId="Nap-Dau-Tuan" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="ndt-1" conditionIndex="0" conditionValue="10000" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-1" conditionIndex="1" conditionValue="10999" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-1" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="ndt-1" templateId="11020" count="5" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-1" templateId="11412" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-1" templateId="11917" count="50" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="ndt-2" activityId="Nap-Dau-Tuan" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="ndt-2" conditionIndex="0" conditionValue="20000" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-2" conditionIndex="1" conditionValue="20999" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-2" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="ndt-2" templateId="11412" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-2" templateId="11917" count="100" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-2" templateId="14007" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="ndt-3" activityId="Nap-Dau-Tuan" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="ndt-3" conditionIndex="0" conditionValue="30000" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-3" conditionIndex="1" conditionValue="30999" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-3" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="ndt-3" templateId="11412" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-3" templateId="11917" count="200" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-3" templateId="313211" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="ndt-4" activityId="Nap-Dau-Tuan" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="ndt-4" conditionIndex="0" conditionValue="50000" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-4" conditionIndex="1" conditionValue="50999" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-4" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="ndt-4" templateId="11412" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-4" templateId="201604" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-4" templateId="313311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="ndt-5" activityId="Nap-Dau-Tuan" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="ndt-5" conditionIndex="0" conditionValue="100000" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-5" conditionIndex="1" conditionValue="100999" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-5" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="ndt-5" templateId="11412" count="5" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-5" templateId="14015" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-5" templateId="16020" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="ndt-6" activityId="Nap-Dau-Tuan" rewardMark="0" giftbagOrder="6" />
+      <ActiveCondition>
+        <Condition giftbagId="ndt-6" conditionIndex="0" conditionValue="200000" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-6" conditionIndex="1" conditionValue="200999" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-6" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="ndt-6" templateId="7066" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-6" templateId="11412" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-6" templateId="15066" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="ndt-7" activityId="Nap-Dau-Tuan" rewardMark="0" giftbagOrder="7" />
+      <ActiveCondition>
+        <Condition giftbagId="ndt-7" conditionIndex="0" conditionValue="500000" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-7" conditionIndex="1" conditionValue="500999" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-7" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="ndt-7" templateId="11412" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-7" templateId="124217" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-7" templateId="313411" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="ndt-8" activityId="Nap-Dau-Tuan" rewardMark="0" giftbagOrder="8" />
+      <ActiveCondition>
+        <Condition giftbagId="ndt-8" conditionIndex="0" conditionValue="700000" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-8" conditionIndex="1" conditionValue="700999" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-8" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="ndt-8" templateId="11412" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-8" templateId="13668" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-8" templateId="17012" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="ndt-9" activityId="Nap-Dau-Tuan" rewardMark="0" giftbagOrder="9" />
+      <ActiveCondition>
+        <Condition giftbagId="ndt-9" conditionIndex="0" conditionValue="1000000" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-9" conditionIndex="1" conditionValue="1000999" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-9" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="ndt-9" templateId="7024" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-9" templateId="11412" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-9" templateId="46004" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="ndt-10" activityId="Nap-Dau-Tuan" rewardMark="0" giftbagOrder="10" />
+      <ActiveCondition>
+        <Condition giftbagId="ndt-10" conditionIndex="0" conditionValue="1500000" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-10" conditionIndex="1" conditionValue="1500999" remain1="0" remain2="" />
+        <Condition giftbagId="ndt-10" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="ndt-10" templateId="8514" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-10" templateId="9525" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="ndt-10" templateId="11412" count="50" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="samset1" activityName="Aprimorar Arma I" activityType="2" activityChildType="0" getWay="0" desc="Colete itens para trocar por itens raros" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="4" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="samset1-1" activityId="samset1" rewardMark="0" giftbagOrder="1" />
+      <ActiveReward>
+        <Reward giftId="samset1-1" templateId="7018" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset1-1" templateId="7019" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset1-1" templateId="123311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="samset1-2" activityId="samset1" rewardMark="0" giftbagOrder="2" />
+      <ActiveReward>
+        <Reward giftId="samset1-2" templateId="7016" count="4" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset1-2" templateId="7018" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset1-2" templateId="123311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="samset1-3" activityId="samset1" rewardMark="0" giftbagOrder="3" />
+      <ActiveReward>
+        <Reward giftId="samset1-3" templateId="7018" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset1-3" templateId="7020" count="4" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset1-3" templateId="123311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="samset1-4" activityId="samset1" rewardMark="0" giftbagOrder="4" />
+      <ActiveReward>
+        <Reward giftId="samset1-4" templateId="7017" count="4" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset1-4" templateId="7018" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset1-4" templateId="123311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="samset2" activityName="Aprimorar Arma II" activityType="2" activityChildType="0" getWay="0" desc="Colete itens para trocar por itens raros" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="4" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="samset2-1" activityId="samset2" rewardMark="0" giftbagOrder="1" />
+      <ActiveReward>
+        <Reward giftId="samset2-1" templateId="7018" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset2-1" templateId="7022" count="4" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset2-1" templateId="123311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="samset2-2" activityId="samset2" rewardMark="0" giftbagOrder="2" />
+      <ActiveReward>
+        <Reward giftId="samset2-2" templateId="7018" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset2-2" templateId="7023" count="4" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset2-2" templateId="123311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="samset2-4" activityId="samset2" rewardMark="0" giftbagOrder="4" />
+      <ActiveReward>
+        <Reward giftId="samset2-4" templateId="7098" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset2-4" templateId="7209" count="4" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset2-4" templateId="123311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+      <Gift giftbagId="samset2-3" activityId="samset2" rewardMark="0" giftbagOrder="3" />
+      <ActiveReward>
+        <Reward giftId="samset2-3" templateId="7018" count="1" isBind="1" occupationOrSex="0" rewardType="1" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset2-3" templateId="7021" count="4" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+        <Reward giftId="samset2-3" templateId="123311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="0" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="tanvuong-online" activityName="Top Novo Rei Online" activityType="234" activityChildType="0" getWay="0" desc="" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="1" />
+    <ActiveGiftBag>
+      <Gift giftbagId="tanvuong-online-1" activityId="tanvuong-online" rewardMark="0" giftbagOrder="0" />
+      <ActiveCondition>
+        <Condition giftbagId="tanvuong-online-1" conditionIndex="0" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tanvuong-online-1" templateId="11163" count="500" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="tanvuong-online-1" templateId="11906" count="5" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="tanvuong-online-1" templateId="15080" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tanvuong-online-2" activityId="tanvuong-online" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="tanvuong-online-2" conditionIndex="0" conditionValue="2" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tanvuong-online-2" templateId="11163" count="400" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="tanvuong-online-2" templateId="11906" count="4" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="tanvuong-online-2" templateId="15139" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tanvuong-online-3" activityId="tanvuong-online" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="tanvuong-online-3" conditionIndex="0" conditionValue="3" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tanvuong-online-3" templateId="11163" count="300" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="tanvuong-online-3" templateId="11906" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="tanvuong-online-3" templateId="15108" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tanvuong-online-4" activityId="tanvuong-online" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="tanvuong-online-4" conditionIndex="0" conditionValue="4" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tanvuong-online-4" templateId="11163" count="200" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="tanvuong-online-4" templateId="11906" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="tanvuong-online-4" templateId="15097" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tanvuong-online-5" activityId="tanvuong-online" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="tanvuong-online-5" conditionIndex="0" conditionValue="5" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tanvuong-online-5" templateId="11163" count="100" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="tanvuong-online-5" templateId="11906" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="tanvuong-online-5" templateId="15096" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="Tieu-Dau-Tuan" activityName="Presente de Início de Semana" activityType="1" activityChildType="1" getWay="1" desc="Acumule {0} moedas gastas para receber recompensa" rewardDesc="0" beginTime="2023-10-16 00:00:00" beginShowTime="2023-10-16 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="tdt-1" activityId="Tieu-Dau-Tuan" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="tdt-1" conditionIndex="0" conditionValue="20000" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-1" conditionIndex="1" conditionValue="20999" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-1" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tdt-1" templateId="11744" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tdt-2" activityId="Tieu-Dau-Tuan" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="tdt-2" conditionIndex="0" conditionValue="30000" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-2" conditionIndex="1" conditionValue="30999" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-2" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tdt-2" templateId="11744" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tdt-3" activityId="Tieu-Dau-Tuan" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="tdt-3" conditionIndex="0" conditionValue="40000" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-3" conditionIndex="1" conditionValue="40999" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-3" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tdt-3" templateId="11744" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tdt-4" activityId="Tieu-Dau-Tuan" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="tdt-4" conditionIndex="0" conditionValue="50000" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-4" conditionIndex="1" conditionValue="50999" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-4" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tdt-4" templateId="11744" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tdt-5" activityId="Tieu-Dau-Tuan" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="tdt-5" conditionIndex="0" conditionValue="60000" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-5" conditionIndex="1" conditionValue="60999" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-5" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tdt-5" templateId="11744" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tdt-6" activityId="Tieu-Dau-Tuan" rewardMark="0" giftbagOrder="6" />
+      <ActiveCondition>
+        <Condition giftbagId="tdt-6" conditionIndex="0" conditionValue="70000" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-6" conditionIndex="1" conditionValue="70999" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-6" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tdt-6" templateId="11744" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tdt-7" activityId="Tieu-Dau-Tuan" rewardMark="0" giftbagOrder="7" />
+      <ActiveCondition>
+        <Condition giftbagId="tdt-7" conditionIndex="0" conditionValue="80000" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-7" conditionIndex="1" conditionValue="80999" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-7" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tdt-7" templateId="11744" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tdt-8" activityId="Tieu-Dau-Tuan" rewardMark="0" giftbagOrder="8" />
+      <ActiveCondition>
+        <Condition giftbagId="tdt-8" conditionIndex="0" conditionValue="90000" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-8" conditionIndex="1" conditionValue="90999" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-8" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tdt-8" templateId="11744" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tdt-9" activityId="Tieu-Dau-Tuan" rewardMark="0" giftbagOrder="9" />
+      <ActiveCondition>
+        <Condition giftbagId="tdt-9" conditionIndex="0" conditionValue="100000" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-9" conditionIndex="1" conditionValue="100999" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-9" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tdt-9" templateId="11744" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="tdt-10" activityId="Tieu-Dau-Tuan" rewardMark="0" giftbagOrder="10" />
+      <ActiveCondition>
+        <Condition giftbagId="tdt-10" conditionIndex="0" conditionValue="200000" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-10" conditionIndex="1" conditionValue="200999" remain1="0" remain2="" />
+        <Condition giftbagId="tdt-10" conditionIndex="2" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="tdt-10" templateId="11744" count="50" isBind="0" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="Toan-Dan-VIP" activityName="Todos são VIP" activityType="16" activityChildType="0" getWay="0" desc="Atinja VIP para receber recompensa" rewardDesc="VIP" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="1" remain2="2023-07-26 23:59:59" />
+    <ActiveGiftBag>
+      <Gift giftbagId="Toan-Dan-VIP-1" activityId="Toan-Dan-VIP" rewardMark="0" giftbagOrder="0" />
+      <ActiveCondition>
+        <Condition giftbagId="Toan-Dan-VIP-1" conditionIndex="0" conditionValue="1" remain1="1" remain2="" />
+        <Condition giftbagId="Toan-Dan-VIP-1" conditionIndex="3" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Toan-Dan-VIP-1" templateId="14011" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Toan-Dan-VIP-2" activityId="Toan-Dan-VIP" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="Toan-Dan-VIP-2" conditionIndex="0" conditionValue="2" remain1="1" remain2="" />
+        <Condition giftbagId="Toan-Dan-VIP-2" conditionIndex="3" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Toan-Dan-VIP-2" templateId="11018" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-2" templateId="11020" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-2" templateId="11024" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Toan-Dan-VIP-3" activityId="Toan-Dan-VIP" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="Toan-Dan-VIP-3" conditionIndex="0" conditionValue="3" remain1="1" remain2="" />
+        <Condition giftbagId="Toan-Dan-VIP-3" conditionIndex="3" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Toan-Dan-VIP-3" templateId="8314" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-3" templateId="313305" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Toan-Dan-VIP-4" activityId="Toan-Dan-VIP" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="Toan-Dan-VIP-4" conditionIndex="0" conditionValue="4" remain1="1" remain2="" />
+        <Condition giftbagId="Toan-Dan-VIP-4" conditionIndex="3" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Toan-Dan-VIP-4" templateId="9325" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-4" templateId="313311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Toan-Dan-VIP-9" activityId="Toan-Dan-VIP" rewardMark="0" giftbagOrder="8" />
+      <ActiveCondition>
+        <Condition giftbagId="Toan-Dan-VIP-9" conditionIndex="0" conditionValue="9" remain1="1" remain2="" />
+        <Condition giftbagId="Toan-Dan-VIP-9" conditionIndex="3" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Toan-Dan-VIP-9" templateId="46074" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-9" templateId="35160101" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Toan-Dan-VIP-5" activityId="Toan-Dan-VIP" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="Toan-Dan-VIP-5" conditionIndex="0" conditionValue="5" remain1="1" remain2="" />
+        <Condition giftbagId="Toan-Dan-VIP-5" conditionIndex="3" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Toan-Dan-VIP-5" templateId="8414" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-5" templateId="200537" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-5" templateId="201611" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Toan-Dan-VIP-6" activityId="Toan-Dan-VIP" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="Toan-Dan-VIP-6" conditionIndex="0" conditionValue="6" remain1="1" remain2="" />
+        <Condition giftbagId="Toan-Dan-VIP-6" conditionIndex="3" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Toan-Dan-VIP-6" templateId="17002" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-6" templateId="201612" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-6" templateId="313306" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Toan-Dan-VIP-7" activityId="Toan-Dan-VIP" rewardMark="0" giftbagOrder="6" />
+      <ActiveCondition>
+        <Condition giftbagId="Toan-Dan-VIP-7" conditionIndex="0" conditionValue="7" remain1="1" remain2="" />
+        <Condition giftbagId="Toan-Dan-VIP-7" conditionIndex="3" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Toan-Dan-VIP-7" templateId="14028" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-7" templateId="201613" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-7" templateId="313405" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Toan-Dan-VIP-8" activityId="Toan-Dan-VIP" rewardMark="0" giftbagOrder="7" />
+      <ActiveCondition>
+        <Condition giftbagId="Toan-Dan-VIP-8" conditionIndex="0" conditionValue="8" remain1="1" remain2="" />
+        <Condition giftbagId="Toan-Dan-VIP-8" conditionIndex="3" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Toan-Dan-VIP-8" templateId="201614" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-8" templateId="313411" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Toan-Dan-VIP-8" templateId="313412" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="TOP-Cap-Do-2" activityName="Top Nível" activityType="233" activityChildType="0" getWay="0" desc="" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="10000" />
+    <ActiveGiftBag>
+      <Gift giftbagId="Top-Cap-Do-2-1" activityId="TOP-Cap-Do-2" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Cap-Do-2-1" conditionIndex="0" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Cap-Do-2-1" templateId="8514" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-1" templateId="13440" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="8" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-1" templateId="100100" count="800" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Cap-Do-2-2" activityId="TOP-Cap-Do-2" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Cap-Do-2-2" conditionIndex="0" conditionValue="2" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Cap-Do-2-2" templateId="8414" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-2" templateId="13507" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="8" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-2" templateId="100100" count="600" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Cap-Do-2-3" activityId="TOP-Cap-Do-2" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Cap-Do-2-3" conditionIndex="0" conditionValue="3" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Cap-Do-2-3" templateId="8414" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-3" templateId="13506" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="8" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-3" templateId="100100" count="500" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Cap-Do-2-4" activityId="TOP-Cap-Do-2" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Cap-Do-2-4" conditionIndex="0" conditionValue="4" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Cap-Do-2-4" templateId="8314" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-4" templateId="100100" count="400" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Cap-Do-2-5" activityId="TOP-Cap-Do-2" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Cap-Do-2-5" conditionIndex="0" conditionValue="5" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Cap-Do-2-5" templateId="8314" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-5" templateId="100100" count="350" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Cap-Do-2-6" activityId="TOP-Cap-Do-2" rewardMark="0" giftbagOrder="6" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Cap-Do-2-6" conditionIndex="0" conditionValue="6" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Cap-Do-2-6" templateId="8214" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-6" templateId="100100" count="300" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Cap-Do-2-7" activityId="TOP-Cap-Do-2" rewardMark="0" giftbagOrder="7" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Cap-Do-2-7" conditionIndex="0" conditionValue="7" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Cap-Do-2-7" templateId="8214" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-7" templateId="100100" count="250" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Cap-Do-2-8" activityId="TOP-Cap-Do-2" rewardMark="0" giftbagOrder="8" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Cap-Do-2-8" conditionIndex="0" conditionValue="8" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Cap-Do-2-8" templateId="8114" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-8" templateId="100100" count="200" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Cap-Do-2-9" activityId="TOP-Cap-Do-2" rewardMark="0" giftbagOrder="9" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Cap-Do-2-9" conditionIndex="0" conditionValue="9" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Cap-Do-2-9" templateId="8114" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-9" templateId="100100" count="150" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Cap-Do-2-10" activityId="TOP-Cap-Do-2" rewardMark="0" giftbagOrder="10" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Cap-Do-2-10" conditionIndex="0" conditionValue="10" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Cap-Do-2-10" templateId="8114" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Cap-Do-2-10" templateId="100100" count="100" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="Top-Hap-Dan-2" activityName="Top Uso da Chave da Fortuna" activityType="237" activityChildType="0" getWay="0" desc="" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="1" />
+    <ActiveGiftBag>
+      <Gift giftbagId="Top-Hap-Dan-2-1" activityId="Top-Hap-Dan-2" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Hap-Dan-2-1" conditionIndex="0" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Hap-Dan-2-1" templateId="9422" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Hap-Dan-2-1" templateId="11160" count="500" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Hap-Dan-2-1" templateId="12656" count="500" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Hap-Dan-2-2" activityId="Top-Hap-Dan-2" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Hap-Dan-2-2" conditionIndex="0" conditionValue="2" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Hap-Dan-2-2" templateId="9322" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Hap-Dan-2-2" templateId="11160" count="400" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Hap-Dan-2-2" templateId="12656" count="400" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Hap-Dan-2-3" activityId="Top-Hap-Dan-2" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Hap-Dan-2-3" conditionIndex="0" conditionValue="3" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Hap-Dan-2-3" templateId="9322" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Hap-Dan-2-3" templateId="11160" count="300" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Hap-Dan-2-3" templateId="12656" count="300" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Hap-Dan-2-4" activityId="Top-Hap-Dan-2" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Hap-Dan-2-4" conditionIndex="0" conditionValue="4" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Hap-Dan-2-4" templateId="9222" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Hap-Dan-2-4" templateId="11160" count="200" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Hap-Dan-2-4" templateId="12656" count="200" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Top-Hap-Dan-2-5" activityId="Top-Hap-Dan-2" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="Top-Hap-Dan-2-5" conditionIndex="0" conditionValue="5" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Top-Hap-Dan-2-5" templateId="9222" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Hap-Dan-2-5" templateId="11160" count="100" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Top-Hap-Dan-2-5" templateId="12656" count="100" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="TOP-Luc-Chien" activityName="Top Poder de Combate" activityType="232" activityChildType="0" getWay="0" desc="" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="10000" />
+    <ActiveGiftBag>
+      <Gift giftbagId="TOP-Luc-Chien-1" activityId="TOP-Luc-Chien" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="TOP-Luc-Chien-1" conditionIndex="0" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TOP-Luc-Chien-1" templateId="7098" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-1" templateId="15032" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="8" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-1" templateId="11227716" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TOP-Luc-Chien-2" activityId="TOP-Luc-Chien" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="TOP-Luc-Chien-2" conditionIndex="0" conditionValue="2" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TOP-Luc-Chien-2" templateId="7209" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-2" templateId="15033" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="8" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-2" templateId="11227714" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TOP-Luc-Chien-3" activityId="TOP-Luc-Chien" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="TOP-Luc-Chien-3" conditionIndex="0" conditionValue="3" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TOP-Luc-Chien-3" templateId="7053" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-3" templateId="15034" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="8" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-3" templateId="11227712" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TOP-Luc-Chien-4" activityId="TOP-Luc-Chien" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="TOP-Luc-Chien-4" conditionIndex="0" conditionValue="4" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TOP-Luc-Chien-4" templateId="7037" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-4" templateId="11227711" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TOP-Luc-Chien-5" activityId="TOP-Luc-Chien" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="TOP-Luc-Chien-5" conditionIndex="0" conditionValue="5" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TOP-Luc-Chien-5" templateId="7037" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-5" templateId="11227711" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TOP-Luc-Chien-6" activityId="TOP-Luc-Chien" rewardMark="0" giftbagOrder="6" />
+      <ActiveCondition>
+        <Condition giftbagId="TOP-Luc-Chien-6" conditionIndex="0" conditionValue="6" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TOP-Luc-Chien-6" templateId="7015" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-6" templateId="11227710" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TOP-Luc-Chien-7" activityId="TOP-Luc-Chien" rewardMark="0" giftbagOrder="7" />
+      <ActiveCondition>
+        <Condition giftbagId="TOP-Luc-Chien-7" conditionIndex="0" conditionValue="7" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TOP-Luc-Chien-7" templateId="7015" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-7" templateId="11227710" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TOP-Luc-Chien-8" activityId="TOP-Luc-Chien" rewardMark="0" giftbagOrder="8" />
+      <ActiveCondition>
+        <Condition giftbagId="TOP-Luc-Chien-8" conditionIndex="0" conditionValue="8" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TOP-Luc-Chien-8" templateId="7015" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-8" templateId="11227710" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TOP-Luc-Chien-9" activityId="TOP-Luc-Chien" rewardMark="0" giftbagOrder="9" />
+      <ActiveCondition>
+        <Condition giftbagId="TOP-Luc-Chien-9" conditionIndex="0" conditionValue="9" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TOP-Luc-Chien-9" templateId="7015" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-9" templateId="11227710" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TOP-Luc-Chien-10" activityId="TOP-Luc-Chien" rewardMark="0" giftbagOrder="10" />
+      <ActiveCondition>
+        <Condition giftbagId="TOP-Luc-Chien-10" conditionIndex="0" conditionValue="10" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TOP-Luc-Chien-10" templateId="7015" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TOP-Luc-Chien-10" templateId="11227710" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="topwinguild" activityName="Top Vitórias na Guerra de Aliança" activityType="236" activityChildType="0" getWay="0" desc="" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="1" />
+    <ActiveGiftBag>
+      <Gift giftbagId="topwinguild-1" activityId="topwinguild" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="topwinguild-1" conditionIndex="0" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="topwinguild-1" templateId="50505" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="10" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="topwinguild-1" templateId="100100" count="500" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="topwinguild-1" templateId="1120637" count="1000" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="topwinguild-2" activityId="topwinguild" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="topwinguild-2" conditionIndex="0" conditionValue="2" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="topwinguild-2" templateId="50503" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="10" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="topwinguild-2" templateId="100100" count="400" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="topwinguild-2" templateId="1120637" count="800" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="topwinguild-3" activityId="topwinguild" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="topwinguild-3" conditionIndex="0" conditionValue="3" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="topwinguild-3" templateId="50501" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="10" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="topwinguild-3" templateId="100100" count="300" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="topwinguild-3" templateId="1120637" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="topwinguild-4" activityId="topwinguild" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="topwinguild-4" conditionIndex="0" conditionValue="4" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="topwinguild-4" templateId="100100" count="200" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="topwinguild-4" templateId="201105" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="topwinguild-4" templateId="1120637" count="600" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="topwinguild-5" activityId="topwinguild" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="topwinguild-5" conditionIndex="0" conditionValue="5" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="topwinguild-5" templateId="100100" count="100" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="topwinguild-5" templateId="201105" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="topwinguild-5" templateId="1120637" count="300" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="TVEXP1" activityName="Novo Rei do Nível" activityType="239" activityChildType="0" getWay="0" desc="" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="100" />
+    <ActiveGiftBag>
+      <Gift giftbagId="TVEXP1-1" activityId="TVEXP1" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="TVEXP1-1" conditionIndex="0" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TVEXP1-1" templateId="13922" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVEXP1-1" templateId="100100" count="3000" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVEXP1-1" templateId="313505" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TVEXP1-2" activityId="TVEXP1" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="TVEXP1-2" conditionIndex="0" conditionValue="2" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TVEXP1-2" templateId="13924" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVEXP1-2" templateId="100100" count="2500" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVEXP1-2" templateId="313505" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TVEXP1-3" activityId="TVEXP1" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="TVEXP1-3" conditionIndex="0" conditionValue="3" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TVEXP1-3" templateId="13925" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVEXP1-3" templateId="100100" count="2000" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVEXP1-3" templateId="313411" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TVEXP1-5" activityId="TVEXP1" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="TVEXP1-5" conditionIndex="0" conditionValue="5" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TVEXP1-5" templateId="50501" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVEXP1-5" templateId="100100" count="1500" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVEXP1-5" templateId="313411" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TVEXP1-4" activityId="TVEXP1" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="TVEXP1-4" conditionIndex="0" conditionValue="4" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TVEXP1-4" templateId="13926" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="7" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVEXP1-4" templateId="100100" count="1500" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVEXP1-4" templateId="313411" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="TVLC1" activityName="Novo Rei do Poder de Combate" activityType="238" activityChildType="0" getWay="0" desc="" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="100" />
+    <ActiveGiftBag>
+      <Gift giftbagId="TVLC1-1" activityId="TVLC1" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="TVLC1-1" conditionIndex="0" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TVLC1-1" templateId="7199" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVLC1-1" templateId="11188" count="200" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVLC1-1" templateId="12656" count="1000" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TVLC1-2" activityId="TVLC1" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="TVLC1-2" conditionIndex="0" conditionValue="2" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TVLC1-2" templateId="7181" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVLC1-2" templateId="11188" count="150" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVLC1-2" templateId="12656" count="900" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TVLC1-3" activityId="TVLC1" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="TVLC1-3" conditionIndex="0" conditionValue="3" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TVLC1-3" templateId="7067" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVLC1-3" templateId="11188" count="100" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVLC1-3" templateId="12656" count="800" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TVLC1-4" activityId="TVLC1" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="TVLC1-4" conditionIndex="0" conditionValue="4" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TVLC1-4" templateId="7098" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVLC1-4" templateId="11188" count="70" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVLC1-4" templateId="12656" count="700" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="TVLC1-5" activityId="TVLC1" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="TVLC1-5" conditionIndex="0" conditionValue="5" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="TVLC1-5" templateId="7098" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVLC1-5" templateId="11188" count="70" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="TVLC1-5" templateId="12656" count="600" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="Vua-Cuong-Hoa" activityName="Rei do Aprimoramento" activityType="15" activityChildType="2" getWay="0" desc="Ao atingir o nível de aprimoramento correspondente, será recompensado" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="Vua-Cuong-Hoa-1" activityId="Vua-Cuong-Hoa" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Cuong-Hoa-1" conditionIndex="0" conditionValue="5" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Cuong-Hoa-1" templateId="11560" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Cuong-Hoa-1" templateId="11561" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Cuong-Hoa-1" templateId="11562" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Cuong-Hoa-2" activityId="Vua-Cuong-Hoa" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Cuong-Hoa-2" conditionIndex="0" conditionValue="8" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Cuong-Hoa-2" templateId="11560" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Cuong-Hoa-2" templateId="11561" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Cuong-Hoa-2" templateId="11562" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Cuong-Hoa-3" activityId="Vua-Cuong-Hoa" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Cuong-Hoa-3" conditionIndex="0" conditionValue="12" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Cuong-Hoa-3" templateId="11150" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Cuong-Hoa-3" templateId="11904" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Cuong-Hoa-3" templateId="40003" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="Vua-Luc-Chien" activityName="Rei do Poder de Combate" activityType="15" activityChildType="4" getWay="0" desc="Ao atingir o poder de combate correspondente, será recompensado" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="lc-100000" activityId="Vua-Luc-Chien" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="lc-100000" conditionIndex="0" conditionValue="100000" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lc-100000" templateId="11150" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lc-100000" templateId="11917" count="5" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lc-100000" templateId="100100" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="lc-200000" activityId="Vua-Luc-Chien" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="lc-200000" conditionIndex="0" conditionValue="200000" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lc-200000" templateId="11150" count="2" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lc-200000" templateId="11917" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lc-200000" templateId="100100" count="60" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="lc-400000" activityId="Vua-Luc-Chien" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="lc-400000" conditionIndex="0" conditionValue="400000" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lc-400000" templateId="11150" count="3" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lc-400000" templateId="11917" count="15" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lc-400000" templateId="100100" count="90" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="lc-600000" activityId="Vua-Luc-Chien" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="lc-600000" conditionIndex="0" conditionValue="600000" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lc-600000" templateId="11150" count="4" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lc-600000" templateId="11917" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lc-600000" templateId="100100" count="120" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="lc-800000" activityId="Vua-Luc-Chien" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="lc-800000" conditionIndex="0" conditionValue="800000" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lc-800000" templateId="11150" count="5" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lc-800000" templateId="11917" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lc-800000" templateId="100100" count="150" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="lc-1000000" activityId="Vua-Luc-Chien" rewardMark="0" giftbagOrder="6" />
+      <ActiveCondition>
+        <Condition giftbagId="lc-1000000" conditionIndex="0" conditionValue="1000000" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lc-1000000" templateId="11150" count="6" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lc-1000000" templateId="11917" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lc-1000000" templateId="100100" count="180" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="Vua-Nap-Xu" activityName="Rei da Recarga" activityType="61" activityChildType="0" getWay="0" desc="" rewardDesc="0" beginTime="2023-10-28 00:00:00" beginShowTime="2023-10-28 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="50000" />
+    <ActiveGiftBag>
+      <Gift giftbagId="Vua-Nap-Xu-1" activityId="Vua-Nap-Xu" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Nap-Xu-1" conditionIndex="0" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Nap-Xu-1" templateId="334103" count="100" isBind="0" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Nap-Xu-1" templateId="35150101" count="1" isBind="0" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Nap-Xu-2" activityId="Vua-Nap-Xu" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Nap-Xu-2" conditionIndex="0" conditionValue="2" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Nap-Xu-2" templateId="334103" count="80" isBind="0" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Nap-Xu-2" templateId="35150301" count="1" isBind="0" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Nap-Xu-3" activityId="Vua-Nap-Xu" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Nap-Xu-3" conditionIndex="0" conditionValue="3" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Nap-Xu-3" templateId="313405" count="1" isBind="0" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Nap-Xu-3" templateId="334103" count="50" isBind="0" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Nap-Xu-4" activityId="Vua-Nap-Xu" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Nap-Xu-4" conditionIndex="0" conditionValue="4" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Nap-Xu-4" templateId="313311" count="1" isBind="0" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Nap-Xu-4" templateId="334103" count="50" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Nap-Xu-5" activityId="Vua-Nap-Xu" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Nap-Xu-5" conditionIndex="0" conditionValue="5" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Nap-Xu-5" templateId="313311" count="1" isBind="0" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Nap-Xu-5" templateId="334103" count="50" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Nap-Xu-6" activityId="Vua-Nap-Xu" rewardMark="0" giftbagOrder="6" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Nap-Xu-6" conditionIndex="0" conditionValue="6" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Nap-Xu-6" templateId="313311" count="1" isBind="0" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Nap-Xu-6" templateId="334103" count="50" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Nap-Xu-7" activityId="Vua-Nap-Xu" rewardMark="0" giftbagOrder="7" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Nap-Xu-7" conditionIndex="0" conditionValue="7" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Nap-Xu-7" templateId="313311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Nap-Xu-7" templateId="334103" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Nap-Xu-8" activityId="Vua-Nap-Xu" rewardMark="0" giftbagOrder="8" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Nap-Xu-8" conditionIndex="0" conditionValue="8" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Nap-Xu-8" templateId="313311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Nap-Xu-8" templateId="334103" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Nap-Xu-9" activityId="Vua-Nap-Xu" rewardMark="0" giftbagOrder="9" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Nap-Xu-9" conditionIndex="0" conditionValue="9" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Nap-Xu-9" templateId="313311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Nap-Xu-9" templateId="334103" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Nap-Xu-10" activityId="Vua-Nap-Xu" rewardMark="0" giftbagOrder="10" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Nap-Xu-10" conditionIndex="0" conditionValue="10" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Nap-Xu-10" templateId="313311" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Nap-Xu-10" templateId="334103" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="Vua-Tang-Cap" activityName="Rei da Subida de Nível" activityType="15" activityChildType="1" getWay="0" desc="Ao atingir o nível correspondente, será recompensado" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="lv-15" activityId="Vua-Tang-Cap" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="lv-15" conditionIndex="0" conditionValue="15" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lv-15" templateId="11024" count="5" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lv-15" templateId="123634" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="lv-20" activityId="Vua-Tang-Cap" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="lv-20" conditionIndex="0" conditionValue="20" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lv-20" templateId="11024" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lv-20" templateId="122712" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="lv-25" activityId="Vua-Tang-Cap" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="lv-25" conditionIndex="0" conditionValue="25" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lv-25" templateId="11024" count="15" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lv-25" templateId="60000099" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="lv-30" activityId="Vua-Tang-Cap" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="lv-30" conditionIndex="0" conditionValue="30" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lv-30" templateId="11024" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lv-30" templateId="60000100" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="lv-35" activityId="Vua-Tang-Cap" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="lv-35" conditionIndex="0" conditionValue="35" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lv-35" templateId="40003" count="5" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lv-35" templateId="60000101" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="lv-40" activityId="Vua-Tang-Cap" rewardMark="0" giftbagOrder="6" />
+      <ActiveCondition>
+        <Condition giftbagId="lv-40" conditionIndex="0" conditionValue="40" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lv-40" templateId="40003" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lv-40" templateId="60000102" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="lv-45" activityId="Vua-Tang-Cap" rewardMark="0" giftbagOrder="7" />
+      <ActiveCondition>
+        <Condition giftbagId="lv-45" conditionIndex="0" conditionValue="45" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lv-45" templateId="40003" count="15" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lv-45" templateId="60000103" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="lv-50" activityId="Vua-Tang-Cap" rewardMark="0" giftbagOrder="8" />
+      <ActiveCondition>
+        <Condition giftbagId="lv-50" conditionIndex="0" conditionValue="50" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="lv-50" templateId="40003" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="lv-50" templateId="60000104" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="Vua-Tien-Hoa" activityName="Rei da Evolução de Pet" activityType="15" activityChildType="11" getWay="0" desc="Ao atingir a evolução de pet correspondente, será recompensado" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="" />
+    <ActiveGiftBag>
+      <Gift giftbagId="th-10" activityId="Vua-Tien-Hoa" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="th-10" conditionIndex="0" conditionValue="10" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="th-10" templateId="11162" count="5" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="th-10" templateId="11163" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="th-10" templateId="201567" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="th-20" activityId="Vua-Tien-Hoa" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="th-20" conditionIndex="0" conditionValue="20" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="th-20" templateId="11162" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="th-20" templateId="11163" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="th-20" templateId="201567" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="th-30" activityId="Vua-Tien-Hoa" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="th-30" conditionIndex="0" conditionValue="30" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="th-30" templateId="11162" count="15" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="th-30" templateId="11163" count="40" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="th-30" templateId="201567" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="th-40" activityId="Vua-Tien-Hoa" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="th-40" conditionIndex="0" conditionValue="40" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="th-40" templateId="11162" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="th-40" templateId="11163" count="50" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="th-40" templateId="201567" count="40" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="th-50" activityId="Vua-Tien-Hoa" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="th-50" conditionIndex="0" conditionValue="50" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="th-50" templateId="11162" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="th-50" templateId="11163" count="60" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="th-50" templateId="201567" count="50" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="Vua-Tieu-Xu" activityName="Rei do Gasto de Moedas" activityType="12" activityChildType="0" getWay="0" desc="" rewardDesc="0" beginTime="2023-10-28 00:00:00" beginShowTime="2023-10-28 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="50000" />
+    <ActiveGiftBag>
+      <Gift giftbagId="Vua-Tieu-Xu-1" activityId="Vua-Tieu-Xu" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Tieu-Xu-1" conditionIndex="0" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Tieu-Xu-1" templateId="11163" count="2000" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Tieu-Xu-1" templateId="313406" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Tieu-Xu-2" activityId="Vua-Tieu-Xu" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Tieu-Xu-2" conditionIndex="0" conditionValue="2" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Tieu-Xu-2" templateId="11163" count="1500" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Tieu-Xu-2" templateId="313312" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Tieu-Xu-3" activityId="Vua-Tieu-Xu" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Tieu-Xu-3" conditionIndex="0" conditionValue="3" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Tieu-Xu-3" templateId="11163" count="1200" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Tieu-Xu-3" templateId="313312" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Tieu-Xu-4" activityId="Vua-Tieu-Xu" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Tieu-Xu-4" conditionIndex="0" conditionValue="4" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Tieu-Xu-4" templateId="11163" count="1000" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Tieu-Xu-4" templateId="313312" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Tieu-Xu-5" activityId="Vua-Tieu-Xu" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Tieu-Xu-5" conditionIndex="0" conditionValue="5" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Tieu-Xu-5" templateId="11163" count="1000" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Tieu-Xu-5" templateId="313312" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Tieu-Xu-6" activityId="Vua-Tieu-Xu" rewardMark="0" giftbagOrder="6" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Tieu-Xu-6" conditionIndex="0" conditionValue="6" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Tieu-Xu-6" templateId="11163" count="1000" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Tieu-Xu-6" templateId="313312" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Tieu-Xu-7" activityId="Vua-Tieu-Xu" rewardMark="0" giftbagOrder="7" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Tieu-Xu-7" conditionIndex="0" conditionValue="7" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Tieu-Xu-7" templateId="11163" count="700" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Tieu-Xu-7" templateId="313312" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Tieu-Xu-8" activityId="Vua-Tieu-Xu" rewardMark="0" giftbagOrder="8" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Tieu-Xu-8" conditionIndex="0" conditionValue="8" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Tieu-Xu-8" templateId="11163" count="700" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Tieu-Xu-8" templateId="313312" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Tieu-Xu-9" activityId="Vua-Tieu-Xu" rewardMark="0" giftbagOrder="9" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Tieu-Xu-9" conditionIndex="0" conditionValue="9" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Tieu-Xu-9" templateId="11163" count="700" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Tieu-Xu-9" templateId="313312" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="Vua-Tieu-Xu-10" activityId="Vua-Tieu-Xu" rewardMark="0" giftbagOrder="10" />
+      <ActiveCondition>
+        <Condition giftbagId="Vua-Tieu-Xu-10" conditionIndex="0" conditionValue="10" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="Vua-Tieu-Xu-10" templateId="11163" count="700" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="Vua-Tieu-Xu-10" templateId="313312" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+  <ActiveInfo>
+    <Activity activityId="vuotpb-rah" activityName="Top Vencendo GAH" activityType="235" activityChildType="0" getWay="0" desc="" rewardDesc="0" beginTime="2022-06-05 00:00:00" beginShowTime="2022-06-05 00:00:00" endTime="2050-06-05 00:00:00" endShowTime="2050-06-05 00:00:00" icon="3" isContinue="0" status="1" remain1="0" remain2="1" />
+    <ActiveGiftBag>
+      <Gift giftbagId="vuotpb-rah-1" activityId="vuotpb-rah" rewardMark="0" giftbagOrder="1" />
+      <ActiveCondition>
+        <Condition giftbagId="vuotpb-rah-1" conditionIndex="0" conditionValue="1" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="vuotpb-rah-1" templateId="11150" count="50" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="vuotpb-rah-1" templateId="11188" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="vuotpb-rah-1" templateId="15136" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="8" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="vuotpb-rah-2" activityId="vuotpb-rah" rewardMark="0" giftbagOrder="2" />
+      <ActiveCondition>
+        <Condition giftbagId="vuotpb-rah-2" conditionIndex="0" conditionValue="2" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="vuotpb-rah-2" templateId="11150" count="40" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="vuotpb-rah-2" templateId="11188" count="25" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="vuotpb-rah-2" templateId="15139" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="8" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="vuotpb-rah-3" activityId="vuotpb-rah" rewardMark="0" giftbagOrder="3" />
+      <ActiveCondition>
+        <Condition giftbagId="vuotpb-rah-3" conditionIndex="0" conditionValue="3" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="vuotpb-rah-3" templateId="11150" count="30" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="vuotpb-rah-3" templateId="11188" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="vuotpb-rah-3" templateId="15063" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="8" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="vuotpb-rah-4" activityId="vuotpb-rah" rewardMark="0" giftbagOrder="4" />
+      <ActiveCondition>
+        <Condition giftbagId="vuotpb-rah-4" conditionIndex="0" conditionValue="4" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="vuotpb-rah-4" templateId="11150" count="20" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="vuotpb-rah-4" templateId="11188" count="15" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="vuotpb-rah-4" templateId="11689" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+      <Gift giftbagId="vuotpb-rah-5" activityId="vuotpb-rah" rewardMark="0" giftbagOrder="5" />
+      <ActiveCondition>
+        <Condition giftbagId="vuotpb-rah-5" conditionIndex="0" conditionValue="5" remain1="0" remain2="" />
+      </ActiveCondition>
+      <ActiveReward>
+        <Reward giftId="vuotpb-rah-5" templateId="11150" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="vuotpb-rah-5" templateId="11188" count="10" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+        <Reward giftId="vuotpb-rah-5" templateId="11689" count="1" isBind="1" occupationOrSex="0" rewardType="0" validDate="0" property="0,0,0,0,0,0,0,0,0" remain1="" />
+      </ActiveReward>
+    </ActiveGiftBag>
+  </ActiveInfo>
+</Result>

@@ -1,0 +1,21 @@
+# Configuração do Torneio Elite — preencher pelo usuário
+# Horários de abertura/fechamento dos botões admin (exemplo):
+EliteOpenTime=19:30
+EliteCloseTime=21:00
+
+# Prêmios por posição (exemplo — corrigir com valores reais):
+EliteAward_16=1
+EliteAward_8=5
+EliteAward_4=10
+EliteAward_2=50
+EliteAward_1=100
+
+# Configuração de bot autocorrigida:
+EliteBotEnabled=true
+EliteBotAggressive=true
+EliteBotAutoCurar=true
+EliteBotAutoGelar=true
+
+# Recargas automáticas ao logar (exemplo):
+LoginRechargeEnabled=true
+LoginRechargeAmount=100

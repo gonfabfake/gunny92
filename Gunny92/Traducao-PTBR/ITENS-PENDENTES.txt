@@ -1,0 +1,283 @@
+# 281 ITENS AINDA EM VIETNAMA/TURCO - para traducao manual
+TemplateID	Nome atual
+6637	Háo Hức
+8703	Tinh xảo+7
+8803	Tinh xảo+8
+10618	Miễn Kháng
+10641	Lưới Bắt Bọ
+11962	Trái Tim Đứa Trẻ
+12246	Thuốc Tăng Tư Chất
+12249	Phỉ Thúy
+12253	Sách Nguyên Tố_Tổ Kiến Lửa
+12255	Sách Nguyên Tố_Phế Tích Thành Gà
+12256	Sách Nguyên Tố_Bộ Lạc Tà Thần
+12717	Cỗ Máy Thời Gian
+12790	Kính Bảo Hộ
+20021	Cờ Bồ Đào Nha EURO 2016
+20029	Cờ Bắc Ailen EURO 2016
+30120	Vuốt Phượng Hoàng
+46029	Kỵ Sĩ Bí Đỏ
+46045	Chị Đại Thu Hút
+46054	Sắc Hồng Dịu Dàng
+46082	Thẻ Tái Xuất Giang Hồ
+46135	Thẻ Đỉnh Cao Tuyệt Đối
+46136	Thẻ Một Bước Lên Mây
+46137	Thẻ Vạn Người Khó Đỡ
+46138	Thẻ Thể Hiện Tài Năng
+46188	Tết Mậu Tuất 
+46246	Ủy Viên Cà Khịa
+46287	Gà Con Nổi Loạn
+46294	Tù Trưởng Bộ Lạc
+46296	Kẻ Diệt Rồng
+46299	Đời Chẳng Sợ Ai
+46304	Thuyền Trưởng Hải Tặc
+46321	Cắp Sách Đến Trường
+46322	Rước Đèn Trung Thu
+46373	Thần Thái Kẻ Mạnh
+46374	Đỉnh Cao Tối Thượng
+46389	Người Tiền Sử
+46392	Đi Rừng Kiểu Gunny
+46421	Thẻ Vua Lựu Đạn Raon
+46422	Thẻ Tà Thần Hồi Sinh
+46424	Thẻ Tướng Diệt Rồng
+46448	Thẻ Danh Nổi Như Cồn
+46449	Thẻ Thanh Danh Vang Dội
+46450	Thẻ Tiếng Tăm Lẫy Lừng
+46452	Thẻ Đồng Tâm Hiệp Lực
+46456	Thẻ Hưng Thịnh
+46459	Tuyết Trắng Xứ Gà
+50307	Huy Hiệu Tư Lệnh
+70366	SUPER-Thương cổ* 
+102001	Đạo cụ Vũ Khí - Super
+114405	Gói đồ mặn
+114407	Gói bột bánh dẻo
+122013	Công Thành Danh Toại
+122018	Vạn Sự Như Ý
+122030	Túi quà tiềm ẩn
+122031	Túi quà đẳng cấp
+122088	Túi quà Cảm ơn mẹ
+122131	Túi quà dưa hấu ướp lạnh
+122143	Túi quà nguyên liệu 20.10
+122150	Túi quà nguyên liệu 20.11
+122152	Quà tặng Thần Binh 2
+122173	Túi Quà Nguyên liệu Giáng Sinh 2015
+122220	Túi quà Đại Tiệc Aniversário 7
+122246	Túi quà EURO 2016(thắng)
+122261	Túi Quà Đại Chiến 7 Thành Phố
+122277	Túi quà Khai Giảng 2016
+122305	Túi quà Bộ Lạc Gà
+122355	Túi quà Đinh Dậu
+122392	Phụ kiện thời trang Anos thơ - Tùy chọn
+122416	Phụ kiện Cuồng Nhiệt 1 (Nữ)
+122417	Phụ kiện Cuồng Nhiệt 2 (Nữ)
+122432	Quà Tề Thiên
+122447	Quà Tưng Bừng
+122454	Túi quà Thẻ bài Đấu Trường Dũng Sĩ - Bạc
+122455	Túi quà Thẻ bài Đấu Trường Dũng Sĩ - Vàng
+122459	Túi quà Trăng Rằm
+122463	Túi quà Trăng Hạ Huyền
+122468	Phụ kiện Du Hành Vũ Trụ
+122470	Túi quà Phụ Nữ 2017 (Nữ)
+122480	Túi quà đột biến (nữ)
+122501	Túi quà Phụ kiện Trò chuyện vui vẻ
+122505	Túi quà Tết Đoàn Tụ
+122506	Túi quà Tết Sum Vầy
+122508	Túi quà Trăm Hoa Đua Nở
+122513	Túi quà 8.3.2018 (Nữ)
+122528	Quà Miếu Thần
+122565	Đội tuyển Ả Rập Xê Út chiến bại
+122577	Đội tuyển Peru chiến bại
+122591	Đội tuyển Tunisia chiến bại
+122595	Đội tuyển Ba Lan chiến bại
+122602	Đội tuyển Iran chiến bại
+122618	Đội tuyển Ả Rập Xê Út chiến thắng
+122633	Bộ thẻ Thần Vực - Bạc
+122649	Đội tuyển Senegal chiến bại
+122668	Túi Quà Nhật Bản - 03/07 - Xu Khóa
+122672	Túi Quà Thụy Điển-03/07-Xu Khóa
+122698	Đội tuyển Uruguay chiến bại
+122710	Túi quà Vật tổ
+122741	Túi Quà Tăng Vật Tổ
+122751	Túi Quà Phụ Kiện - Truyện Tranh Kinh Điển (1)
+122752	Túi Quà Phụ Kiện - Truyện Tranh Kinh Điển (2)
+122753	Túi Quà Phụ Kiện - Hoạt Hình Kinh Điển (1)
+122754	Túi Quà Phụ Kiện - Hoạt Hình Kinh Điển (2)
+122759	Quà Khắp Chốn Tưng Bừng
+122761	Túi Quà Tựu Trường 2018
+122778	Túi Quà CODE VIP Cộng Đồng WebGame Gunny
+122784	Túi Quà Bộ Thời Trang Haloween (Nữ)
+122788	Túi Quà Mừng Ngày Phụ Nữ
+122794	Túi Quà Phụ Kiện Thần Tượng - Đầy đủ
+122795	Túi Quà Phụ Kiện Oai Phong - Đầy đủ
+122799	Quà Mừng Chiến Thắng Việt Nam vs Malaysia
+122800	Quà Thời Trang Hoàng Bào (Nữ)
+122818	Quà Bồi Dưỡng
+122824	Quà Tết Kỉ Hợi
+122859	Quà Online Giờ Vàng
+122861	Túi Quà Halloween (Nữ)
+122884	Trống Lắc
+122910	Bộ Lạc
+122915	Khống Chế
+122931	Túi Quà Cánh Cự Giải
+122957	Túi Quà Cánh Xử Nữ
+122976	Túi Quà Giờ Vàng
+122986	Quà Thách Thức Dũng Sĩ
+123028	Triều Tiên-16/01
+123046	Thẻ Ước Nguyện
+123065	Túi Quà Giỗ Tổ Hùng Vương
+123069	Dưa Hấu
+123077	Bộ Thời Trang Y Tá Tận Tụy
+123080	Chim Cánh Cụt
+123107	Trái Sầu Riêng
+123110	Túi Fragmento Chiến Kỹ
+123118	Túi PK Cuộc Sống Muôn Màu 1
+123119	Túi PK Cuộc Sống Muôn Màu 2
+123126	Dưa Hấu Thần Kỳ
+123171	Hữu Tuấn 436 | Đại Ngọc 437
+123172	Sơn Nguyên 480 | N.Tiến 481
+123190	VĐ-Hữu Tuấn 436 | Đại Ngọc 437
+123198	TK3-Hữu Tuấn 436 | Đại Ngọc 437
+123208	Ngọc Thố
+123227	X.Thiệm 566 | Lâm Vũ 567
+123249	Du Hành Cổ Tích (Nữ)
+123295	Sơn Nguyên 725 | Nguyễn Tiến 726
+123306	Xí Muội
+123318	Gấu Nâu
+123331	Lì Xì Tân Sửu
+123339	Mặt Nạ Bộ Lạc
+123344	Cẩm Chướng Đỏ
+123355	Kẹo Mềm
+123363	Nguyễn Tiến 798
+123382	AE★Gàthần | Gà Teen
+123392	Bộ Thời Trang Mỵ Nương
+123429	Chân Pháo Nghịch Thiên
+123431	Túi Thời Trang Truyền Thuyết (Nữ)
+123437	−Đảo♥Gà™− | Gà Thần Long
+123440	Ống Ngắm
+123446	Xí Muội Đào
+123461	Gạo Nếp
+123463	Bánh Ú Hảo Hạng
+123508	Cánh Diều
+123521	Hoa Cẩm Chướng
+123547	Túi Quà 20/10/2021 (Nữ)
+123551	Bài Kiểm Tra
+123566	Quà Mừng Bạn Cũ Trở Về 1
+123567	Quà Mừng Bạn Cũ Trở Về 2
+123573	Dụng Cụ Học Tập
+123594	Gói Quà Sưởi Ấm cùng GunnyPC
+123602	Xuân Tiến + Trọng Tư
+123618	Bộ Thời Trang Xuân Sớm - Phát Tài
+170019	Bạch Hổ tinh thạch
+170020	Túi nước kinh nghiệm
+170055	Manual nhanh nhẹn
+170061	Huy chương "Bất"
+170062	Huy chương "Khả"
+170063	Huy chương "Chiến"
+170064	Huy chương "Bại"
+170129	Quà tặng lồng đèn trung thu
+200017	Túi châu báu phòng thủ
+200084	Túi Anel chữ P nhỏ
+200085	Túi Anel chữ P lớn
+200086	hộp thẻ thần bí Bộ lạc tà thần
+200098	Cúp gắn kết
+200102	Dế con
+200129	Trứng gà con phẫn nộ
+200130	Món quà đền ơn gà con
+200133	Tranh thủy mặc
+200134	Dưa hấu thần
+200157	Túi quà mừng độc lập
+200287	Máy ảnh
+200289	Bầu trời cao rộng
+200290	Nguyên tố "Thần"
+200358	Manual "Địa Lợi"
+200359	Manual "Thiên Thời" 
+200361	Hữu Hồn Ngọc
+200364	Fragmento ngọc lạ
+200449	Túi quà S châu báu thuộc tính
+200456	Túi quà tổng hợp
+200504	Túi quà ngày Phụ Nữ (nữ)
+200546	Mật tịch samurai (S)
+200582	Giọt mưa bụi
+200587	sách đạo chích
+200826	Túi quà lễ kỉ niệm
+200827	Baú lễ kỉ niệm
+200898	Đèn cầy
+201006	Túi quà Chiến hồn đơn (nhỏ)
+201007	Túi quà Chiến hồn đơn (vừa)
+201008	Túi quà Chiến hồn đơn (lớn)
+201067	Bọt bong bóng
+201364	Cần cù
+201444	Vở
+201599	Nhà thầu tạc tượng 
+201603	Thẻ Bối Rối
+201707	Điện Nước Đầy Đủ
+312001	Châu báu phòng thủ
+406001	Tiểu Hồ Ly
+406002	Quỷ Nhỏ
+406005	Heo Hồng Dễ Thương
+406006	Niềm Vui Hân Hoan
+406007	Suối Tiên Lãng Mạn
+406008	Tinh Nghịch
+406009	Sức Mạnh Hỏa Khuyển
+408001	Đấu Trường Định Mệnh
+408002	Thời Khắc Cuối Cùng
+408006	Mũ Nồi Xanh
+408008	Mối Duyên Gặp Gỡ
+1120631	Thùng Dầu Robot
+1120636	Túi Áo Bé Nấm
+1122186	Rút Thần Hộ Mệnh x1 (Sơ Cấp)
+1122187	Rút Thần Hộ Mệnh x1 (Cao cấp)
+1122399	Châu Báu Thuộc Tính Lv15
+1122403	Quà Kỳ Nghỉ Vui Vẻ
+1122648	Thưởng Thử Nghiệm
+1122731	Xu Nhà Thám Hiểm (Nhỏ)
+1122745	Quà Nạp Lần Đầu-TK (Rộng)
+1122746	Quà Nạp Lần Đầu-Tuần (Rộng)
+1122747	Quà Nạp Lần Đầu-Tháng (Rộng)
+1122780	Baú Vượt Ải Phó Bản LSV (Ác Mộng)
+1122847	Quà Quỹ Phúc Lợi
+1123003	Xăm Thượng Thượng
+1123024	Quà Bảo Vệ Nông Trại (Thắng Hiểm) Lv1
+1123025	Quà Bảo Vệ Nông Trại (Thắng Hiểm) Lv2
+1123026	Quà Bảo Vệ Nông Trại (Thắng Hiểm) Lv3
+1123027	Quà Bảo Vệ Nông Trại (Thắng Hiểm) Lv4
+1123028	Quà Bảo Vệ Nông Trại (Thắng Nhỏ) Lv1
+1123029	Quà Bảo Vệ Nông Trại (Thắng Nhỏ) Lv2
+1123030	Quà Bảo Vệ Nông Trại (Thắng Nhỏ) Lv3
+1123031	Quà Bảo Vệ Nông Trại (Thắng Nhỏ) Lv4
+1123032	Quà Bảo Vệ Nông Trại (Thắng Lợi) Lv1
+1123033	Quà Bảo Vệ Nông Trại (Thắng Lợi) Lv2
+1123034	Quà Bảo Vệ Nông Trại (Thắng Lợi) Lv3
+1123035	Quà Bảo Vệ Nông Trại (Thắng Lợi) Lv4
+1123036	Quà Bảo Vệ Nông Trại (Thắng Lớn) Lv1
+1123037	Quà Bảo Vệ Nông Trại (Thắng Lớn) Lv2
+1123038	Quà Bảo Vệ Nông Trại (Thắng Lớn) Lv3
+1123039	Quà Bảo Vệ Nông Trại (Thắng Lớn) Lv4
+1123103	Baú Vượt Khu Rừng Ma Thuật (Thường)
+1123106	Baú Vượt Khu Rừng Ma Thuật (Ác Mộng)
+1123109	Suy Yếu
+1123110	Tăng Tốc
+1123114	Khiên Chắn
+1123117	Dịch Chuyển
+1123119	Giải Trừ
+1123123	Nhược Hóa
+1123159	Quà Ngọc <Tấn Công>
+1123160	Quà Ngọc <Phòng Thủ>
+1123161	Quà Ngọc <Nhanh Nhẹn>
+1123163	Quà Ngọc <Cân Bằng>
+1220210	Túi WOW-Cá Mập
+1220218	Túi WOW- Thế vận hội
+3341343	Túi quà "Sự Kiện Tuần"
+7100003	Quyền Trượng Băng Giá- Fragmento sơ
+7100004	Quyền Trượng Băng Giá - Fragmento cao
+11000041	Ngải Xanh
+11000055	Nón Tuần Lộc
+11231030	Baú Vũ Khí Tạm Thời
+12000140	Tuyết Vụn
+12000165	Nón Tuần Lộc
+52000091	Vũ Điệu Băng
+53000500	[Test]Hoàng Kim Thần Long Giáp(nữ)
+53000502	[Test]Hoàng Long Khôi(nữ) 
+60000021	Tại Ngán Anh
+60000022	Ngại Tán Em
+60000030	Fan Cứng FANPAGE
